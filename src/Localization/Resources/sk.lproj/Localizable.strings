@@ -423,6 +423,12 @@
 "Silent shutter" = "Tichá spúšť";
 "No click when you take a photo in Instagram's camera" = "Bez cvaknutia pri fotení v kamere Instagramu";
 "Hides your recent searches and stops saving new ones" = "Skryje nedávne vyhľadávania a prestane ukladať nové";
+"Turn on %@ first" = "Najprv zapni %@";
+"%@ already covers this" = "%@ to už pokrýva";
+"Hide GIF and photo comments" = "Skryť komentáre s GIF a fotkami";
+"Removes comments that have a GIF or photo" = "Odstráni komentáre s GIF alebo fotkou";
+"Sort comments" = "Triediť komentáre";
+"Adds Instagram's sort menu to comments and remembers your pick" = "Pridá do komentárov menu triedenia z Instagramu a zapamätá si výber";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               DATE FORMAT                                //
@@ -647,6 +653,14 @@
 "Reels and stories open at the same spot, in Expand and PiP" = "Reels a príbehy sa otvoria na rovnakom mieste, v Rozbaliť aj PiP";
 "GIF from link" = "GIF z odkazu";
 "Paste a Giphy link or ID into any GIF search to use that GIF" = "Vlož odkaz alebo ID Giphy do ľubovoľného vyhľadávania GIF a použi ten GIF";
+"Muted songs" = "Stlmené skladby";
+"No muted songs" = "Žiadne stlmené skladby";
+"Use Mute song in a reel, post or story menu. Everything with that song plays silent." = "Použite Stlmiť skladbu v ponuke reelu, príspevku alebo príbehu. Všetko s touto skladbou sa prehrá potichu.";
+"Reels, posts and stories using these songs play muted." = "Reely, príspevky a príbehy s týmito skladbami sa prehrajú potichu.";
+"Watch again in feed" = "Pozrieť znova vo feede";
+"Replays the reel in place instead of opening Reels" = "Prehrá reel znova na mieste namiesto otvorenia Reels";
+"No Instagram prompts" = "Bez výziev Instagramu";
+"Hides cards like security update or turn on notifications" = "Skryje karty ako bezpečnostná aktualizácia alebo zapnutie upozornení";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  REELS                                   //
@@ -847,6 +861,8 @@
 "Continue watching on profiles" = "Pokračovať v pozeraní na profiloch";
 "A profile opened from a reel gets a button that jumps to that reel in their grid" = "Profil otvorený z reelu ukáže tlačidlo, ktoré skočí na ten reel v ich mriežke";
 "Just watched" = "Práve pozreté";
+"Hide friend activity" = "Skryť aktivitu priateľov";
+"Removes Liked by, Followed by and Reposted by under reels" = "Odstráni Páči sa, Sleduje a Zdieľal pod reels";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 PROFILE                                  //
@@ -931,6 +947,11 @@
 "Profile grids show squares instead of tall tiles" = "Mriežky profilov ukazujú štvorce namiesto vysokých dlaždíc";
 "Replace with current" = "Nahradiť aktuálnym";
 "Save as preset" = "Uložiť ako predvoľbu";
+"Story likes show as hearts on your viewers." = "Páči sa mi príbehu sa zobrazujú ako srdiečka pri divákoch.";
+"Hide story rings in lists" = "Skryť krúžky príbehov v zoznamoch";
+"Followers, search, activity and comments" = "Sledovatelia, vyhľadávanie, aktivita a komentáre";
+"Search posts" = "Hľadať v príspevkoch";
+"Find posts by caption, tag or mention" = "Nájde príspevky podľa popisu, označenia alebo zmienky";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            SAVING & DOWNLOADS                            //
@@ -1210,6 +1231,9 @@
 "3 hours" = "3 hodiny";
 "Disable swipe up to reply" = "Vypnúť odpoveď potiahnutím nahor";
 "Swiping up won't open the reply box or reactions" = "Potiahnutie nahor neotvorí odpoveď ani reakcie";
+"Turned on so Hide watched stories knows what you watched. No seen receipt is sent." = "Zapnuté, aby Skryť pozreté príbehy vedelo, čo ste pozreli. Potvrdenie o zobrazení sa neodosiela.";
+"Hide reply box" = "Skryť pole odpovede";
+"Removes Send message from other people's stories" = "Odstráni Poslať správu z príbehov iných ľudí";
 
 //////////////////////////////////////////////////////////////////////////////
 //                       MESSAGES — ACTIVITY NOTIFICATIONS                  //
@@ -1547,6 +1571,11 @@
 "Busiest day" = "Najrušnejší deň";
 "%@ deleted" = "Odstránené: %@";
 "Insights fill in once someone unsends a message." = "Štatistiky sa zobrazia, keď niekto zruší odoslanie správy.";
+"Replied to you" = "Odpovedal(a) vám";
+"Replied to %@" = "Odpoveď pre %@";
+"Drawing" = "Kresba";
+"Removed drawing" = "Odstránil kresbu";
+"Removed sticker" = "Odstránil nálepku";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 MESSAGES                                 //
@@ -1573,7 +1602,6 @@
 "Off, sender isn't told" = "Vypnuté, odosielateľ sa to nedozvie";
 "Read here, sender not told yet" = "Prečítané tu, odosielateľ ešte nevie";
 
-"In the Draw tool, send an image as your doodle, from the gallery, Photos, stickers or paste, with a built-in crop and background removal editor" = "V nástroji Kreslenie odošli obrázok ako svoju kresbu z galérie, aplikácie Fotky, nálepiek alebo vložením zo schránky. K dispozícii je vstavaný editor na orezávanie a odstránenie pozadia";
 "Draw a line or shape, then tap Send and pick where to get the image from: gallery, Photos, stickers or paste.\n\nThe image takes the place of what you drew and matches its position and size, so draw bigger for a bigger image.\n\nRestart Instagram for it to take effect." = "Nakresli čiaru alebo tvar, potom ťukni na Odoslať a vyber, odkiaľ chceš získať obrázok: z galérie, aplikácie Fotky, z nálepiek alebo vložením zo schránky.\n\nObrázok nahradí to, čo si nakreslil, a zachová jeho polohu a veľkosť. Ak chceš väčší obrázok, nakresli väčší tvar.\n\nAby sa zmeny prejavili, reštartuj Instagram.";
 
 "Send image as drawing" = "Odosielať obrázok ako kresbu";
@@ -1713,6 +1741,67 @@
 "Tap to record" = "Ťuknutím nahráte";
 "Microphone access denied" = "Prístup k mikrofónu zamietnutý";
 "Alien" = "Mimozemšťan";
+"Export chat" = "Exportovať chat";
+"Exporting chat…" = "Exportuje sa chat…";
+"Export failed" = "Export zlyhal";
+"%lu messages" = "Správ: %lu";
+"Last %@ messages" = "Posledných %@ správ";
+"Story reply" = "Odpoveď na príbeh";
+"Send an image in place of your drawing, at the size and spot you drew" = "Pošli obrázok namiesto kresby, vo veľkosti a na mieste, kde si kreslil";
+"%lu exports" = "Exporty: %lu";
+"Calls and events" = "Hovory a udalosti";
+"Chat page" = "Stránka chatu";
+"Chats you saved as text, HTML, PDF and more" = "Chaty uložené ako text, HTML, PDF a ďalšie";
+"Days" = "Dni";
+"Export a chat from the + button in any chat" = "Exportuj chat cez tlačidlo + v ľubovoľnom chate";
+"Export again" = "Exportovať znova";
+"Exported chats" = "Exportované chaty";
+"File not found" = "Súbor sa nenašiel";
+"Last %@ days" = "Posledných %@ dní";
+"Links to photos, videos and voice. They expire after a while" = "Odkazy na fotky, videá a hlasové správy. Po čase vypršia";
+"Media links" = "Odkazy na médiá";
+"No exported chats" = "Žiadne exportované chaty";
+"No messages match" = "Žiadne správy nevyhovujú";
+"Replies" = "Odpovede";
+"Search chats" = "Hľadať chaty";
+"Save a chat as text, HTML, PDF and more from the + button" = "Ulož chat ako text, HTML, PDF a ďalšie cez tlačidlo +";
+"%lu media" = "%lu médií";
+"Export chat is off" = "Export chatu je vypnutý";
+"Export chat is off · Tap to turn on" = "Export chatu je vypnutý · Ťukni pre zapnutie";
+"For spreadsheets and other apps" = "Pre tabuľky a iné aplikácie";
+"Keep at least one person" = "Nechaj aspoň jednu osobu";
+"Looks like the chat and opens in any browser" = "Vyzerá ako chat a otvorí sa v každom prehliadači";
+"Plain text that opens anywhere" = "Obyčajný text, otvorí sa kdekoľvek";
+"Ready to print or send" = "Pripravené na tlač alebo odoslanie";
+"The newest %@ messages" = "Najnovších %@ správ";
+"Turn it on to get Export chat in the + menu of every chat." = "Zapni ho a Export chatu sa objaví v menu + každého chatu.";
+"Turn someone off to leave out their messages. Replies to them still show what they said." = "Vypni niekoho a jeho správy sa vynechajú. Odpovede jemu stále ukážu, čo napísal.";
+"You can leave the chat or Instagram while it runs. If you swipe Instagram away, it starts again the next time you open it." = "Počas behu môžeš odísť z chatu aj z Instagramu. Ak Instagram zavrieš potiahnutím, začne znova pri ďalšom otvorení.";
+"You can leave the chat while it runs. Turn this on to keep going outside Instagram. If you swipe Instagram away, it starts again the next time you open it." = "Počas behu môžeš odísť z chatu. Zapni toto, aby pokračoval aj mimo Instagramu. Ak Instagram zavrieš potiahnutím, začne znova pri ďalšom otvorení.";
+"Also saves each photo and video to these places, with who sent it and when" = "Uloží aj každú fotku a video sem, s odosielateľom a časom";
+"Copy media to" = "Kopírovať médiá do";
+"ID %@" = "ID %@";
+"Instagram asked to slow down. Resuming at %@" = "Instagram žiada spomaliť. Pokračuje o %@";
+"Keeps only messages of these kinds. A keyword keeps only messages that have it, leave it empty for all." = "Ponechá len správy týchto typov. Kľúčové slovo ponechá len správy, ktoré ho obsahujú, nechaj prázdne pre všetky.";
+"Keyword" = "Kľúčové slovo";
+"No media in these messages" = "V týchto správach nie sú médiá";
+"Only the messages, as a file" = "Len správy, ako súbor";
+"Only the photos, videos, voice messages and GIFs, without the messages" = "Len fotky, videá, hlasové správy a GIF, bez správ";
+"Save media to Gallery" = "Uložiť médiá do galérie";
+"Save media to Photos" = "Uložiť médiá do Fotiek";
+"The messages as a file, with photos, videos, voice messages and GIFs next to it. Shared as a ZIP" = "Správy ako súbor, vedľa fotky, videá, hlasové správy a GIF. Zdieľa sa ako ZIP";
+"View media" = "Zobraziť médiá";
+"Everything as a ZIP" = "Všetko ako ZIP";
+"Export chat in the + menu" = "Export chatu v menu +";
+"Save as" = "Uložiť ako";
+"Exporting %lu chats · %ld%%" = "Exportuje sa %lu chatov · %ld%%";
+"Exporting %@ · %ld%%" = "Exportuje sa %@ · %ld%%";
+"Exporting a chat · %ld%%" = "Exportuje sa chat · %ld%%";
+"It keeps going while you use Instagram. It shows up here when it's done." = "Pokračuje, kým používaš Instagram. Keď skončí, zobrazí sa tu.";
+"Stop export" = "Zastaviť export";
+"Open in Instagram" = "Otvoriť v Instagrame";
+"Export paused. It picks up when you reopen Instagram on @%@." = "Export je pozastavený. Pokračuje, keď znova otvoríte Instagram na @%@.";
+"The whole chat, up to its newest 20,000 messages. Long chats take a while." = "Celý chat, až do 20 000 najnovších správ. Dlhé chaty chvíľu trvajú.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                INSTANTS                                  //
@@ -2039,7 +2128,6 @@
 "New messages in hidden chats don't count on the messages tab" = "Nové správy v skrytých chatoch sa na karte správ nerátajú";
 "Also hide them when sharing posts and reels" = "Skryť ich aj pri zdieľaní príspevkov a reels";
 "Hide message preview" = "Skryť náhľad správy";
-"Hide this chat?" = "Skryť tento chat?";
 "Idle timeout" = "Časový limit nečinnosti";
 "Instagram" = "Instagram";
 "Keep this target locked separately" = "Ponechať tento cieľ zamknutý samostatne";
@@ -2051,7 +2139,6 @@
 "Lock targets" = "Ciele zamknutia";
 "Lock the tweak" = "Zamknúť úpravu";
 "Lock this chat" = "Zamknúť tento chat";
-"Lock this chat?" = "Zamknúť tento chat?";
 "Lock with passcode" = "Zamknúť pomocou prístupového kódu";
 "Locked chats" = "Zamknuté chaty";
 "Long-press a chat to lock it individually" = "Dlhým podržaním chatu ho zamkneš samostatne";
@@ -2112,8 +2199,6 @@
 "Unlock Instagram" = "Odomknúť Instagram";
 "Unlock this chat" = "Odomknúť tento chat";
 "Use %@" = "Použiť %@";
-"Username (looks up the DM thread) or raw thread ID" = "Používateľské meno (vyhľadá konverzáciu v súkromných správach) alebo priame ID konverzácie";
-"Username or thread ID" = "Používateľské meno alebo ID konverzácie";
 "Wrong passcode" = "Nesprávny prístupový kód";
 "Wrong passcode • %ld attempts" = "Nesprávny prístupový kód • počet pokusov: %ld";
 "Passcode with Face ID or Touch ID for the app, settings, gallery, logs and chats." = "Kód s Face ID alebo Touch ID pre aplikáciu, nastavenia, galériu, záznamy a chaty.";
@@ -2221,9 +2306,7 @@
 "Notify when done" = "Upozorniť po dokončení";
 "Remind me when due" = "Pripomenúť, keď je čas";
 "Back up now" = "Zálohovať teraz";
-"Backing up…" = "Zálohuje sa…";
 "Backups" = "Zálohy";
-"Runs when Instagram opens and a backup is due. Find them in Files under On My iPhone › Instagram › RyukGram Backups." = "Spustí sa pri otvorení Instagramu, keď je čas na zálohu. Nájdete ich v Súboroch v časti Na mojom iPhone › Instagram › RyukGram Backups.";
 "Keep last" = "Ponechať posledné";
 "Not enough free space" = "Nedostatok voľného miesta";
 "Backup saved" = "Záloha uložená";
@@ -2345,6 +2428,47 @@
 "Profile: %@" = "Profil: %@";
 "Auto-save stories" = "Automaticky ukladať príbehy";
 "Watched stories" = "Pozreté príbehy";
+"Readable ZIP" = "Čitateľný ZIP";
+"Can't be restored" = "Nedá sa obnoviť";
+"A plain ZIP with your media and data as normal files. It can't be imported back." = "Bežný ZIP s vašimi médiami a dátami ako obyčajnými súbormi. Nedá sa importovať späť.";
+"Google Drive" = "Disk Google";
+"Connect Google Drive" = "Pripojiť Disk Google";
+"Disconnect" = "Odpojiť";
+"Disconnect Google Drive?" = "Odpojiť Disk Google?";
+"Backups already in your Drive stay there." = "Zálohy, ktoré už sú na Disku, tam zostanú.";
+"Backups go to a RyukGram Backups folder in your Drive. RyukGram can only see files it created there." = "Zálohy sa ukladajú do priečinka RyukGram Backups na Disku. RyukGram vidí len súbory, ktoré tam vytvoril.";
+"Last upload failed: %@" = "Posledné nahranie zlyhalo: %@";
+"Google Drive is full" = "Disk Google je plný";
+"Sign in to Google Drive again" = "Znova sa prihláste do Disku Google";
+"Couldn't reach Google Drive" = "Nepodarilo sa spojiť s Diskom Google";
+"Google Drive isn't set up in this build" = "Disk Google nie je v tejto verzii nastavený";
+"Sign-in failed" = "Prihlásenie zlyhalo";
+"Google Drive access not granted" = "Prístup k Disku Google nebol udelený";
+"Connect again and allow access to Google Drive." = "Pripojte sa znova a povoľte prístup k Disku Google.";
+"Google Drive connected" = "Disk Google pripojený";
+"The upload didn't finish" = "Nahrávanie sa nedokončilo";
+"Uploading to Google Drive…" = "Nahrávanie na Disk Google…";
+"Upload to Google Drive failed" = "Nahranie na Disk Google zlyhalo";
+"Uploaded to Google Drive" = "Nahrané na Disk Google";
+"%@ MB" = "%@ MB";
+"Clean up" = "Čistenie";
+"Clean up now" = "Vyčistiť teraz";
+"Delete after" = "Vymazať po";
+"Delete backups older than this many days." = "Vymazať zálohy staršie ako tento počet dní.";
+"This backup is bigger than your storage limit" = "Táto záloha je väčšia ako limit úložiska";
+"Also used for exports." = "Platí aj pre exporty.";
+"Downloading backup" = "Sťahovanie zálohy";
+"Most space backups may use in each place, in MB." = "Najviac miesta pre zálohy na každom mieste, v MB.";
+"On this iPhone" = "V tomto iPhone";
+"Runs after every backup in each place, oldest first. The newest backup always stays." = "Spustí sa po každej zálohe na každom mieste, od najstarších. Najnovšia vždy zostane.";
+"Runs when Instagram opens and a backup is due. Backups on this iPhone are in Files under On My iPhone › Instagram › RyukGram Backups." = "Spustí sa pri otvorení Instagramu, keď je čas. Zálohy v tomto iPhone sú v Súbory › V mojom iPhone › Instagram › RyukGram Backups.";
+"Tap to cancel" = "Klepnutím zrušíte";
+"This iPhone" = "Tento iPhone";
+"To upload on a schedule, pick Google Drive under Automatic backups › Save to." = "Na nahrávanie podľa plánu vyberte Disk Google v Automatické zálohy › Uložiť do.";
+"Version in file name" = "Verzia v názve súboru";
+"Preparing %d%%" = "Príprava %d%%";
+"Uploading %d%%" = "Nahrávanie %d%%";
+"Cancel backup?" = "Zrušiť zálohovanie?";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 ADVANCED                                 //
@@ -2566,12 +2690,12 @@
 "Install type" = "Typ inštalácie";
 "Other tweaks" = "Iné tweaky";
 "None found" = "Žiadne";
-"Get the matching build from the RyukSign store or ask on Telegram." = "Stiahnite si správnu verziu z obchodu RyukSign alebo sa opýtajte na Telegrame.";
 "Tweaks" = "Tweaky";
 "Other tweaks can clash with RyukGram. Remove them if something breaks." = "Iné tweaky môžu kolidovať s RyukGramom. Ak niečo nefunguje, odstráňte ich.";
 "Clear NEW tags" = "Vymazať štítky NEW";
 "Restart notice on every page" = "Upozornenie na reštart na každej stránke";
 "Keep pending restart changes pinned at the top of every settings page, not just the main one" = "Pripnúť zmeny čakajúce na reštart navrchu každej stránky nastavení, nielen hlavnej";
+"Get the matching build from the RyukSign store or the official Telegram channel." = "Zodpovedajúcu zostavu získaš v obchode RyukSign alebo na oficiálnom Telegram kanáli.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         ADVANCED EXPERIMENTAL                            //
@@ -2756,6 +2880,18 @@
 "Hold the heart on a story to send a super like" = "Podrž srdce v príbehu a pošli super páči sa mi";
 "Friends row" = "Rad priateľov";
 "Notes, stories and Instants from friends in one row above your chats" = "Poznámky, príbehy a Instants priateľov v jednom rade nad chatmi";
+"Hold for 2x on feed videos" = "Podržaním 2x vo videách feedu";
+"Hold the left or right edge of a feed video" = "Podržte ľavý alebo pravý okraj videa vo feede";
+"Reels save button" = "Tlačidlo uložiť v reels";
+"Save a reel straight from the side buttons" = "Uložte reel priamo z bočných tlačidiel";
+"Following and For you tabs" = "Karty Sledované a Pre vás";
+"Switch home feeds from tabs at the top" = "Prepínajte domovské kanály kartami hore";
+"Explore shortcuts" = "Skratky v Preskúmať";
+"History, Saved and more chips at the top of Explore" = "História, Uložené a ďalšie tlačidlá v hornej časti Preskúmať";
+"Full screen notes" = "Poznámky na celú obrazovku";
+"Browse every note full screen from the notes row" = "Prezerajte všetky poznámky na celú obrazovku z radu poznámok";
+"Profile tools" = "Nástroje profilu";
+"Your tools button and bigger highlights on profiles" = "Tlačidlo Vaše nástroje a väčšie zvýraznenia v profiloch";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  DEBUG                                   //
@@ -2910,6 +3046,10 @@
 "Open in %@" = "Otvoriť v %@";
 "%@ isn't installed" = "%@ nie je nainštalovaný";
 "Voice message" = "Hlasová správa";
+"Mute song" = "Stlmiť skladbu";
+"Unmute song" = "Zrušiť stlmenie skladby";
+"Song muted" = "Skladba stlmená";
+"Song unmuted" = "Stlmenie skladby zrušené";
 
 //////////////////////////////////////////////////////////////////////////////
 //                      STORIES & MESSAGES (FEATURES)                       //
@@ -3027,6 +3167,8 @@
 "Hide activity, typing, seen and story views for a while" = "Na chvíľu skryje aktivitu, písanie, videné a zobrazenia príbehov";
 "Typing shown in this chat" = "Písanie viditeľné v tomto chate";
 "Typing hidden in this chat" = "Písanie skryté v tomto chate";
+"Not sent" = "Neodoslané";
+"Drop it next to a message that wasn't unsent" = "Pusť to vedľa správy, ktorá nebola zrušená";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               CHAT THEMES                                //
@@ -3041,7 +3183,6 @@
 "Couldn't import video" = "Video sa nepodarilo importovať";
 "Crop & resize" = "Orezať a zmeniť veľkosť";
 "Crop & trim" = "Orezať a skrátiť";
-"Enter a username, chat name, or thread ID." = "Zadaj používateľské meno, názov chatu alebo ID konverzácie.";
 "Group" = "Skupina";
 "Their messages" = "Ich správy";
 "Your messages" = "Vaše správy";
@@ -3067,7 +3208,6 @@
 "Theme collection" = "Kolekcia tém";
 "That file isn't a chat theme." = "Tento súbor nie je téma chatu.";
 "Text and icons" = "Text a ikony";
-"Single chats" = "Jednotlivé čety";
 "Pick a chat to give it a look of its own. Every other chat keeps the all-chats theme." = "Vyberte chat a dajte mu vlastný vzhľad. Ostatné chaty si ponechajú motív pre všetky chaty.";
 "No chats with their own theme" = "Žiadne chaty s vlastným motívom";
 "%lu chats" = "Chaty: %lu";
@@ -3175,6 +3315,7 @@
 "%@ light" = "%@ svetlá";
 "%@ dark" = "%@ tmavá";
 "Pop" = "Vyskočenie";
+"Paper" = "Papier";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             GENERAL FEATURES                             //
@@ -3306,17 +3447,18 @@
 "Day & night" = "Deň a noc";
 "Day theme" = "Denná téma";
 "Night theme" = "Nočná téma";
-"A theme you pick yourself stays until the next switch. Fonts change after a restart." = "Téma, ktorú si vyberieš sám, zostane do ďalšieho prepnutia. Písma sa zmenia po reštarte.";
 "Day starts" = "Začiatok dňa";
 "Night starts" = "Začiatok noci";
 "Light & dark" = "Svetlý a tmavý";
 "Wins over the background on that tab." = "Má prednosť pred pozadím na tej karte.";
 "Night" = "Noc";
-"Pure black shows in dark mode. Pick + for your own color or gradient." = "Čistá čierna sa zobrazí v tmavom režime. Ťukni na + pre vlastnú farbu alebo prechod.";
 "Per screen" = "Pre každú obrazovku";
-"Colors here win over the background on that screen." = "Tieto farby majú prednosť pred pozadím na tej obrazovke.";
 "Home" = "Domov";
 "Your theme as it is set right now. Swipe to see each screen." = "Tvoja téma tak, ako je nastavená. Potiahni a pozri každú obrazovku.";
+"Story rings" = "Krúžky príbehov";
+"Unseen" = "Nevidené";
+"Hide comment box" = "Skryť pole komentára";
+"Removes the typing bar under comments" = "Odstráni panel na písanie pod komentármi";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            PROFILE ANALYZER                              //
@@ -3520,7 +3662,6 @@
 "No results" = "Žiadne výsledky";
 "No scan yet" = "Zatiaľ žiadne skenovanie";
 "Not following you back" = "Nesleduje ťa naspäť";
-"Not verified only" = "Iba neoverené";
 "Nothing is uploaded — everything stays on this device and can be wiped from the trash icon." = "Nič sa nenahráva — všetko zostáva v tomto zariadení a dá sa vymazať pomocou ikony koša.";
 "Nothing was applied." = "Nič sa nepoužilo.";
 "OK" = "OK";
@@ -3529,7 +3670,6 @@
 "Posts" = "Príspevky";
 "Previous scan" = "Predchádzajúce skenovanie";
 "Private account" = "Súkromný účet";
-"Private only" = "Iba súkromné";
 "Profile Analyzer" = "Analyzátor profilov";
 "Profile Analyzer data" = "Údaje analyzátora profilov";
 "Profile updates" = "Aktualizácie profilu";
@@ -3584,7 +3724,6 @@
 "Username Z → A" = "Používateľské meno Z → A";
 "Username, name or picture changes" = "Zmeny používateľského mena, mena alebo profilovej fotky";
 "Using %@ across %lu snapshots." = "Používa sa %@ naprieč %lu snímkami.";
-"Verified only" = "Iba overené";
 "Visited" = "Navštívené";
 "Visited profiles" = "Navštívené profily";
 "We refuse to run when the follower count exceeds %ld to avoid Instagram rate limits." = "Nespustíme analýzu, ak počet sledovateľov presahuje %ld, aby sme predišli obmedzeniam Instagramu.";
@@ -3663,6 +3802,9 @@
 "Added to this list" = "Pridané do zoznamu";
 "Added %@" = "Pridané %@";
 "Since %@" = "Od %@";
+"Instagram's count changed, your followers list didn't" = "Počet na Instagrame sa zmenil, zoznam sledovateľov nie";
+"Not verified" = "Neoverené";
+"Group by" = "Zoskupiť podľa";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         SETTINGS VIEWS & DIALOGS                         //
@@ -3671,7 +3813,6 @@
 
 "Add chat" = "Pridať chat";
 "Add custom domain" = "Pridať vlastnú doménu";
-"Add to list?" = "Pridať do zoznamu?";
 "Add user" = "Pridať používateľa";
 "Apply" = "Použiť";
 "Apply to" = "Použiť na";
@@ -3722,7 +3863,6 @@
 "Time" = "Čas";
 "Use this location" = "Použiť túto polohu";
 "User '%@' not found" = "Používateľ „%@“ sa nenašiel";
-"Username (A–Z)" = "Používateľské meno (A–Z)";
 "Within %ld days" = "V priebehu %ld dní";
 "Within 1 day" = "V priebehu 1 dňa";
 "Privacy & control" = "Súkromie a ovládanie";
@@ -3801,6 +3941,16 @@
 "%lu members" = "Členovia: %lu";
 "Each new story is kept once" = "Každý nový príbeh sa uloží raz";
 "Auto-save their stories" = "Automaticky ukladať ich príbehy";
+"Searched %@ posts" = "Prehľadaných príspevkov: %@";
+"Searched all %@ posts" = "Prehľadané všetky príspevky: %@";
+"Couldn't load posts" = "Príspevky sa nepodarilo načítať";
+"No posts" = "Žiadne príspevky";
+"Caption" = "Popis";
+"Collaborators" = "Spolupracovníci";
+"Searched %@ of %@ posts" = "Prehľadaných %1$@ z %2$@ príspevkov";
+"1 match" = "1 zhoda";
+"%@ matches" = "Zhody: %@";
+"Use # for hashtags and @ for people" = "Použite # pre hashtagy a @ pre ľudí";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                   MISC                                   //
@@ -3995,10 +4145,10 @@
 "Reporting a bug?" = "Hlásite chybu?";
 "Add your report to the post so we have your versions and settings." = "Pridajte správu do príspevku, aby sme videli verzie a nastavenia.";
 "Just open Telegram" = "Len otvoriť Telegram";
-"Some features may not work. Get the build for your Instagram from the RyukSign store or ask on Telegram." = "Niektoré funkcie nemusia fungovať. Stiahnite si verziu pre váš Instagram z obchodu RyukSign alebo sa opýtajte na Telegrame.";
 "Made for" = "Určené pre";
 "You have" = "Máte";
 "Ukrainian translation" = "Ukrajinský preklad";
+"Some features may not work. Get the build for your Instagram from the RyukSign store or the official Telegram channel." = "Niektoré funkcie nemusia fungovať. Zostavu pre tvoj Instagram získaš v obchode RyukSign alebo na oficiálnom Telegram kanáli.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             HD DOWNLOADS                                 //
@@ -4251,6 +4401,7 @@
 "Same as %@" = "Rovnaké ako %@";
 "Every RyukGram button here follows this." = "Všetky tlačidlá RyukGram tu sa riadia týmto.";
 "Set the action button apart from the rest." = "Odlíš tlačidlo akcií od ostatných.";
+"Turn on Search posts in Profile" = "Zapnite Hľadať v príspevkoch v Profile";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 GALLERY                                  //
@@ -4614,6 +4765,13 @@
 "Modern" = "Moderné";
 "Typewriter" = "Písací stroj";
 "Script" = "Písané";
+"Share as ZIP" = "Zdieľať ako ZIP";
+"20 or more files" = "20 a viac súborov";
+"Confirm sharing and saving" = "Potvrdiť zdieľanie a ukladanie";
+"Share %lu file(s)?" = "Zdieľať %lu súbor(ov)?";
+"Share %lu file(s) as ZIP?" = "Zdieľať %lu súbor(ov) ako ZIP?";
+"Make GIF" = "Vytvoriť GIF";
+"Small" = "Malý";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              HOME SHORTCUT                               //
@@ -4687,6 +4845,10 @@
 "A button at the top of Settings and activity" = "Tlačidlo hore v Nastaveniach a aktivite";
 "In the shake menu" = "V ponuke po zatrasení";
 "A button in the menu that opens when you shake your phone" = "Tlačidlo v ponuke, ktorá sa otvorí po zatrasení telefónom";
+"A color sets light or dark for the whole app. Pick + for your own color or gradient." = "Farba určí svetlý alebo tmavý režim celej aplikácie. Klepni na + pre vlastnú farbu alebo prechod.";
+"Day look" = "Denný vzhľad";
+"Night look" = "Nočný vzhľad";
+"What you pick on the Theme page saves to the current day or night slot. Fonts change after a restart." = "Čo si vyberieš na stránke Téma, uloží sa do aktuálneho denného alebo nočného slotu. Písma sa zmenia po reštarte.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              NOTIFICATIONS                               //
@@ -4717,7 +4879,6 @@
 "Bubble downloads" = "Sťahovanie v bubline";
 "Pill downloads" = "Sťahovanie v pilulke";
 "Pill" = "Pilulka";
-"Cancel download" = "Zrušiť sťahovanie";
 "Routing" = "Smerovanie";
 "Style" = "Štýl";
 "Position" = "Poloha";
@@ -4935,7 +5096,6 @@
 "Hide name and text" = "Skryť meno a text";
 "Applies to push notifications and in-app banners." = "Platí pre push upozornenia aj bannery v aplikácii.";
 "Push notifications need the notification extension, see Notification check." = "Push upozornenia potrebujú rozšírenie upozornení, pozrite Kontrola upozornení.";
-"Group chats are set from their + menu." = "Skupinové chaty sa nastavujú z ich ponuky +.";
 "No chat found" = "Chat sa nenašiel";
 "Deliver quietly" = "Doručovať potichu";
 "No banner or sound, still in Notification Center" = "Bez bannera a zvuku, zostane v Centre upozornení";
@@ -4985,6 +5145,27 @@
 "Instagram toasts" = "Bubliny Instagramu";
 "Classic" = "Klasický";
 "Shows the sender's profile picture on DM notifications, even where Instagram leaves it out." = "Zobrazí profilovú fotku odosielateľa v upozorneniach na správy, aj keď ju Instagram vynechá.";
+"To @%@" = "Pre @%@";
+"Other progress" = "Ostatný priebeh";
+"Same" = "Rovnako";
+"Backups, Google Drive, cache clearing and other long tasks. Same follows downloads." = "Zálohy, Disk Google, čistenie vyrovnávacej pamäte a ďalšie dlhé úlohy. Rovnako sa riadi sťahovaním.";
+"Cancel all" = "Zrušiť všetko";
+"Chat export" = "Export chatu";
+"Spam protection" = "Ochrana pred spamom";
+"Fewer alerts when someone sends many messages in a row" = "Menej upozornení, keď niekto pošle veľa správ za sebou";
+"Messages past the limit still reach Notification Center, without sound or banner." = "Správy nad limit prídu do Centra hlásení bez zvuku a bannera.";
+"Give one chat its own limit, or turn it off there, from Per-chat settings." = "Vlastný limit pre chat alebo jeho vypnutie nastavíš v Nastaveniach pre chaty.";
+"Alerts allowed" = "Povolené upozornenia";
+"Alerts allowed in each time window." = "Povolené upozornenia v každom časovom okne.";
+"Time window" = "Časové okno";
+"Time window in seconds." = "Časové okno v sekundách.";
+"Messages in a burst" = "Správy za sebou";
+"Keep separate" = "Ponechať oddelene";
+"Merge into one" = "Zlúčiť do jedného";
+"One notification that grows with each message" = "Jedno hlásenie, ktoré rastie s každou správou";
+"Extra messages arrive without sound or banner" = "Ďalšie správy prídu bez zvuku a bannera";
+"%1$@ per %2$@" = "%1$@ za %2$@";
+"Chat name, username or link" = "Názov chatu, používateľské meno alebo odkaz";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              READ RECEIPTS                               //
@@ -5070,21 +5251,31 @@
 "Full reset to a brand-new device" = "Úplný reset, ako pri úplne novom zariadení";
 "Device ID" = "ID zariadenia";
 "Hide button until relaunch" = "Skryť tlačidlo až do opätovného spustenia";
-"Device identity" = "Identita zariadenia";
-"Masked" = "Maskovaná";
-"Real" = "Skutočná";
 "Show button on login screen" = "Zobraziť tlačidlo na prihlasovacej obrazovke";
 "Floating Device ID button while signed out" = "Plávajúce tlačidlo ID zariadenia pri odhlásení";
 "Masks the identifiers Instagram uses to fingerprint this device: device ID, family device ID, vendor ID and machine ID. Changes apply after a relaunch. The same controls appear on the login screen." = "Maskuje identifikátory, ktoré Instagram používa na vytvorenie odtlačku zariadenia: ID zariadenia, ID rodiny zariadení, ID dodávateľa a ID zariadenia na úrovni systému. Zmeny sa uplatnia po opätovnom spustení. Rovnaké ovládacie prvky sú dostupné aj na prihlasovacej obrazovke.";
 "Forgets every saved login, cookie and the stored device identity, then relaunches so Instagram starts as a brand-new device. You'll sign in again afterwards." = "Vymaže všetky uložené prihlasovacie údaje, súbory cookie aj uloženú identitu zariadenia a potom znova spustí Instagram, akoby išlo o úplne nové zariadenie. Následne sa budeš musieť znova prihlásiť.";
 "Rolls a fresh device ID, family device ID, vendor ID and clears the machine ID so Instagram re-registers as a new device. Or also wipe saved logins for a full reset." = "Vygeneruje nové ID zariadenia, ID rodiny zariadení a ID dodávateľa a vymaže systémové ID zariadenia, aby Instagram zariadenie znova zaregistroval ako nové. Pre úplný reset môžeš vymazať aj uložené prihlasovacie údaje.";
 "Apple attestation" = "Overovanie zariadenia Apple";
-"Blocks Instagram's Apple device attestation (DeviceCheck and App Attest). These are bound to the hardware and can't be changed, so they keep linking the device across resets. Blocking makes Instagram see a device that doesn't support them. Only works while masking is on." = "Blokuje overovanie zariadenia Apple, ktoré Instagram používa (DeviceCheck a App Attest). Tieto mechanizmy sú viazané na hardvér a nemožno ich zmeniť, takže umožňujú rozpoznať zariadenie aj po resetovaní. Po zablokovaní Instagram vidí zariadenie, ktoré ich nepodporuje. Funguje iba vtedy, keď je zapnuté maskovanie.";
 "Block Apple device attestation" = "Blokovať overovanie zariadenia Apple";
 "Stop the hardware attestation that links the device" = "Zastaviť hardvérové overovanie, ktoré umožňuje rozpoznať zariadenie";
 "Block Apple attestation: %@" = "Blokovať overovanie Apple: %@";
 "Attestation blocked" = "Overovanie zablokované";
 "Attestation allowed" = "Overovanie povolené";
+"New masked device" = "Nové maskované zariadenie";
+"Device model" = "Model zariadenia";
+"Clearing also removes Instagram's trust token, secure device ID, reinstall markers and their iCloud copies, so a new device isn't linked back to the old one." = "Vymazanie odstráni aj dôveryhodný token Instagramu, zabezpečené ID zariadenia, značky preinštalovania a ich kópie v iCloude, aby sa nové zariadenie neprepojilo so starým.";
+"Enter a real iPhone's values so they stay consistent." = "Zadajte hodnoty skutočného iPhonu, aby zostali konzistentné.";
+"Model identifier" = "Identifikátor modelu";
+"iOS version" = "Verzia iOS";
+"Scale" = "Mierka";
+"A smaller device reports a lower resolution, which can lower media quality." = "Menšie zariadenie hlási nižšie rozlíšenie, čo môže znížiť kvalitu médií.";
+"Masking on" = "Maskovanie zapnuté";
+"Masking off" = "Maskovanie vypnuté";
+"Reporting your real device identity" = "Hlási sa skutočná identita zariadenia";
+"Identifiers masked" = "Identifikátory maskované";
+"Hardware" = "Hardvér";
+"Both apply while masking is on. Apple attestation is tied to the hardware and survives resets, so blocking it makes Instagram see a device without it." = "Obe platia, kým je maskovanie zapnuté. Atestácia Apple je viazaná na hardvér a prežije reset, takže jej blokovanie ukáže Instagramu zariadenie bez nej.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         FOLLOW REQUESTS TRACKER                          //

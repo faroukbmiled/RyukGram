@@ -423,6 +423,12 @@
 "Silent shutter" = "무음 셔터";
 "No click when you take a photo in Instagram's camera" = "Instagram 카메라로 사진을 찍을 때 소리 없음";
 "Hides your recent searches and stops saving new ones" = "최근 검색을 숨기고 새 검색을 저장하지 않습니다";
+"Turn on %@ first" = "먼저 %@ 켜기";
+"%@ already covers this" = "%@에 이미 포함됨";
+"Hide GIF and photo comments" = "GIF 및 사진 댓글 숨기기";
+"Removes comments that have a GIF or photo" = "GIF나 사진이 있는 댓글을 없앱니다";
+"Sort comments" = "댓글 정렬";
+"Adds Instagram's sort menu to comments and remembers your pick" = "댓글에 Instagram 정렬 메뉴를 추가하고 선택을 기억해요";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               DATE FORMAT                                //
@@ -647,6 +653,14 @@
 "Reels and stories open at the same spot, in Expand and PiP" = "릴스와 스토리가 확대 보기와 PiP에서 같은 지점에서 열립니다";
 "GIF from link" = "링크로 GIF";
 "Paste a Giphy link or ID into any GIF search to use that GIF" = "GIF 검색에 Giphy 링크나 ID를 붙여넣으면 그 GIF를 사용할 수 있어요";
+"Muted songs" = "음소거한 노래";
+"No muted songs" = "음소거한 노래가 없습니다";
+"Use Mute song in a reel, post or story menu. Everything with that song plays silent." = "릴스, 게시물 또는 스토리 메뉴에서 노래 음소거를 사용하세요. 그 노래를 사용한 모든 항목이 소리 없이 재생됩니다.";
+"Reels, posts and stories using these songs play muted." = "이 노래를 사용한 릴스, 게시물, 스토리는 소리 없이 재생됩니다.";
+"Watch again in feed" = "피드에서 다시 보기";
+"Replays the reel in place instead of opening Reels" = "릴스를 열지 않고 그 자리에서 다시 재생합니다";
+"No Instagram prompts" = "Instagram 안내 숨기기";
+"Hides cards like security update or turn on notifications" = "보안 업데이트, 알림 켜기 같은 카드를 숨김";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  REELS                                   //
@@ -847,6 +861,8 @@
 "Continue watching on profiles" = "프로필에서 이어서 보기";
 "A profile opened from a reel gets a button that jumps to that reel in their grid" = "릴스에서 연 프로필에 그리드의 해당 릴스로 이동하는 버튼이 생깁니다";
 "Just watched" = "방금 시청함";
+"Hide friend activity" = "친구 활동 숨기기";
+"Removes Liked by, Followed by and Reposted by under reels" = "릴스 아래의 좋아함, 팔로우함, 리포스트함 표시를 없앱니다";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 PROFILE                                  //
@@ -931,6 +947,11 @@
 "Profile grids show squares instead of tall tiles" = "프로필 그리드를 세로로 긴 타일 대신 정사각형으로 표시";
 "Replace with current" = "현재 내용으로 교체";
 "Save as preset" = "프리셋으로 저장";
+"Story likes show as hearts on your viewers." = "스토리 좋아요는 시청자에게 하트로 표시됩니다.";
+"Hide story rings in lists" = "목록에서 스토리 링 숨기기";
+"Followers, search, activity and comments" = "팔로워, 검색, 활동, 댓글";
+"Search posts" = "게시물 검색";
+"Find posts by caption, tag or mention" = "캡션, 태그, 언급으로 게시물 찾기";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            SAVING & DOWNLOADS                            //
@@ -1210,6 +1231,9 @@
 "3 hours" = "3시간";
 "Disable swipe up to reply" = "위로 스와이프해 답장 끄기";
 "Swiping up won't open the reply box or reactions" = "위로 스와이프해도 답장 창이나 반응이 열리지 않습니다";
+"Turned on so Hide watched stories knows what you watched. No seen receipt is sent." = "본 스토리 숨기기가 본 항목을 알 수 있도록 켰습니다. 읽음 표시는 전송되지 않습니다.";
+"Hide reply box" = "답장 입력창 숨기기";
+"Removes Send message from other people's stories" = "다른 사람의 스토리에서 메시지 보내기를 없앱니다";
 
 //////////////////////////////////////////////////////////////////////////////
 //                       MESSAGES — ACTIVITY NOTIFICATIONS                  //
@@ -1547,6 +1571,11 @@
 "Busiest day" = "가장 많은 요일";
 "%@ deleted" = "%@개 삭제됨";
 "Insights fill in once someone unsends a message." = "누군가 메시지를 보내기 취소하면 통계가 표시됩니다.";
+"Replied to you" = "회원님에게 답장함";
+"Replied to %@" = "%@님에게 답장함";
+"Drawing" = "그림";
+"Removed drawing" = "그림 삭제함";
+"Removed sticker" = "스티커 삭제함";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 MESSAGES                                 //
@@ -1573,7 +1602,6 @@
 "Off, sender isn't told" = "끔, 상대에게 알리지 않음";
 "Read here, sender not told yet" = "여기서 읽음, 상대는 아직 모름";
 
-"In the Draw tool, send an image as your doodle, from the gallery, Photos, stickers or paste, with a built-in crop and background removal editor" = "그리기 도구에서 이미지를 그림으로 보내기, 갤러리·사진·스티커 또는 붙여넣기에서, 자르기 및 배경 제거 편집기 내장";
 "Draw a line or shape, then tap Send and pick where to get the image from: gallery, Photos, stickers or paste.\n\nThe image takes the place of what you drew and matches its position and size, so draw bigger for a bigger image.\n\nRestart Instagram for it to take effect." = "선이나 도형을 그린 다음 보내기를 누르고 이미지를 가져올 위치를 선택하세요: 갤러리, 사진, 스티커 또는 붙여넣기.\n\n이미지는 그린 자리를 대체하며 위치와 크기를 그대로 따르므로, 크게 그리면 이미지도 커집니다.\n\n적용하려면 Instagram을 다시 시작하세요.";
 
 "Send image as drawing" = "이미지를 그림으로 보내기";
@@ -1713,6 +1741,67 @@
 "Tap to record" = "탭하여 녹음";
 "Microphone access denied" = "마이크 접근이 거부됨";
 "Alien" = "외계인";
+"Export chat" = "채팅 내보내기";
+"Exporting chat…" = "채팅 내보내는 중…";
+"Export failed" = "내보내기 실패";
+"%lu messages" = "메시지 %lu개";
+"Last %@ messages" = "최근 메시지 %@개";
+"Story reply" = "스토리 답장";
+"Send an image in place of your drawing, at the size and spot you drew" = "그린 그림 대신 이미지를 보내요. 그린 크기와 위치에 맞춰요";
+"%lu exports" = "내보내기 %lu개";
+"Calls and events" = "통화 및 이벤트";
+"Chat page" = "채팅 페이지";
+"Chats you saved as text, HTML, PDF and more" = "텍스트, HTML, PDF 등으로 저장한 채팅";
+"Days" = "일 수";
+"Export a chat from the + button in any chat" = "채팅의 + 버튼에서 내보낼 수 있어요";
+"Export again" = "다시 내보내기";
+"Exported chats" = "내보낸 채팅";
+"File not found" = "파일을 찾을 수 없어요";
+"Last %@ days" = "최근 %@일";
+"Links to photos, videos and voice. They expire after a while" = "사진, 동영상, 음성 링크. 시간이 지나면 만료돼요";
+"Media links" = "미디어 링크";
+"No exported chats" = "내보낸 채팅이 없어요";
+"No messages match" = "일치하는 메시지가 없어요";
+"Replies" = "답장";
+"Search chats" = "채팅 검색";
+"Save a chat as text, HTML, PDF and more from the + button" = "+ 버튼에서 채팅을 텍스트, HTML, PDF 등으로 저장";
+"%lu media" = "미디어 %lu개";
+"Export chat is off" = "채팅 내보내기가 꺼져 있습니다";
+"Export chat is off · Tap to turn on" = "채팅 내보내기 꺼짐 · 탭해서 켜기";
+"For spreadsheets and other apps" = "스프레드시트와 다른 앱용";
+"Keep at least one person" = "최소 한 명은 남겨 두세요";
+"Looks like the chat and opens in any browser" = "채팅처럼 보이고 어떤 브라우저에서도 열립니다";
+"Plain text that opens anywhere" = "어디서나 열리는 일반 텍스트";
+"Ready to print or send" = "인쇄하거나 보내기 좋습니다";
+"The newest %@ messages" = "최근 메시지 %@개";
+"Turn it on to get Export chat in the + menu of every chat." = "켜면 모든 채팅의 + 메뉴에 채팅 내보내기가 나타납니다.";
+"Turn someone off to leave out their messages. Replies to them still show what they said." = "끈 사람의 메시지는 빠집니다. 그 사람에게 한 답장에는 원래 말이 그대로 보입니다.";
+"You can leave the chat or Instagram while it runs. If you swipe Instagram away, it starts again the next time you open it." = "실행 중에 채팅이나 Instagram을 나가도 됩니다. Instagram을 쓸어서 종료하면 다음에 열 때 다시 시작합니다.";
+"You can leave the chat while it runs. Turn this on to keep going outside Instagram. If you swipe Instagram away, it starts again the next time you open it." = "실행 중에 채팅을 나가도 됩니다. Instagram 밖에서도 계속하려면 켜세요. Instagram을 쓸어서 종료하면 다음에 열 때 다시 시작합니다.";
+"Also saves each photo and video to these places, with who sent it and when" = "사진과 동영상을 이곳에도 저장합니다. 보낸 사람과 시간도 함께";
+"Copy media to" = "미디어 복사 위치";
+"ID %@" = "ID %@";
+"Instagram asked to slow down. Resuming at %@" = "Instagram이 속도를 줄이라고 요청했습니다. %@에 다시 시작합니다";
+"Keeps only messages of these kinds. A keyword keeps only messages that have it, leave it empty for all." = "이 종류의 메시지만 남깁니다. 키워드를 넣으면 그 단어가 있는 메시지만 남기고, 비우면 전부 남깁니다.";
+"Keyword" = "키워드";
+"No media in these messages" = "이 메시지에는 미디어가 없습니다";
+"Only the messages, as a file" = "메시지만 파일로";
+"Only the photos, videos, voice messages and GIFs, without the messages" = "사진, 동영상, 음성 메시지, GIF만, 메시지 없이";
+"Save media to Gallery" = "미디어를 갤러리에 저장";
+"Save media to Photos" = "미디어를 사진에 저장";
+"The messages as a file, with photos, videos, voice messages and GIFs next to it. Shared as a ZIP" = "메시지를 파일로, 사진·동영상·음성 메시지·GIF와 함께. ZIP으로 공유";
+"View media" = "미디어 보기";
+"Everything as a ZIP" = "전체를 ZIP으로";
+"Export chat in the + menu" = "+ 메뉴에 채팅 내보내기";
+"Save as" = "다른 형식으로 저장";
+"Exporting %lu chats · %ld%%" = "채팅 %lu개 내보내는 중 · %ld%%";
+"Exporting %@ · %ld%%" = "%@ 내보내는 중 · %ld%%";
+"Exporting a chat · %ld%%" = "채팅 내보내는 중 · %ld%%";
+"It keeps going while you use Instagram. It shows up here when it's done." = "Instagram을 쓰는 동안에도 계속됩니다. 끝나면 여기에 나타납니다.";
+"Stop export" = "내보내기 중지";
+"Open in Instagram" = "Instagram에서 열기";
+"Export paused. It picks up when you reopen Instagram on @%@." = "내보내기가 일시 중지되었습니다. @%@ 계정으로 Instagram을 다시 열면 이어집니다.";
+"The whole chat, up to its newest 20,000 messages. Long chats take a while." = "채팅 전체, 최신 메시지 20,000개까지. 긴 채팅은 시간이 걸립니다.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                INSTANTS                                  //
@@ -2039,7 +2128,6 @@
 "New messages in hidden chats don't count on the messages tab" = "숨긴 채팅의 새 메시지는 메시지 탭에 표시되지 않아요";
 "Also hide them when sharing posts and reels" = "게시물과 릴스 공유 시에도 숨기기";
 "Hide message preview" = "메시지 미리보기 숨기기";
-"Hide this chat?" = "이 채팅을 숨기시겠습니까?";
 "Idle timeout" = "대기 시간 초과";
 "Instagram" = "Instagram";
 "Keep this target locked separately" = "이 대상을 별도로 잠금 유지";
@@ -2051,7 +2139,6 @@
 "Lock targets" = "잠금 대상";
 "Lock the tweak" = "트윅 잠금";
 "Lock this chat" = "이 채팅 잠금";
-"Lock this chat?" = "이 채팅을 잠그시겠습니까?";
 "Lock with passcode" = "암호로 잠금";
 "Locked chats" = "잠긴 채팅";
 "Long-press a chat to lock it individually" = "채팅을 길게 눌러 개별적으로 잠그세요";
@@ -2112,8 +2199,6 @@
 "Unlock Instagram" = "Instagram 잠금 해제";
 "Unlock this chat" = "이 채팅 잠금 해제";
 "Use %@" = "%@ 사용";
-"Username (looks up the DM thread) or raw thread ID" = "사용자 이름(DM 스레드 조회) 또는 스레드 ID 원본";
-"Username or thread ID" = "사용자 이름 또는 스레드 ID";
 "Wrong passcode" = "잘못된 암호";
 "Wrong passcode • %ld attempts" = "잘못된 암호 • %ld회 시도";
 "Passcode with Face ID or Touch ID for the app, settings, gallery, logs and chats." = "앱, 설정, 갤러리, 기록, 채팅용 암호(Face ID 또는 Touch ID 지원).";
@@ -2221,9 +2306,7 @@
 "Notify when done" = "완료 시 알림";
 "Remind me when due" = "예정일에 알림";
 "Back up now" = "지금 백업";
-"Backing up…" = "백업 중…";
 "Backups" = "백업";
-"Runs when Instagram opens and a backup is due. Find them in Files under On My iPhone › Instagram › RyukGram Backups." = "Instagram을 열 때 백업할 때가 되면 실행됩니다. 파일 앱의 나의 iPhone › Instagram › RyukGram Backups에 있습니다.";
 "Keep last" = "보관 개수";
 "Not enough free space" = "여유 공간이 부족합니다";
 "Backup saved" = "백업 저장됨";
@@ -2345,6 +2428,47 @@
 "Profile: %@" = "프로필: %@";
 "Auto-save stories" = "스토리 자동 저장";
 "Watched stories" = "시청한 스토리";
+"Readable ZIP" = "읽을 수 있는 ZIP";
+"Can't be restored" = "복원할 수 없음";
+"A plain ZIP with your media and data as normal files. It can't be imported back." = "미디어와 데이터를 일반 파일로 담은 ZIP입니다. 다시 가져올 수 없습니다.";
+"Google Drive" = "Google 드라이브";
+"Connect Google Drive" = "Google 드라이브 연결";
+"Disconnect" = "연결 해제";
+"Disconnect Google Drive?" = "Google 드라이브 연결을 해제할까요?";
+"Backups already in your Drive stay there." = "드라이브에 있는 백업은 그대로 남습니다.";
+"Backups go to a RyukGram Backups folder in your Drive. RyukGram can only see files it created there." = "백업은 드라이브의 RyukGram Backups 폴더에 저장됩니다. RyukGram은 직접 만든 파일만 볼 수 있습니다.";
+"Last upload failed: %@" = "마지막 업로드 실패: %@";
+"Google Drive is full" = "Google 드라이브 용량이 가득 찼습니다";
+"Sign in to Google Drive again" = "Google 드라이브에 다시 로그인하세요";
+"Couldn't reach Google Drive" = "Google 드라이브에 연결할 수 없습니다";
+"Google Drive isn't set up in this build" = "이 빌드에는 Google 드라이브가 설정되어 있지 않습니다";
+"Sign-in failed" = "로그인 실패";
+"Google Drive access not granted" = "Google 드라이브 접근이 허용되지 않았습니다";
+"Connect again and allow access to Google Drive." = "다시 연결하고 Google 드라이브 접근을 허용하세요.";
+"Google Drive connected" = "Google 드라이브 연결됨";
+"The upload didn't finish" = "업로드가 완료되지 않았습니다";
+"Uploading to Google Drive…" = "Google 드라이브에 업로드 중…";
+"Upload to Google Drive failed" = "Google 드라이브 업로드 실패";
+"Uploaded to Google Drive" = "Google 드라이브에 업로드됨";
+"%@ MB" = "%@MB";
+"Clean up" = "정리";
+"Clean up now" = "지금 정리";
+"Delete after" = "삭제 시점";
+"Delete backups older than this many days." = "이 일수보다 오래된 백업을 삭제합니다.";
+"This backup is bigger than your storage limit" = "이 백업이 저장 공간 한도보다 큽니다";
+"Also used for exports." = "내보내기에도 사용됩니다.";
+"Downloading backup" = "백업 다운로드 중";
+"Most space backups may use in each place, in MB." = "저장 위치마다 백업이 쓸 수 있는 최대 용량(MB).";
+"On this iPhone" = "이 iPhone";
+"Runs after every backup in each place, oldest first. The newest backup always stays." = "백업할 때마다 각 위치에서 오래된 것부터 정리합니다. 최신 백업은 항상 남습니다.";
+"Runs when Instagram opens and a backup is due. Backups on this iPhone are in Files under On My iPhone › Instagram › RyukGram Backups." = "백업 예정 시간이 지나고 Instagram을 열면 실행됩니다. 이 iPhone의 백업은 파일 › 나의 iPhone › Instagram › RyukGram Backups에 있습니다.";
+"Tap to cancel" = "탭하여 취소";
+"This iPhone" = "이 iPhone";
+"To upload on a schedule, pick Google Drive under Automatic backups › Save to." = "예약 업로드는 자동 백업 › 저장 위치에서 Google 드라이브를 선택하세요.";
+"Version in file name" = "파일 이름에 버전 포함";
+"Preparing %d%%" = "준비 중 %d%%";
+"Uploading %d%%" = "업로드 중 %d%%";
+"Cancel backup?" = "백업을 취소할까요?";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 ADVANCED                                 //
@@ -2566,12 +2690,12 @@
 "Install type" = "설치 방식";
 "Other tweaks" = "다른 트윅";
 "None found" = "없음";
-"Get the matching build from the RyukSign store or ask on Telegram." = "RyukSign 스토어에서 맞는 빌드를 받거나 텔레그램에 문의하세요.";
 "Tweaks" = "트윅";
 "Other tweaks can clash with RyukGram. Remove them if something breaks." = "다른 트윅이 RyukGram과 충돌할 수 있습니다. 문제가 생기면 제거하세요.";
 "Clear NEW tags" = "NEW 태그 지우기";
 "Restart notice on every page" = "모든 페이지에 재시작 알림 표시";
 "Keep pending restart changes pinned at the top of every settings page, not just the main one" = "재시작이 필요한 변경 사항을 메인뿐 아니라 모든 설정 페이지 상단에 고정해요";
+"Get the matching build from the RyukSign store or the official Telegram channel." = "맞는 빌드는 RyukSign 스토어 또는 공식 Telegram 채널에서 받으세요.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         ADVANCED EXPERIMENTAL                            //
@@ -2756,6 +2880,18 @@
 "Hold the heart on a story to send a super like" = "스토리의 하트를 길게 눌러 슈퍼 좋아요 보내기";
 "Friends row" = "친구 줄";
 "Notes, stories and Instants from friends in one row above your chats" = "친구의 노트, 스토리, Instants를 채팅 위 한 줄에";
+"Hold for 2x on feed videos" = "피드 동영상 길게 눌러 2배속";
+"Hold the left or right edge of a feed video" = "피드 동영상의 왼쪽이나 오른쪽 가장자리를 길게 누르세요";
+"Reels save button" = "릴스 저장 버튼";
+"Save a reel straight from the side buttons" = "측면 버튼에서 바로 릴스 저장";
+"Following and For you tabs" = "팔로잉 및 추천 탭";
+"Switch home feeds from tabs at the top" = "상단 탭으로 홈 피드 전환";
+"Explore shortcuts" = "탐색 바로가기";
+"History, Saved and more chips at the top of Explore" = "탐색 상단에 기록, 저장됨 등의 칩";
+"Full screen notes" = "전체 화면 노트";
+"Browse every note full screen from the notes row" = "노트 줄에서 모든 노트를 전체 화면으로 보기";
+"Profile tools" = "프로필 도구";
+"Your tools button and bigger highlights on profiles" = "프로필에 내 도구 버튼과 더 큰 하이라이트";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  DEBUG                                   //
@@ -2910,6 +3046,10 @@
 "Open in %@" = "%@에서 열기";
 "%@ isn't installed" = "%@이(가) 설치되지 않음";
 "Voice message" = "음성 메시지";
+"Mute song" = "노래 음소거";
+"Unmute song" = "노래 음소거 해제";
+"Song muted" = "노래를 음소거했습니다";
+"Song unmuted" = "노래 음소거를 해제했습니다";
 
 //////////////////////////////////////////////////////////////////////////////
 //                      STORIES & MESSAGES (FEATURES)                       //
@@ -3027,6 +3167,8 @@
 "Hide activity, typing, seen and story views for a while" = "잠시 활동, 입력 중, 읽음, 스토리 조회를 숨겨요";
 "Typing shown in this chat" = "이 채팅에서 입력 중 표시";
 "Typing hidden in this chat" = "이 채팅에서 입력 중 숨김";
+"Not sent" = "전송 안 됨";
+"Drop it next to a message that wasn't unsent" = "취소되지 않은 메시지 옆에 놓아 주세요";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               CHAT THEMES                                //
@@ -3041,7 +3183,6 @@
 "Couldn't import video" = "동영상을 가져올 수 없습니다";
 "Crop & resize" = "자르기 및 크기 조절";
 "Crop & trim" = "자르기 및 트림";
-"Enter a username, chat name, or thread ID." = "사용자 이름, 채팅 이름 또는 스레드 ID를 입력하세요.";
 "Group" = "그룹";
 "Their messages" = "상대방 메시지";
 "Your messages" = "내 메시지";
@@ -3067,7 +3208,6 @@
 "Theme collection" = "테마 모음";
 "That file isn't a chat theme." = "이 파일은 채팅 테마가 아닙니다.";
 "Text and icons" = "텍스트 및 아이콘";
-"Single chats" = "개별 채팅";
 "Pick a chat to give it a look of its own. Every other chat keeps the all-chats theme." = "채팅을 골라 고유한 모습을 지정하세요. 나머지 채팅은 전체 채팅 테마를 유지합니다.";
 "No chats with their own theme" = "자체 테마가 있는 채팅 없음";
 "%lu chats" = "채팅 %lu개";
@@ -3175,6 +3315,7 @@
 "%@ light" = "%@ 라이트";
 "%@ dark" = "%@ 다크";
 "Pop" = "팝";
+"Paper" = "페이퍼";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             GENERAL FEATURES                             //
@@ -3306,17 +3447,18 @@
 "Day & night" = "낮과 밤";
 "Day theme" = "낮 테마";
 "Night theme" = "밤 테마";
-"A theme you pick yourself stays until the next switch. Fonts change after a restart." = "직접 고른 테마는 다음 전환까지 유지됩니다. 글꼴은 재시작 후 바뀝니다.";
 "Day starts" = "낮 시작";
 "Night starts" = "밤 시작";
 "Light & dark" = "라이트 및 다크";
 "Wins over the background on that tab." = "해당 탭에서는 배경보다 우선합니다.";
 "Night" = "밤";
-"Pure black shows in dark mode. Pick + for your own color or gradient." = "순수 블랙은 다크 모드에서 표시됩니다. +를 눌러 직접 색이나 그라데이션을 고르세요.";
 "Per screen" = "화면별";
-"Colors here win over the background on that screen." = "여기 색은 해당 화면에서 배경보다 우선합니다.";
 "Home" = "홈";
 "Your theme as it is set right now. Swipe to see each screen." = "지금 설정된 테마입니다. 밀어서 각 화면을 확인하세요.";
+"Story rings" = "스토리 링";
+"Unseen" = "안 본 스토리";
+"Hide comment box" = "댓글 입력창 숨기기";
+"Removes the typing bar under comments" = "댓글 아래 입력 바를 없애요";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            PROFILE ANALYZER                              //
@@ -3520,7 +3662,6 @@
 "No results" = "결과 없음";
 "No scan yet" = "분석 기록 없음";
 "Not following you back" = "맞팔하지 않음";
-"Not verified only" = "미인증 계정만";
 "Nothing is uploaded — everything stays on this device and can be wiped from the trash icon." = "업로드되지 않습니다 — 모든 데이터는 이 기기에 저장되며 휴지통 아이콘으로 삭제할 수 있습니다.";
 "Nothing was applied." = "적용된 내용이 없습니다.";
 "OK" = "확인";
@@ -3529,7 +3670,6 @@
 "Posts" = "게시물";
 "Previous scan" = "이전 스캔";
 "Private account" = "비공개 계정";
-"Private only" = "비공개만";
 "Profile Analyzer" = "프로필 분석";
 "Profile Analyzer data" = "프로필 분석 데이터";
 "Profile updates" = "프로필 변경";
@@ -3584,7 +3724,6 @@
 "Username Z → A" = "아이디 Z → A";
 "Username, name or picture changes" = "아이디·이름·사진 변경";
 "Using %@ across %lu snapshots." = "스냅샷 %2$lu개에서 %1$@ 사용 중.";
-"Verified only" = "인증 계정만";
 "Visited" = "방문함";
 "Visited profiles" = "방문한 프로필";
 "We refuse to run when the follower count exceeds %ld to avoid Instagram rate limits." = "Instagram API 제한을 피하기 위해 팔로워 수가 %ld명을 초과하면 실행하지 않습니다.";
@@ -3663,6 +3802,9 @@
 "Added to this list" = "이 목록에 추가됨";
 "Added %@" = "추가: %@";
 "Since %@" = "%@ 이후";
+"Instagram's count changed, your followers list didn't" = "Instagram 숫자는 바뀌었지만 팔로워 목록은 그대로예요";
+"Not verified" = "인증되지 않음";
+"Group by" = "그룹 기준";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         SETTINGS VIEWS & DIALOGS                         //
@@ -3671,7 +3813,6 @@
 
 "Add chat" = "채팅 추가";
 "Add custom domain" = "사용자 지정 도메인 추가";
-"Add to list?" = "목록에 추가하시겠습니까?";
 "Add user" = "사용자 추가";
 "Apply" = "적용";
 "Apply to" = "다음에 적용";
@@ -3722,7 +3863,6 @@
 "Time" = "시간";
 "Use this location" = "이 위치 사용";
 "User '%@' not found" = "'%@' 사용자를 찾을 수 없습니다";
-"Username (A–Z)" = "사용자명 (가나다)";
 "Within %ld days" = "%ld일 이내";
 "Within 1 day" = "1일 이내";
 "Privacy & control" = "개인정보 및 제어";
@@ -3801,6 +3941,16 @@
 "%lu members" = "멤버 %lu명";
 "Each new story is kept once" = "새 스토리를 한 번씩 저장";
 "Auto-save their stories" = "스토리 자동 저장";
+"Searched %@ posts" = "게시물 %@개 검색함";
+"Searched all %@ posts" = "게시물 %@개 모두 검색함";
+"Couldn't load posts" = "게시물을 불러올 수 없습니다";
+"No posts" = "게시물 없음";
+"Caption" = "캡션";
+"Collaborators" = "협업자";
+"Searched %@ of %@ posts" = "게시물 %2$@개 중 %1$@개 검색함";
+"1 match" = "1개 일치";
+"%@ matches" = "%@개 일치";
+"Use # for hashtags and @ for people" = "해시태그는 #, 사람은 @를 사용하세요";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                   MISC                                   //
@@ -3995,10 +4145,10 @@
 "Reporting a bug?" = "버그를 신고하나요?";
 "Add your report to the post so we have your versions and settings." = "버전과 설정을 알 수 있도록 게시물에 리포트를 추가하세요.";
 "Just open Telegram" = "텔레그램만 열기";
-"Some features may not work. Get the build for your Instagram from the RyukSign store or ask on Telegram." = "일부 기능이 작동하지 않을 수 있습니다. RyukSign 스토어에서 맞는 빌드를 받거나 텔레그램에 문의하세요.";
 "Made for" = "대상 버전";
 "You have" = "현재 버전";
 "Ukrainian translation" = "우크라이나어 번역";
+"Some features may not work. Get the build for your Instagram from the RyukSign store or the official Telegram channel." = "일부 기능이 작동하지 않을 수 있습니다. 사용 중인 Instagram용 빌드는 RyukSign 스토어 또는 공식 Telegram 채널에서 받으세요.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             HD DOWNLOADS                                 //
@@ -4251,6 +4401,7 @@
 "Same as %@" = "%@과(와) 동일";
 "Every RyukGram button here follows this." = "여기의 모든 RyukGram 버튼이 이 설정을 따릅니다.";
 "Set the action button apart from the rest." = "액션 버튼만 다르게 설정합니다.";
+"Turn on Search posts in Profile" = "프로필에서 게시물 검색을 켜세요";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 GALLERY                                  //
@@ -4614,6 +4765,13 @@
 "Modern" = "모던";
 "Typewriter" = "타자기";
 "Script" = "필기체";
+"Share as ZIP" = "ZIP으로 공유";
+"20 or more files" = "파일 20개 이상";
+"Confirm sharing and saving" = "공유 및 저장 확인";
+"Share %lu file(s)?" = "파일 %lu개를 공유할까요?";
+"Share %lu file(s) as ZIP?" = "파일 %lu개를 ZIP으로 공유할까요?";
+"Make GIF" = "GIF 만들기";
+"Small" = "작게";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              HOME SHORTCUT                               //
@@ -4687,6 +4845,10 @@
 "A button at the top of Settings and activity" = "설정 및 활동 상단의 버튼";
 "In the shake menu" = "흔들기 메뉴에서";
 "A button in the menu that opens when you shake your phone" = "휴대폰을 흔들면 열리는 메뉴의 버튼";
+"A color sets light or dark for the whole app. Pick + for your own color or gradient." = "색상이 앱 전체의 라이트 또는 다크를 정해요. +로 나만의 색이나 그라데이션을 고르세요.";
+"Day look" = "낮 테마";
+"Night look" = "밤 테마";
+"What you pick on the Theme page saves to the current day or night slot. Fonts change after a restart." = "테마 페이지에서 고른 항목은 현재 낮 또는 밤 슬롯에 저장됩니다. 글꼴은 재시작 후 바뀝니다.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              NOTIFICATIONS                               //
@@ -4717,7 +4879,6 @@
 "Bubble downloads" = "버블 다운로드";
 "Pill downloads" = "알약 다운로드";
 "Pill" = "알약";
-"Cancel download" = "다운로드 취소";
 "Routing" = "라우팅";
 "Style" = "스타일";
 "Position" = "위치";
@@ -4935,7 +5096,6 @@
 "Hide name and text" = "이름과 텍스트 숨기기";
 "Applies to push notifications and in-app banners." = "푸시 알림과 앱 내 배너에 적용됩니다.";
 "Push notifications need the notification extension, see Notification check." = "푸시 알림에는 알림 확장이 필요합니다. 알림 확인을 참고하세요.";
-"Group chats are set from their + menu." = "그룹 채팅은 해당 채팅의 + 메뉴에서 설정하세요.";
 "No chat found" = "채팅을 찾을 수 없음";
 "Deliver quietly" = "조용히 전달";
 "No banner or sound, still in Notification Center" = "배너와 소리 없이 알림 센터에만 표시";
@@ -4985,6 +5145,27 @@
 "Instagram toasts" = "Instagram 토스트";
 "Classic" = "클래식";
 "Shows the sender's profile picture on DM notifications, even where Instagram leaves it out." = "Instagram이 표시하지 않는 경우에도 DM 알림에 보낸 사람의 프로필 사진을 표시합니다.";
+"To @%@" = "@%@님에게";
+"Other progress" = "기타 진행 상황";
+"Same" = "동일";
+"Backups, Google Drive, cache clearing and other long tasks. Same follows downloads." = "백업, Google 드라이브, 캐시 정리 등 오래 걸리는 작업. 동일은 다운로드 설정을 따릅니다.";
+"Cancel all" = "모두 취소";
+"Chat export" = "채팅 내보내기";
+"Spam protection" = "스팸 방지";
+"Fewer alerts when someone sends many messages in a row" = "누군가 메시지를 연달아 보낼 때 알림을 줄입니다";
+"Messages past the limit still reach Notification Center, without sound or banner." = "한도를 넘은 메시지도 알림 센터에는 도착하며, 소리와 배너만 없습니다.";
+"Give one chat its own limit, or turn it off there, from Per-chat settings." = "채팅별 설정에서 특정 채팅에 따로 한도를 주거나 끌 수 있습니다.";
+"Alerts allowed" = "허용 알림 수";
+"Alerts allowed in each time window." = "각 시간 범위에서 허용할 알림 수입니다.";
+"Time window" = "시간 범위";
+"Time window in seconds." = "시간 범위(초)입니다.";
+"Messages in a burst" = "연달아 온 메시지";
+"Keep separate" = "따로 표시";
+"Merge into one" = "하나로 합치기";
+"One notification that grows with each message" = "메시지마다 늘어나는 알림 하나";
+"Extra messages arrive without sound or banner" = "초과 메시지는 소리와 배너 없이 도착";
+"%1$@ per %2$@" = "%2$@마다 %1$@개";
+"Chat name, username or link" = "채팅 이름, 사용자 이름 또는 링크";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              READ RECEIPTS                               //
@@ -5070,21 +5251,31 @@
 "Full reset to a brand-new device" = "완전히 새 기기로 전체 초기화";
 "Device ID" = "기기 ID";
 "Hide button until relaunch" = "재시작할 때까지 버튼 숨기기";
-"Device identity" = "기기 신원";
-"Masked" = "마스킹됨";
-"Real" = "실제";
 "Show button on login screen" = "로그인 화면에 버튼 표시";
 "Floating Device ID button while signed out" = "로그아웃 상태에서 떠 있는 기기 ID 버튼";
 "Masks the identifiers Instagram uses to fingerprint this device: device ID, family device ID, vendor ID and machine ID. Changes apply after a relaunch. The same controls appear on the login screen." = "Instagram이 이 기기를 식별하는 데 사용하는 식별자(기기 ID, 패밀리 기기 ID, 벤더 ID, 머신 ID)를 마스킹합니다. 변경 사항은 다시 실행한 후 적용됩니다. 동일한 제어 항목이 로그인 화면에도 표시됩니다.";
 "Forgets every saved login, cookie and the stored device identity, then relaunches so Instagram starts as a brand-new device. You'll sign in again afterwards." = "저장된 모든 로그인 정보, 쿠키, 저장된 기기 신원을 잊은 다음 다시 실행하여 Instagram이 완전히 새 기기로 시작되도록 합니다. 이후 다시 로그인해야 합니다.";
 "Rolls a fresh device ID, family device ID, vendor ID and clears the machine ID so Instagram re-registers as a new device. Or also wipe saved logins for a full reset." = "새 기기 ID, 패밀리 기기 ID, 벤더 ID를 생성하고 머신 ID를 지워 Instagram이 새 기기로 다시 등록되도록 합니다. 또는 저장된 로그인 정보까지 지워 전체 초기화할 수 있습니다.";
 "Apple attestation" = "Apple 증명";
-"Blocks Instagram's Apple device attestation (DeviceCheck and App Attest). These are bound to the hardware and can't be changed, so they keep linking the device across resets. Blocking makes Instagram see a device that doesn't support them. Only works while masking is on." = "Instagram의 Apple 기기 증명(DeviceCheck 및 App Attest)을 차단합니다. 이 항목들은 하드웨어에 묶여 있어 변경할 수 없으므로 초기화해도 기기를 계속 연결시킵니다. 차단하면 Instagram이 이를 지원하지 않는 기기로 인식합니다. 마스킹이 켜져 있을 때만 작동합니다.";
 "Block Apple device attestation" = "Apple 기기 증명 차단";
 "Stop the hardware attestation that links the device" = "기기를 연결시키는 하드웨어 증명 중지";
 "Block Apple attestation: %@" = "Apple 증명 차단: %@";
 "Attestation blocked" = "증명 차단됨";
 "Attestation allowed" = "증명 허용됨";
+"New masked device" = "새 위장 기기";
+"Device model" = "기기 모델";
+"Clearing also removes Instagram's trust token, secure device ID, reinstall markers and their iCloud copies, so a new device isn't linked back to the old one." = "지우면 Instagram의 신뢰 토큰, 보안 기기 ID, 재설치 표식과 그 iCloud 사본까지 제거되어 새 기기가 이전 기기와 연결되지 않습니다.";
+"Enter a real iPhone's values so they stay consistent." = "일관성을 위해 실제 iPhone의 값을 입력하세요.";
+"Model identifier" = "모델 식별자";
+"iOS version" = "iOS 버전";
+"Scale" = "배율";
+"A smaller device reports a lower resolution, which can lower media quality." = "더 작은 기기는 더 낮은 해상도를 보고하므로 미디어 품질이 낮아질 수 있습니다.";
+"Masking on" = "마스킹 켬";
+"Masking off" = "마스킹 끔";
+"Reporting your real device identity" = "실제 기기 식별 정보를 보고 중";
+"Identifiers masked" = "식별자 마스킹됨";
+"Hardware" = "하드웨어";
+"Both apply while masking is on. Apple attestation is tied to the hardware and survives resets, so blocking it makes Instagram see a device without it." = "둘 다 마스킹이 켜져 있을 때 적용됩니다. Apple 증명은 하드웨어에 묶여 초기화 후에도 남으므로, 차단하면 Instagram에는 지원하지 않는 기기로 보입니다.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         FOLLOW REQUESTS TRACKER                          //

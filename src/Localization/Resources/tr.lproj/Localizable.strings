@@ -423,6 +423,12 @@
 "Silent shutter" = "Sessiz deklanşör";
 "No click when you take a photo in Instagram's camera" = "Instagram kamerasında fotoğraf çekerken tık sesi yok";
 "Hides your recent searches and stops saving new ones" = "Son aramalarını gizler ve yenilerini kaydetmez";
+"Turn on %@ first" = "Önce %@ açın";
+"%@ already covers this" = "%@ bunu zaten kapsıyor";
+"Hide GIF and photo comments" = "GIF ve fotoğraf yorumlarını gizle";
+"Removes comments that have a GIF or photo" = "GIF ya da fotoğraf içeren yorumları kaldırır";
+"Sort comments" = "Yorumları sırala";
+"Adds Instagram's sort menu to comments and remembers your pick" = "Yorumlara Instagram'ın sıralama menüsünü ekler ve seçimini hatırlar";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               DATE FORMAT                                //
@@ -647,6 +653,14 @@
 "Reels and stories open at the same spot, in Expand and PiP" = "Reels ve hikayeler Genişlet ve PiP'de aynı yerden açılır";
 "GIF from link" = "Bağlantıdan GIF";
 "Paste a Giphy link or ID into any GIF search to use that GIF" = "O GIF'i kullanmak için herhangi bir GIF aramasına Giphy bağlantısı veya kimliği yapıştır";
+"Muted songs" = "Sessize alınan şarkılar";
+"No muted songs" = "Sessize alınan şarkı yok";
+"Use Mute song in a reel, post or story menu. Everything with that song plays silent." = "Bir reel, gönderi veya hikaye menüsünde Şarkıyı sessize al seçeneğini kullan. O şarkıyı kullanan her şey sessiz oynatılır.";
+"Reels, posts and stories using these songs play muted." = "Bu şarkıları kullanan reels, gönderi ve hikayeler sessiz oynatılır.";
+"Watch again in feed" = "Akışta tekrar izle";
+"Replays the reel in place instead of opening Reels" = "Reels'i açmak yerine reel'i yerinde yeniden oynatır";
+"No Instagram prompts" = "Instagram uyarıları yok";
+"Hides cards like security update or turn on notifications" = "Güvenlik güncellemesi veya bildirimleri aç gibi kartları gizler";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  REELS                                   //
@@ -847,6 +861,8 @@
 "Continue watching on profiles" = "Profillerde izlemeye devam et";
 "A profile opened from a reel gets a button that jumps to that reel in their grid" = "Bir Reels videosundan açılan profilde, ızgarada o videoya atlayan bir düğme çıkar";
 "Just watched" = "Az önce izlendi";
+"Hide friend activity" = "Arkadaş etkinliğini gizle";
+"Removes Liked by, Followed by and Reposted by under reels" = "Reels altındaki Beğenen, Takip eden ve Yeniden paylaşan bilgisini kaldırır";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 PROFILE                                  //
@@ -931,6 +947,11 @@
 "Profile grids show squares instead of tall tiles" = "Profil ızgaraları uzun kutular yerine kare gösterir";
 "Replace with current" = "Mevcut olanla değiştir";
 "Save as preset" = "Ön ayar olarak kaydet";
+"Story likes show as hearts on your viewers." = "Hikaye beğenileri izleyicilerinde kalp olarak görünür.";
+"Hide story rings in lists" = "Listelerde hikaye halkalarını gizle";
+"Followers, search, activity and comments" = "Takipçiler, arama, etkinlik ve yorumlar";
+"Search posts" = "Gönderilerde ara";
+"Find posts by caption, tag or mention" = "Açıklama, etiket veya bahsetmeye göre gönderi bul";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            SAVING & DOWNLOADS                            //
@@ -1210,6 +1231,9 @@
 "3 hours" = "3 saat";
 "Disable swipe up to reply" = "Yukarı kaydırarak yanıtlamayı kapat";
 "Swiping up won't open the reply box or reactions" = "Yukarı kaydırmak yanıt kutusunu veya tepkileri açmaz";
+"Turned on so Hide watched stories knows what you watched. No seen receipt is sent." = "İzlenen hikayeleri gizle neyi izlediğini bilsin diye açıldı. Görüldü bilgisi gönderilmez.";
+"Hide reply box" = "Yanıt kutusunu gizle";
+"Removes Send message from other people's stories" = "Başkalarının hikayelerinden Mesaj gönder'i kaldırır";
 
 //////////////////////////////////////////////////////////////////////////////
 //                       MESSAGES — ACTIVITY NOTIFICATIONS                  //
@@ -1547,6 +1571,11 @@
 "Busiest day" = "En yoğun gün";
 "%@ deleted" = "%@ silindi";
 "Insights fill in once someone unsends a message." = "Biri mesaj gönderimini geri aldığında istatistikler görünür.";
+"Replied to you" = "Sana yanıt verdi";
+"Replied to %@" = "%@ kişisine yanıt verdi";
+"Drawing" = "Çizim";
+"Removed drawing" = "Çizimi kaldırdı";
+"Removed sticker" = "Çıkartmayı kaldırdı";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 MESSAGES                                 //
@@ -1573,7 +1602,6 @@
 "Off, sender isn't told" = "Kapalı, gönderen bilgilendirilmez";
 "Read here, sender not told yet" = "Burada okundu, gönderen henüz bilmiyor";
 
-"In the Draw tool, send an image as your doodle, from the gallery, Photos, stickers or paste, with a built-in crop and background removal editor" = "Çizim aracında bir görseli çizim olarak gönder; galeri, Fotoğraflar, sticker veya yapıştırdan; kırpma ve arka plan kaldırma düzenleyicisiyle";
 "Draw a line or shape, then tap Send and pick where to get the image from: gallery, Photos, stickers or paste.\n\nThe image takes the place of what you drew and matches its position and size, so draw bigger for a bigger image.\n\nRestart Instagram for it to take effect." = "Bir çizgi veya şekil çiz, sonra Gönder’e dokun ve görselin kaynağını seç: galeri, Fotoğraflar, sticker veya yapıştır.\n\nGörsel, çizdiğin şeyin yerini alır ve konumu ile boyutunu kullanır; daha büyük çizersen görsel de büyük olur.\n\nUygulanması için Instagram’ı yeniden başlat.";
 
 "Send image as drawing" = "Görseli çizim olarak gönder";
@@ -1713,6 +1741,67 @@
 "Tap to record" = "Kaydetmek için dokun";
 "Microphone access denied" = "Mikrofon erişimi reddedildi";
 "Alien" = "Uzaylı";
+"Export chat" = "Sohbeti dışa aktar";
+"Exporting chat…" = "Sohbet dışa aktarılıyor…";
+"Export failed" = "Dışa aktarma başarısız";
+"%lu messages" = "%lu mesaj";
+"Last %@ messages" = "Son %@ mesaj";
+"Story reply" = "Hikaye yanıtı";
+"Send an image in place of your drawing, at the size and spot you drew" = "Çizimin yerine görsel gönder, çizdiğin boyut ve konumda";
+"%lu exports" = "%lu dışa aktarma";
+"Calls and events" = "Aramalar ve olaylar";
+"Chat page" = "Sohbet sayfası";
+"Chats you saved as text, HTML, PDF and more" = "Metin, HTML, PDF ve daha fazlası olarak kaydettiğin sohbetler";
+"Days" = "Gün";
+"Export a chat from the + button in any chat" = "Herhangi bir sohbetteki + düğmesinden dışa aktar";
+"Export again" = "Yeniden dışa aktar";
+"Exported chats" = "Dışa aktarılan sohbetler";
+"File not found" = "Dosya bulunamadı";
+"Last %@ days" = "Son %@ gün";
+"Links to photos, videos and voice. They expire after a while" = "Fotoğraf, video ve ses bağlantıları. Bir süre sonra geçersiz olur";
+"Media links" = "Medya bağlantıları";
+"No exported chats" = "Dışa aktarılan sohbet yok";
+"No messages match" = "Eşleşen mesaj yok";
+"Replies" = "Yanıtlar";
+"Search chats" = "Sohbet ara";
+"Save a chat as text, HTML, PDF and more from the + button" = "Bir sohbeti + düğmesinden metin, HTML, PDF ve daha fazlası olarak kaydet";
+"%lu media" = "%lu medya";
+"Export chat is off" = "Sohbeti dışa aktar kapalı";
+"Export chat is off · Tap to turn on" = "Sohbeti dışa aktar kapalı · Açmak için dokun";
+"For spreadsheets and other apps" = "Tablolar ve diğer uygulamalar için";
+"Keep at least one person" = "En az bir kişi bırak";
+"Looks like the chat and opens in any browser" = "Sohbet gibi görünür ve her tarayıcıda açılır";
+"Plain text that opens anywhere" = "Her yerde açılan düz metin";
+"Ready to print or send" = "Yazdırmaya veya göndermeye hazır";
+"The newest %@ messages" = "En yeni %@ mesaj";
+"Turn it on to get Export chat in the + menu of every chat." = "Açarsan her sohbetin + menüsünde Sohbeti dışa aktar görünür.";
+"Turn someone off to leave out their messages. Replies to them still show what they said." = "Birini kapatırsan mesajları dışarıda kalır. Ona verilen yanıtlar söylediğini yine gösterir.";
+"You can leave the chat or Instagram while it runs. If you swipe Instagram away, it starts again the next time you open it." = "Çalışırken sohbetten ya da Instagram’dan çıkabilirsin. Instagram’ı kaydırarak kapatırsan bir sonraki açılışta yeniden başlar.";
+"You can leave the chat while it runs. Turn this on to keep going outside Instagram. If you swipe Instagram away, it starts again the next time you open it." = "Çalışırken sohbetten çıkabilirsin. Instagram dışında da devam etmesi için bunu aç. Instagram’ı kaydırarak kapatırsan bir sonraki açılışta yeniden başlar.";
+"Also saves each photo and video to these places, with who sent it and when" = "Her fotoğraf ve videoyu ayrıca buralara, gönderen ve zamanla kaydeder";
+"Copy media to" = "Medyayı kopyala";
+"ID %@" = "ID %@";
+"Instagram asked to slow down. Resuming at %@" = "Instagram yavaşlamamızı istedi. %@ itibarıyla devam edilecek";
+"Keeps only messages of these kinds. A keyword keeps only messages that have it, leave it empty for all." = "Yalnızca bu türdeki mesajları tutar. Anahtar kelime yalnızca onu içeren mesajları tutar, hepsi için boş bırak.";
+"Keyword" = "Anahtar kelime";
+"No media in these messages" = "Bu mesajlarda medya yok";
+"Only the messages, as a file" = "Yalnızca mesajlar, dosya olarak";
+"Only the photos, videos, voice messages and GIFs, without the messages" = "Yalnızca fotoğraflar, videolar, sesli mesajlar ve GIF’ler, mesajlar olmadan";
+"Save media to Gallery" = "Medyayı Galeri’ye kaydet";
+"Save media to Photos" = "Medyayı Fotoğraflar’a kaydet";
+"The messages as a file, with photos, videos, voice messages and GIFs next to it. Shared as a ZIP" = "Mesajlar dosya olarak, yanında fotoğraflar, videolar, sesli mesajlar ve GIF’ler. ZIP olarak paylaşılır";
+"View media" = "Medyayı görüntüle";
+"Everything as a ZIP" = "Hepsi ZIP olarak";
+"Export chat in the + menu" = "+ menüsünde Sohbeti dışa aktar";
+"Save as" = "Farklı kaydet";
+"Exporting %lu chats · %ld%%" = "%lu sohbet dışa aktarılıyor · %ld%%";
+"Exporting %@ · %ld%%" = "%@ dışa aktarılıyor · %ld%%";
+"Exporting a chat · %ld%%" = "Sohbet dışa aktarılıyor · %ld%%";
+"It keeps going while you use Instagram. It shows up here when it's done." = "Instagram’ı kullanırken devam eder. Bitince burada görünür.";
+"Stop export" = "Dışa aktarmayı durdur";
+"Open in Instagram" = "Instagram’da aç";
+"Export paused. It picks up when you reopen Instagram on @%@." = "Dışa aktarma duraklatıldı. Instagram'ı @%@ hesabında yeniden açınca devam eder.";
+"The whole chat, up to its newest 20,000 messages. Long chats take a while." = "Sohbetin tamamı, en yeni 20.000 mesaja kadar. Uzun sohbetler biraz sürer.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                INSTANTS                                  //
@@ -2039,7 +2128,6 @@
 "New messages in hidden chats don't count on the messages tab" = "Gizli sohbetlerdeki yeni mesajlar mesajlar sekmesinde sayılmaz";
 "Also hide them when sharing posts and reels" = "Gönderi ve reels paylaşırken de gizle";
 "Hide message preview" = "Mesaj önizlemesini gizle";
-"Hide this chat?" = "Bu sohbet gizlensin mi?";
 "Idle timeout" = "Boşta kalma süresi";
 "Instagram" = "Instagram";
 "Keep this target locked separately" = "Bu hedefi ayrı olarak kilitli tut";
@@ -2051,7 +2139,6 @@
 "Lock targets" = "Kilit hedefleri";
 "Lock the tweak" = "Tweak’i kilitle";
 "Lock this chat" = "Bu sohbeti kilitle";
-"Lock this chat?" = "Bu sohbet kilitlensin mi?";
 "Lock with passcode" = "Şifre ile kilitle";
 "Locked chats" = "Kilitli sohbetler";
 "Long-press a chat to lock it individually" = "Bireysel olarak kilitlemek için bir sohbete uzun basın";
@@ -2112,8 +2199,6 @@
 "Unlock Instagram" = "Instagram kilidini aç";
 "Unlock this chat" = "Bu sohbetin kilidini aç";
 "Use %@" = "%@ kullan";
-"Username (looks up the DM thread) or raw thread ID" = "Kullanıcı adı (DM sohbetini bulur) veya ham sohbet kimliği";
-"Username or thread ID" = "Kullanıcı adı veya sohbet kimliği";
 "Wrong passcode" = "Yanlış şifre";
 "Wrong passcode • %ld attempts" = "Yanlış parola • %ld deneme";
 "Passcode with Face ID or Touch ID for the app, settings, gallery, logs and chats." = "Uygulama, ayarlar, galeri, kayıtlar ve sohbetler için Face ID veya Touch ID ile parola.";
@@ -2221,9 +2306,7 @@
 "Notify when done" = "Bitince bildir";
 "Remind me when due" = "Zamanı gelince hatırlat";
 "Back up now" = "Şimdi yedekle";
-"Backing up…" = "Yedekleniyor…";
 "Backups" = "Yedekler";
-"Runs when Instagram opens and a backup is due. Find them in Files under On My iPhone › Instagram › RyukGram Backups." = "Instagram açıldığında yedek zamanı geldiyse çalışır. Dosyalar'da iPhone'umda › Instagram › RyukGram Backups altında bulunur.";
 "Keep last" = "Son kaç tanesi saklansın";
 "Not enough free space" = "Yeterli boş alan yok";
 "Backup saved" = "Yedek kaydedildi";
@@ -2345,6 +2428,47 @@
 "Profile: %@" = "Profil: %@";
 "Auto-save stories" = "Hikayeleri otomatik kaydet";
 "Watched stories" = "İzlenen hikayeler";
+"Readable ZIP" = "Okunabilir ZIP";
+"Can't be restored" = "Geri yüklenemez";
+"A plain ZIP with your media and data as normal files. It can't be imported back." = "Medyan ve verilerin normal dosyalar olarak bulunduğu düz bir ZIP. Geri içe aktarılamaz.";
+"Google Drive" = "Google Drive";
+"Connect Google Drive" = "Google Drive'ı bağla";
+"Disconnect" = "Bağlantıyı kes";
+"Disconnect Google Drive?" = "Google Drive bağlantısı kesilsin mi?";
+"Backups already in your Drive stay there." = "Drive'daki yedekler orada kalır.";
+"Backups go to a RyukGram Backups folder in your Drive. RyukGram can only see files it created there." = "Yedekler Drive'daki RyukGram Backups klasörüne gider. RyukGram yalnızca orada oluşturduğu dosyaları görebilir.";
+"Last upload failed: %@" = "Son yükleme başarısız: %@";
+"Google Drive is full" = "Google Drive dolu";
+"Sign in to Google Drive again" = "Google Drive'a tekrar giriş yap";
+"Couldn't reach Google Drive" = "Google Drive'a ulaşılamadı";
+"Google Drive isn't set up in this build" = "Google Drive bu sürümde ayarlanmamış";
+"Sign-in failed" = "Giriş başarısız";
+"Google Drive access not granted" = "Google Drive erişimi verilmedi";
+"Connect again and allow access to Google Drive." = "Tekrar bağlan ve Google Drive erişimine izin ver.";
+"Google Drive connected" = "Google Drive bağlandı";
+"The upload didn't finish" = "Yükleme tamamlanmadı";
+"Uploading to Google Drive…" = "Google Drive'a yükleniyor…";
+"Upload to Google Drive failed" = "Google Drive'a yükleme başarısız";
+"Uploaded to Google Drive" = "Google Drive'a yüklendi";
+"%@ MB" = "%@ MB";
+"Clean up" = "Temizlik";
+"Clean up now" = "Şimdi temizle";
+"Delete after" = "Şu süreden sonra sil";
+"Delete backups older than this many days." = "Bu kadar günden eski yedekleri sil.";
+"This backup is bigger than your storage limit" = "Bu yedek depolama sınırından büyük";
+"Also used for exports." = "Dışa aktarmalarda da kullanılır.";
+"Downloading backup" = "Yedek indiriliyor";
+"Most space backups may use in each place, in MB." = "Yedeklerin her yerde kullanabileceği en fazla alan, MB.";
+"On this iPhone" = "Bu iPhone'da";
+"Runs after every backup in each place, oldest first. The newest backup always stays." = "Her yedekten sonra her yerde en eskiden başlar. En yeni yedek her zaman kalır.";
+"Runs when Instagram opens and a backup is due. Backups on this iPhone are in Files under On My iPhone › Instagram › RyukGram Backups." = "Yedek zamanı geldiğinde Instagram açılınca çalışır. Bu iPhone'daki yedekler Dosyalar › iPhone'umda › Instagram › RyukGram Backups içindedir.";
+"Tap to cancel" = "İptal için dokun";
+"This iPhone" = "Bu iPhone";
+"To upload on a schedule, pick Google Drive under Automatic backups › Save to." = "Zamanlı yükleme için Otomatik yedekler › Kaydetme yeri altında Google Drive'ı seç.";
+"Version in file name" = "Dosya adında sürüm";
+"Preparing %d%%" = "Hazırlanıyor %%%d";
+"Uploading %d%%" = "Yükleniyor %%%d";
+"Cancel backup?" = "Yedekleme iptal edilsin mi?";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 ADVANCED                                 //
@@ -2566,12 +2690,12 @@
 "Install type" = "Kurulum türü";
 "Other tweaks" = "Diğer tweak’ler";
 "None found" = "Bulunamadı";
-"Get the matching build from the RyukSign store or ask on Telegram." = "Uygun derlemeyi RyukSign mağazasından alın veya Telegram’da sorun.";
 "Tweaks" = "Tweak’ler";
 "Other tweaks can clash with RyukGram. Remove them if something breaks." = "Diğer tweak’ler RyukGram ile çakışabilir. Bir şey bozulursa kaldırın.";
 "Clear NEW tags" = "NEW etiketlerini temizle";
 "Restart notice on every page" = "Her sayfada yeniden başlatma uyarısı";
 "Keep pending restart changes pinned at the top of every settings page, not just the main one" = "Yeniden başlatma bekleyen değişiklikleri yalnızca ana sayfada değil, her ayar sayfasının üstünde sabitle";
+"Get the matching build from the RyukSign store or the official Telegram channel." = "Uygun derlemeyi RyukSign mağazasından veya resmi Telegram kanalından al.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         ADVANCED EXPERIMENTAL                            //
@@ -2756,6 +2880,18 @@
 "Hold the heart on a story to send a super like" = "Süper beğeni göndermek için hikayedeki kalbe basılı tut";
 "Friends row" = "Arkadaş sırası";
 "Notes, stories and Instants from friends in one row above your chats" = "Arkadaşların notları, hikayeleri ve Instants'ları sohbetlerin üstünde tek sırada";
+"Hold for 2x on feed videos" = "Akış videolarında basılı tut, 2x";
+"Hold the left or right edge of a feed video" = "Akış videosunun sol ya da sağ kenarına basılı tutun";
+"Reels save button" = "Reels kaydet düğmesi";
+"Save a reel straight from the side buttons" = "Reels'i doğrudan yan düğmelerden kaydedin";
+"Following and For you tabs" = "Takip edilenler ve Senin için sekmeleri";
+"Switch home feeds from tabs at the top" = "Ana sayfa akışlarını üstteki sekmelerden değiştirin";
+"Explore shortcuts" = "Keşfet kısayolları";
+"History, Saved and more chips at the top of Explore" = "Keşfet'in üstünde Geçmiş, Kaydedilenler ve daha fazlası";
+"Full screen notes" = "Tam ekran notlar";
+"Browse every note full screen from the notes row" = "Not satırından tüm notlara tam ekran göz atın";
+"Profile tools" = "Profil araçları";
+"Your tools button and bigger highlights on profiles" = "Profillerde Araçların düğmesi ve daha büyük öne çıkanlar";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  DEBUG                                   //
@@ -2910,6 +3046,10 @@
 "Open in %@" = "%@ ile aç";
 "%@ isn't installed" = "%@ yüklü değil";
 "Voice message" = "Sesli mesaj";
+"Mute song" = "Şarkıyı sessize al";
+"Unmute song" = "Şarkının sesini aç";
+"Song muted" = "Şarkı sessize alındı";
+"Song unmuted" = "Şarkının sesi açıldı";
 
 //////////////////////////////////////////////////////////////////////////////
 //                      STORIES & MESSAGES (FEATURES)                       //
@@ -3027,6 +3167,8 @@
 "Hide activity, typing, seen and story views for a while" = "Bir süreliğine etkinlik, yazıyor, görüldü ve hikaye görüntülemelerini gizler";
 "Typing shown in this chat" = "Bu sohbette yazıyor görünür";
 "Typing hidden in this chat" = "Bu sohbette yazıyor gizli";
+"Not sent" = "Gönderilmedi";
+"Drop it next to a message that wasn't unsent" = "Geri alınmamış bir mesajın yanına bırak";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               CHAT THEMES                                //
@@ -3041,7 +3183,6 @@
 "Couldn't import video" = "Video içe aktarılamadı";
 "Crop & resize" = "Kırp ve yeniden boyutlandır";
 "Crop & trim" = "Kırp ve buda";
-"Enter a username, chat name, or thread ID." = "Bir kullanıcı adı, sohbet adı veya thread ID girin.";
 "Group" = "Grup";
 "Their messages" = "Onların mesajları";
 "Your messages" = "Senin mesajların";
@@ -3067,7 +3208,6 @@
 "Theme collection" = "Tema koleksiyonu";
 "That file isn't a chat theme." = "Bu dosya bir sohbet teması değil.";
 "Text and icons" = "Metin ve simgeler";
-"Single chats" = "Tekil sohbetler";
 "Pick a chat to give it a look of its own. Every other chat keeps the all-chats theme." = "Kendine özgü bir görünüm vermek için bir sohbet seç. Diğer sohbetler tüm sohbetlerin temasını korur.";
 "No chats with their own theme" = "Kendi teması olan sohbet yok";
 "%lu chats" = "%lu sohbet";
@@ -3175,6 +3315,7 @@
 "%@ light" = "%@ açık";
 "%@ dark" = "%@ koyu";
 "Pop" = "Patlama";
+"Paper" = "Kağıt";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             GENERAL FEATURES                             //
@@ -3306,17 +3447,18 @@
 "Day & night" = "Gündüz ve gece";
 "Day theme" = "Gündüz teması";
 "Night theme" = "Gece teması";
-"A theme you pick yourself stays until the next switch. Fonts change after a restart." = "Kendi seçtiğin tema bir sonraki geçişe kadar kalır. Yazı tipleri yeniden başlatınca değişir.";
 "Day starts" = "Gündüz başlar";
 "Night starts" = "Gece başlar";
 "Light & dark" = "Açık ve koyu";
 "Wins over the background on that tab." = "O sekmede arka planın önüne geçer.";
 "Night" = "Gece";
-"Pure black shows in dark mode. Pick + for your own color or gradient." = "Saf siyah koyu modda görünür. Kendi rengin veya gradyanın için + seç.";
 "Per screen" = "Ekran başına";
-"Colors here win over the background on that screen." = "Buradaki renkler o ekranda arka planın önüne geçer.";
 "Home" = "Ana sayfa";
 "Your theme as it is set right now. Swipe to see each screen." = "Temanın şu anki hali. Her ekranı görmek için kaydır.";
+"Story rings" = "Hikaye halkaları";
+"Unseen" = "Görülmemiş";
+"Hide comment box" = "Yorum kutusunu gizle";
+"Removes the typing bar under comments" = "Yorumların altındaki yazma çubuğunu kaldırır";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            PROFILE ANALYZER                              //
@@ -3520,7 +3662,6 @@
 "No results" = "Sonuç yok";
 "No scan yet" = "Henüz tarama yok";
 "Not following you back" = "Sizi geri takip etmiyor";
-"Not verified only" = "Yalnızca doğrulanmamış";
 "Nothing is uploaded — everything stays on this device and can be wiped from the trash icon." = "Hiçbir şey yüklenmez — her şey bu cihazda kalır ve çöp kutusu simgesinden silinebilir.";
 "Nothing was applied." = "Hiçbir şey uygulanmadı.";
 "OK" = "Tamam";
@@ -3529,7 +3670,6 @@
 "Posts" = "Gönderiler";
 "Previous scan" = "Önceki tarama";
 "Private account" = "Gizli hesap";
-"Private only" = "Yalnızca gizli";
 "Profile Analyzer" = "Profil Analizörü";
 "Profile Analyzer data" = "Profil Analizörü verileri";
 "Profile updates" = "Profil güncellemeleri";
@@ -3584,7 +3724,6 @@
 "Username Z → A" = "Kullanıcı adı Z → A";
 "Username, name or picture changes" = "Kullanıcı adı, ad veya fotoğraf değişiklikleri";
 "Using %@ across %lu snapshots." = "%2$lu anlık görüntü genelinde %1$@ kullanılıyor.";
-"Verified only" = "Yalnızca doğrulanmış";
 "Visited" = "Ziyaret edildi";
 "Visited profiles" = "Ziyaret edilen profiller";
 "We refuse to run when the follower count exceeds %ld to avoid Instagram rate limits." = "Instagram hız sınırlarından kaçınmak için takipçi sayısı %ld değerini aştığında çalışmayı reddediyoruz.";
@@ -3663,6 +3802,9 @@
 "Added to this list" = "Bu listeye eklendi";
 "Added %@" = "Eklendi %@";
 "Since %@" = "%@ tarihinden beri";
+"Instagram's count changed, your followers list didn't" = "Instagram'ın sayısı değişti, takipçi listen değişmedi";
+"Not verified" = "Doğrulanmamış";
+"Group by" = "Grupla";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         SETTINGS VIEWS & DIALOGS                         //
@@ -3671,7 +3813,6 @@
 
 "Add chat" = "Sohbet ekle";
 "Add custom domain" = "Özel alan adı ekle";
-"Add to list?" = "Listeye eklensin mi?";
 "Add user" = "Kullanıcı ekle";
 "Apply" = "Uygula";
 "Apply to" = "Şuna uygula";
@@ -3722,7 +3863,6 @@
 "Time" = "Saat";
 "Use this location" = "Bu konumu kullan";
 "User '%@' not found" = "'%@' kullanıcısı bulunamadı";
-"Username (A–Z)" = "Kullanıcı adı (A–Z)";
 "Within %ld days" = "%ld gün içinde";
 "Within 1 day" = "1 gün içinde";
 "Privacy & control" = "Gizlilik ve kontrol";
@@ -3801,6 +3941,16 @@
 "%lu members" = "%lu üye";
 "Each new story is kept once" = "Her yeni hikaye bir kez saklanır";
 "Auto-save their stories" = "Hikayelerini otomatik kaydet";
+"Searched %@ posts" = "%@ gönderi tarandı";
+"Searched all %@ posts" = "%@ gönderinin tümü tarandı";
+"Couldn't load posts" = "Gönderiler yüklenemedi";
+"No posts" = "Gönderi yok";
+"Caption" = "Açıklama";
+"Collaborators" = "Ortak çalışanlar";
+"Searched %@ of %@ posts" = "%2$@ gönderiden %1$@ tanesi tarandı";
+"1 match" = "1 eşleşme";
+"%@ matches" = "%@ eşleşme";
+"Use # for hashtags and @ for people" = "Hashtag için #, kişiler için @ kullan";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                   MISC                                   //
@@ -3995,10 +4145,10 @@
 "Reporting a bug?" = "Hata mı bildiriyorsunuz?";
 "Add your report to the post so we have your versions and settings." = "Sürümlerinizi ve ayarlarınızı görmemiz için raporu gönderiye ekleyin.";
 "Just open Telegram" = "Sadece Telegram’ı aç";
-"Some features may not work. Get the build for your Instagram from the RyukSign store or ask on Telegram." = "Bazı özellikler çalışmayabilir. Instagram’ınıza uygun derlemeyi RyukSign mağazasından alın veya Telegram’da sorun.";
 "Made for" = "Hedef";
 "You have" = "Sizdeki";
 "Ukrainian translation" = "Ukraynaca çeviri";
+"Some features may not work. Get the build for your Instagram from the RyukSign store or the official Telegram channel." = "Bazı özellikler çalışmayabilir. Instagram sürümüne uygun derlemeyi RyukSign mağazasından veya resmi Telegram kanalından al.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             HD DOWNLOADS                                 //
@@ -4251,6 +4401,7 @@
 "Same as %@" = "%@ ile aynı";
 "Every RyukGram button here follows this." = "Buradaki tüm RyukGram düğmeleri bunu izler.";
 "Set the action button apart from the rest." = "Eylem düğmesini diğerlerinden ayır.";
+"Turn on Search posts in Profile" = "Profil bölümünde Gönderilerde ara'yı aç";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 GALLERY                                  //
@@ -4614,6 +4765,13 @@
 "Modern" = "Modern";
 "Typewriter" = "Daktilo";
 "Script" = "El yazısı";
+"Share as ZIP" = "ZIP olarak paylaş";
+"20 or more files" = "20 veya daha fazla dosya";
+"Confirm sharing and saving" = "Paylaşma ve kaydetmeyi onayla";
+"Share %lu file(s)?" = "%lu dosya paylaşılsın mı?";
+"Share %lu file(s) as ZIP?" = "%lu dosya ZIP olarak paylaşılsın mı?";
+"Make GIF" = "GIF yap";
+"Small" = "Küçük";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              HOME SHORTCUT                               //
@@ -4687,6 +4845,10 @@
 "A button at the top of Settings and activity" = "Ayarlar ve hareketler'in üstünde bir düğme";
 "In the shake menu" = "Sallama menüsünde";
 "A button in the menu that opens when you shake your phone" = "Telefonunu salladığında açılan menüde bir düğme";
+"A color sets light or dark for the whole app. Pick + for your own color or gradient." = "Renk tüm uygulama için açık veya koyu modu belirler. Kendi rengin veya geçişin için + seç.";
+"Day look" = "Gündüz görünümü";
+"Night look" = "Gece görünümü";
+"What you pick on the Theme page saves to the current day or night slot. Fonts change after a restart." = "Tema sayfasında seçtiğin şey mevcut gündüz ya da gece yuvasına kaydedilir. Yazı tipleri yeniden başlatınca değişir.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              NOTIFICATIONS                               //
@@ -4717,7 +4879,6 @@
 "Bubble downloads" = "Baloncuk indirmeler";
 "Pill downloads" = "Hap indirmeler";
 "Pill" = "Hap";
-"Cancel download" = "İndirmeyi iptal et";
 "Routing" = "Yönlendirme";
 "Style" = "Stil";
 "Position" = "Konum";
@@ -4935,7 +5096,6 @@
 "Hide name and text" = "Adı ve metni gizle";
 "Applies to push notifications and in-app banners." = "Anlık bildirimlere ve uygulama içi bannerlara uygulanır.";
 "Push notifications need the notification extension, see Notification check." = "Anlık bildirimler bildirim uzantısı gerektirir, Bildirim kontrolüne bak.";
-"Group chats are set from their + menu." = "Grup sohbetleri kendi + menüsünden ayarlanır.";
 "No chat found" = "Sohbet bulunamadı";
 "Deliver quietly" = "Sessizce ilet";
 "No banner or sound, still in Notification Center" = "Banner veya ses yok, Bildirim Merkezi'nde kalır";
@@ -4985,6 +5145,27 @@
 "Instagram toasts" = "Instagram bildirim balonları";
 "Classic" = "Klasik";
 "Shows the sender's profile picture on DM notifications, even where Instagram leaves it out." = "Instagram göstermese bile DM bildirimlerinde gönderenin profil fotoğrafını gösterir.";
+"To @%@" = "@%@ için";
+"Other progress" = "Diğer ilerlemeler";
+"Same" = "Aynı";
+"Backups, Google Drive, cache clearing and other long tasks. Same follows downloads." = "Yedekler, Google Drive, önbellek temizleme ve diğer uzun işler. Aynı, indirmeleri izler.";
+"Cancel all" = "Tümünü iptal et";
+"Chat export" = "Sohbet dışa aktarma";
+"Spam protection" = "Spam koruması";
+"Fewer alerts when someone sends many messages in a row" = "Biri art arda çok mesaj attığında daha az uyarı";
+"Messages past the limit still reach Notification Center, without sound or banner." = "Sınırı aşan mesajlar Bildirim Merkezi'ne yine gelir, ama sessiz ve bannersız.";
+"Give one chat its own limit, or turn it off there, from Per-chat settings." = "Bir sohbete kendi sınırını vermek ya da kapatmak için Sohbete özel ayarlar'ı kullan.";
+"Alerts allowed" = "İzin verilen uyarı";
+"Alerts allowed in each time window." = "Her zaman aralığında izin verilen uyarı sayısı.";
+"Time window" = "Zaman aralığı";
+"Time window in seconds." = "Saniye cinsinden zaman aralığı.";
+"Messages in a burst" = "Art arda mesajlar";
+"Keep separate" = "Ayrı tut";
+"Merge into one" = "Tek bildirimde birleştir";
+"One notification that grows with each message" = "Her mesajla büyüyen tek bildirim";
+"Extra messages arrive without sound or banner" = "Fazla mesajlar sessiz ve bannersız gelir";
+"%1$@ per %2$@" = "%2$@ başına %1$@";
+"Chat name, username or link" = "Sohbet adı, kullanıcı adı ya da bağlantı";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              READ RECEIPTS                               //
@@ -5070,21 +5251,31 @@
 "Full reset to a brand-new device" = "Yepyeni bir cihaza tam sıfırlama";
 "Device ID" = "Cihaz kimliği";
 "Hide button until relaunch" = "Yeniden başlatana kadar düğmeyi gizle";
-"Device identity" = "Cihaz kimliği";
-"Masked" = "Maskeli";
-"Real" = "Gerçek";
 "Show button on login screen" = "Giriş ekranında düğmeyi göster";
 "Floating Device ID button while signed out" = "Oturum kapalıyken yüzen Cihaz Kimliği düğmesi";
 "Masks the identifiers Instagram uses to fingerprint this device: device ID, family device ID, vendor ID and machine ID. Changes apply after a relaunch. The same controls appear on the login screen." = "Instagram'ın bu cihazın parmak izini çıkarmak için kullandığı tanımlayıcıları maskeler: cihaz kimliği, aile cihaz kimliği, satıcı kimliği ve makine kimliği. Değişiklikler yeniden başlatmadan sonra uygulanır. Aynı denetimler giriş ekranında da görünür.";
 "Forgets every saved login, cookie and the stored device identity, then relaunches so Instagram starts as a brand-new device. You'll sign in again afterwards." = "Kayıtlı tüm oturumları, çerezleri ve saklanan cihaz kimliğini unutur, ardından Instagram'ı yepyeni bir cihaz olarak başlatmak için yeniden başlatır. Sonrasında tekrar giriş yapmanız gerekir.";
 "Rolls a fresh device ID, family device ID, vendor ID and clears the machine ID so Instagram re-registers as a new device. Or also wipe saved logins for a full reset." = "Yeni bir cihaz kimliği, aile cihaz kimliği, satıcı kimliği oluşturur ve makine kimliğini temizler; böylece Instagram yeni bir cihaz olarak yeniden kaydolur. Ya da tam sıfırlama için kayıtlı oturumları da silin.";
 "Apple attestation" = "Apple doğrulaması";
-"Blocks Instagram's Apple device attestation (DeviceCheck and App Attest). These are bound to the hardware and can't be changed, so they keep linking the device across resets. Blocking makes Instagram see a device that doesn't support them. Only works while masking is on." = "Instagram'ın Apple cihaz doğrulamasını (DeviceCheck ve App Attest) engeller. Bunlar donanıma bağlıdır ve değiştirilemez; bu yüzden sıfırlamalar boyunca cihazı ilişkilendirmeye devam ederler. Engellemek, Instagram'ın bunları desteklemeyen bir cihaz görmesini sağlar. Yalnızca maskeleme açıkken çalışır.";
 "Block Apple device attestation" = "Apple cihaz doğrulamasını engelle";
 "Stop the hardware attestation that links the device" = "Cihazı ilişkilendiren donanım doğrulamasını durdur";
 "Block Apple attestation: %@" = "Apple doğrulamasını engelle: %@";
 "Attestation blocked" = "Doğrulama engellendi";
 "Attestation allowed" = "Doğrulamaya izin verildi";
+"New masked device" = "Yeni maskelenmiş cihaz";
+"Device model" = "Cihaz modeli";
+"Clearing also removes Instagram's trust token, secure device ID, reinstall markers and their iCloud copies, so a new device isn't linked back to the old one." = "Temizleme ayrıca Instagram'ın güven jetonunu, güvenli cihaz kimliğini, yeniden yükleme işaretlerini ve bunların iCloud kopyalarını kaldırır; böylece yeni cihaz eskisine bağlanmaz.";
+"Enter a real iPhone's values so they stay consistent." = "Tutarlı olması için gerçek bir iPhone'un değerlerini girin.";
+"Model identifier" = "Model tanımlayıcısı";
+"iOS version" = "iOS sürümü";
+"Scale" = "Ölçek";
+"A smaller device reports a lower resolution, which can lower media quality." = "Daha küçük bir cihaz daha düşük çözünürlük bildirir, bu da medya kalitesini düşürebilir.";
+"Masking on" = "Maskeleme açık";
+"Masking off" = "Maskeleme kapalı";
+"Reporting your real device identity" = "Cihazının gerçek kimliği bildiriliyor";
+"Identifiers masked" = "Tanımlayıcılar maskelendi";
+"Hardware" = "Donanım";
+"Both apply while masking is on. Apple attestation is tied to the hardware and survives resets, so blocking it makes Instagram see a device without it." = "İkisi de maskeleme açıkken geçerlidir. Apple doğrulaması donanıma bağlıdır ve sıfırlamalardan sonra da kalır; engellemek Instagram'a onu desteklemeyen bir cihaz gösterir.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         FOLLOW REQUESTS TRACKER                          //

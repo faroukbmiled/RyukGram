@@ -423,6 +423,12 @@
 "Silent shutter" = "靜音快門";
 "No click when you take a photo in Instagram's camera" = "用 Instagram 相機拍照時沒有快門聲";
 "Hides your recent searches and stops saving new ones" = "隱藏最近搜尋，並停止儲存新的搜尋";
+"Turn on %@ first" = "請先開啟 %@";
+"%@ already covers this" = "%@ 已涵蓋此項";
+"Hide GIF and photo comments" = "隱藏 GIF 和相片留言";
+"Removes comments that have a GIF or photo" = "移除含 GIF 或相片的留言";
+"Sort comments" = "留言排序";
+"Adds Instagram's sort menu to comments and remembers your pick" = "為留言加入 Instagram 的排序選單並記住你的選擇";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               DATE FORMAT                                //
@@ -647,6 +653,14 @@
 "Reels and stories open at the same spot, in Expand and PiP" = "在展開和子母畫面中，Reels 和限時動態從同一位置開啟";
 "GIF from link" = "透過連結傳送 GIF";
 "Paste a Giphy link or ID into any GIF search to use that GIF" = "在任何 GIF 搜尋中貼上 Giphy 連結或 ID 即可使用該 GIF";
+"Muted songs" = "已靜音的歌曲";
+"No muted songs" = "沒有已靜音的歌曲";
+"Use Mute song in a reel, post or story menu. Everything with that song plays silent." = "在限時動態、貼文或 Reels 的選單中使用「靜音歌曲」。使用這首歌的內容都會靜音播放。";
+"Reels, posts and stories using these songs play muted." = "使用這些歌曲的 Reels、貼文和限時動態將靜音播放。";
+"Watch again in feed" = "在動態中重看";
+"Replays the reel in place instead of opening Reels" = "在原處重播，不開啟 Reels";
+"No Instagram prompts" = "隱藏 Instagram 提示";
+"Hides cards like security update or turn on notifications" = "隱藏安全性更新或開啟通知之類的卡片";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  REELS                                   //
@@ -847,6 +861,8 @@
 "Continue watching on profiles" = "在個人檔案繼續觀看";
 "A profile opened from a reel gets a button that jumps to that reel in their grid" = "從 Reels 開啟的個人檔案會顯示按鈕，跳到其網格中的那則 Reels";
 "Just watched" = "剛剛看過";
+"Hide friend activity" = "隱藏朋友動態";
+"Removes Liked by, Followed by and Reposted by under reels" = "移除 Reels 下方的說讚、追蹤和轉發";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 PROFILE                                  //
@@ -931,6 +947,11 @@
 "Profile grids show squares instead of tall tiles" = "個人檔案網格顯示方形而非直長縮圖";
 "Replace with current" = "以目前內容取代";
 "Save as preset" = "儲存為預設組";
+"Story likes show as hearts on your viewers." = "限時動態的讚會以愛心顯示在觀看者旁。";
+"Hide story rings in lists" = "隱藏列表中的限時動態光圈";
+"Followers, search, activity and comments" = "粉絲、搜尋、動態和留言";
+"Search posts" = "搜尋貼文";
+"Find posts by caption, tag or mention" = "依說明文字、標註或提及尋找貼文";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            SAVING & DOWNLOADS                            //
@@ -1210,6 +1231,9 @@
 "3 hours" = "3 小時";
 "Disable swipe up to reply" = "停用上滑回覆";
 "Swiping up won't open the reply box or reactions" = "上滑不會開啟回覆框或表情回應";
+"Turned on so Hide watched stories knows what you watched. No seen receipt is sent." = "已開啟,以便「隱藏已看過的限時動態」識別你看過的內容。不會傳送已讀回條。";
+"Hide reply box" = "隱藏回覆框";
+"Removes Send message from other people's stories" = "移除他人限時動態中的傳送訊息框";
 
 //////////////////////////////////////////////////////////////////////////////
 //                       MESSAGES — ACTIVITY NOTIFICATIONS                  //
@@ -1547,6 +1571,11 @@
 "Busiest day" = "最活躍的一天";
 "%@ deleted" = "已刪除 %@";
 "Insights fill in once someone unsends a message." = "有人收回訊息後，這裡會顯示統計。";
+"Replied to you" = "回覆了你";
+"Replied to %@" = "回覆了 %@";
+"Drawing" = "塗鴉";
+"Removed drawing" = "移除了塗鴉";
+"Removed sticker" = "移除了貼圖";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 MESSAGES                                 //
@@ -1573,7 +1602,6 @@
 "Off, sender isn't told" = "關閉，對方不會知道";
 "Read here, sender not told yet" = "此處已讀，對方尚未知道";
 
-"In the Draw tool, send an image as your doodle, from the gallery, Photos, stickers or paste, with a built-in crop and background removal editor" = "在繪圖工具中，將圖片作為塗鴉傳送，來自圖庫、照片、貼圖或貼上，內建裁剪與移除背景編輯器";
 "Draw a line or shape, then tap Send and pick where to get the image from: gallery, Photos, stickers or paste.\n\nThe image takes the place of what you drew and matches its position and size, so draw bigger for a bigger image.\n\nRestart Instagram for it to take effect." = "畫一條線或形狀，然後點按傳送並選擇圖片來源：圖庫、照片、貼圖或貼上。\n\n圖片會取代你畫的內容，並沿用其位置與大小，所以畫得越大圖片越大。\n\n重新啟動 Instagram 後生效。";
 
 "Send image as drawing" = "將圖片作為塗鴉傳送";
@@ -1713,6 +1741,67 @@
 "Tap to record" = "點一下錄音";
 "Microphone access denied" = "麥克風存取遭拒";
 "Alien" = "外星人";
+"Export chat" = "匯出聊天";
+"Exporting chat…" = "正在匯出聊天…";
+"Export failed" = "匯出失敗";
+"%lu messages" = "%lu 則訊息";
+"Last %@ messages" = "最近 %@ 則訊息";
+"Story reply" = "限時動態回覆";
+"Send an image in place of your drawing, at the size and spot you drew" = "用圖片取代你的塗鴉，大小和位置與所畫一致";
+"%lu exports" = "%lu 個匯出";
+"Calls and events" = "通話和事件";
+"Chat page" = "聊天頁面";
+"Chats you saved as text, HTML, PDF and more" = "儲存為文字、HTML、PDF 等格式的聊天";
+"Days" = "天數";
+"Export a chat from the + button in any chat" = "在任意聊天的 + 按鈕中匯出聊天";
+"Export again" = "再次匯出";
+"Exported chats" = "已匯出的聊天";
+"File not found" = "找不到檔案";
+"Last %@ days" = "最近 %@ 天";
+"Links to photos, videos and voice. They expire after a while" = "照片、影片和語音的連結，一段時間後會失效";
+"Media links" = "媒體連結";
+"No exported chats" = "沒有已匯出的聊天";
+"No messages match" = "沒有符合的訊息";
+"Replies" = "回覆";
+"Search chats" = "搜尋聊天";
+"Save a chat as text, HTML, PDF and more from the + button" = "透過 + 按鈕將聊天儲存為文字、HTML、PDF 等";
+"%lu media" = "%lu 個媒體";
+"Export chat is off" = "匯出聊天已關閉";
+"Export chat is off · Tap to turn on" = "匯出聊天已關閉 · 輕點開啟";
+"For spreadsheets and other apps" = "用於試算表和其他 App";
+"Keep at least one person" = "至少保留一個人";
+"Looks like the chat and opens in any browser" = "看起來和聊天一樣，可在任何瀏覽器開啟";
+"Plain text that opens anywhere" = "可在任何地方開啟的純文字";
+"Ready to print or send" = "可直接列印或傳送";
+"The newest %@ messages" = "最新的 %@ 則訊息";
+"Turn it on to get Export chat in the + menu of every chat." = "開啟後，每個聊天的 + 選單都會出現匯出聊天。";
+"Turn someone off to leave out their messages. Replies to them still show what they said." = "關閉某人即可排除其訊息。回覆他們的訊息仍會顯示他們說過的話。";
+"You can leave the chat or Instagram while it runs. If you swipe Instagram away, it starts again the next time you open it." = "執行時可以離開聊天或 Instagram。如果滑掉 Instagram，下次開啟時會重新開始。";
+"You can leave the chat while it runs. Turn this on to keep going outside Instagram. If you swipe Instagram away, it starts again the next time you open it." = "執行時可以離開聊天。開啟後離開 Instagram 也會繼續。如果滑掉 Instagram，下次開啟時會重新開始。";
+"Also saves each photo and video to these places, with who sent it and when" = "同時把每張照片和影片儲存到這些位置，並記錄傳送者和時間";
+"Copy media to" = "將媒體複製到";
+"ID %@" = "ID %@";
+"Instagram asked to slow down. Resuming at %@" = "Instagram 要求放慢速度。將於 %@ 繼續";
+"Keeps only messages of these kinds. A keyword keeps only messages that have it, leave it empty for all." = "只保留這些類型的訊息。關鍵字只保留包含它的訊息，留空則保留全部。";
+"Keyword" = "關鍵字";
+"No media in these messages" = "這些訊息中沒有媒體";
+"Only the messages, as a file" = "僅訊息，儲存為檔案";
+"Only the photos, videos, voice messages and GIFs, without the messages" = "僅照片、影片、語音訊息和 GIF，不含訊息";
+"Save media to Gallery" = "將媒體儲存到圖庫";
+"Save media to Photos" = "將媒體儲存到照片";
+"The messages as a file, with photos, videos, voice messages and GIFs next to it. Shared as a ZIP" = "訊息儲存為檔案，旁邊附上照片、影片、語音訊息和 GIF。以 ZIP 分享";
+"View media" = "查看媒體";
+"Everything as a ZIP" = "全部打包為 ZIP";
+"Export chat in the + menu" = "在 + 選單中顯示匯出聊天";
+"Save as" = "另存為";
+"Exporting %lu chats · %ld%%" = "正在匯出 %lu 個聊天 · %ld%%";
+"Exporting %@ · %ld%%" = "正在匯出 %@ · %ld%%";
+"Exporting a chat · %ld%%" = "正在匯出聊天 · %ld%%";
+"It keeps going while you use Instagram. It shows up here when it's done." = "你使用 Instagram 時它會繼續進行，完成後會出現在這裡。";
+"Stop export" = "停止匯出";
+"Open in Instagram" = "在 Instagram 中開啟";
+"Export paused. It picks up when you reopen Instagram on @%@." = "匯出已暫停。在 @%@ 上重新開啟 Instagram 時會繼續。";
+"The whole chat, up to its newest 20,000 messages. Long chats take a while." = "整個聊天,最多最新的 20,000 則訊息。長聊天需要一些時間。";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                INSTANTS                                  //
@@ -2039,7 +2128,6 @@
 "New messages in hidden chats don't count on the messages tab" = "隱藏聊天的新訊息不計入訊息分頁";
 "Also hide them when sharing posts and reels" = "分享貼文和 Reels 時也隱藏";
 "Hide message preview" = "隱藏訊息預覽";
-"Hide this chat?" = "隱藏此聊天？";
 "Idle timeout" = "閒置逾時";
 "Instagram" = "Instagram";
 "Keep this target locked separately" = "讓此目標分開鎖定";
@@ -2051,7 +2139,6 @@
 "Lock targets" = "鎖定目標";
 "Lock the tweak" = "鎖定 tweak";
 "Lock this chat" = "鎖定此聊天";
-"Lock this chat?" = "鎖定此聊天？";
 "Lock with passcode" = "使用密碼鎖定";
 "Locked chats" = "已鎖定的聊天";
 "Long-press a chat to lock it individually" = "長按某個聊天以單獨鎖定它";
@@ -2112,8 +2199,6 @@
 "Unlock Instagram" = "解鎖 Instagram";
 "Unlock this chat" = "解鎖此聊天";
 "Use %@" = "使用 %@";
-"Username (looks up the DM thread) or raw thread ID" = "使用者名稱（查找私訊會話）或原始會話 ID";
-"Username or thread ID" = "使用者名稱或會話 ID";
 "Wrong passcode" = "密碼錯誤";
 "Wrong passcode • %ld attempts" = "密碼錯誤 • 已嘗試 %ld 次";
 "Passcode with Face ID or Touch ID for the app, settings, gallery, logs and chats." = "用於 App、設定、圖庫、紀錄和聊天的密碼，支援 Face ID 或 Touch ID。";
@@ -2221,9 +2306,7 @@
 "Notify when done" = "完成時通知";
 "Remind me when due" = "到期時提醒";
 "Back up now" = "立即備份";
-"Backing up…" = "正在備份…";
 "Backups" = "備份";
-"Runs when Instagram opens and a backup is due. Find them in Files under On My iPhone › Instagram › RyukGram Backups." = "開啟 Instagram 且到了備份時間時執行。可在「檔案」的「我的 iPhone › Instagram › RyukGram Backups」中找到。";
 "Keep last" = "保留最近";
 "Not enough free space" = "可用空間不足";
 "Backup saved" = "備份已儲存";
@@ -2345,6 +2428,47 @@
 "Profile: %@" = "設定檔：%@";
 "Auto-save stories" = "自動儲存故事";
 "Watched stories" = "已看的限時動態";
+"Readable ZIP" = "可讀 ZIP";
+"Can't be restored" = "無法還原";
+"A plain ZIP with your media and data as normal files. It can't be imported back." = "包含媒體和資料一般檔案的 ZIP。無法再匯入。";
+"Google Drive" = "Google 雲端硬碟";
+"Connect Google Drive" = "連接 Google 雲端硬碟";
+"Disconnect" = "中斷連線";
+"Disconnect Google Drive?" = "要中斷 Google 雲端硬碟嗎？";
+"Backups already in your Drive stay there." = "雲端硬碟中已有的備份會保留。";
+"Backups go to a RyukGram Backups folder in your Drive. RyukGram can only see files it created there." = "備份會儲存在雲端硬碟的 RyukGram Backups 資料夾。RyukGram 只能看到它自己建立的檔案。";
+"Last upload failed: %@" = "上次上傳失敗：%@";
+"Google Drive is full" = "Google 雲端硬碟已滿";
+"Sign in to Google Drive again" = "請重新登入 Google 雲端硬碟";
+"Couldn't reach Google Drive" = "無法連線至 Google 雲端硬碟";
+"Google Drive isn't set up in this build" = "此版本未設定 Google 雲端硬碟";
+"Sign-in failed" = "登入失敗";
+"Google Drive access not granted" = "未授予 Google 雲端硬碟存取權";
+"Connect again and allow access to Google Drive." = "請重新連接並允許存取 Google 雲端硬碟。";
+"Google Drive connected" = "已連接 Google 雲端硬碟";
+"The upload didn't finish" = "上傳未完成";
+"Uploading to Google Drive…" = "正在上傳至 Google 雲端硬碟…";
+"Upload to Google Drive failed" = "上傳至 Google 雲端硬碟失敗";
+"Uploaded to Google Drive" = "已上傳至 Google 雲端硬碟";
+"%@ MB" = "%@ MB";
+"Clean up" = "清理";
+"Clean up now" = "立即清理";
+"Delete after" = "刪除期限";
+"Delete backups older than this many days." = "刪除早於此天數的備份。";
+"This backup is bigger than your storage limit" = "此備份超過了儲存上限";
+"Also used for exports." = "匯出時也會使用。";
+"Downloading backup" = "正在下載備份";
+"Most space backups may use in each place, in MB." = "每個位置的備份最多可用空間（MB）。";
+"On this iPhone" = "在此 iPhone 上";
+"Runs after every backup in each place, oldest first. The newest backup always stays." = "每次備份後在各個位置執行，從最舊的開始。最新的備份一律保留。";
+"Runs when Instagram opens and a backup is due. Backups on this iPhone are in Files under On My iPhone › Instagram › RyukGram Backups." = "到期後開啟 Instagram 時執行。此 iPhone 上的備份位於「檔案 › 我的 iPhone › Instagram › RyukGram Backups」。";
+"Tap to cancel" = "點一下以取消";
+"This iPhone" = "此 iPhone";
+"To upload on a schedule, pick Google Drive under Automatic backups › Save to." = "要依排程上傳，請在「自動備份 › 儲存至」中選擇 Google 雲端硬碟。";
+"Version in file name" = "檔名包含版本";
+"Preparing %d%%" = "正在準備 %d%%";
+"Uploading %d%%" = "正在上傳 %d%%";
+"Cancel backup?" = "取消備份？";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 ADVANCED                                 //
@@ -2566,12 +2690,12 @@
 "Install type" = "安裝方式";
 "Other tweaks" = "其他外掛";
 "None found" = "未發現";
-"Get the matching build from the RyukSign store or ask on Telegram." = "請從 RyukSign 商店取得相符的版本，或在 Telegram 詢問。";
 "Tweaks" = "外掛";
 "Other tweaks can clash with RyukGram. Remove them if something breaks." = "其他外掛可能與 RyukGram 衝突，出問題時請移除。";
 "Clear NEW tags" = "清除 NEW 標記";
 "Restart notice on every page" = "每個頁面都顯示重新啟動提示";
 "Keep pending restart changes pinned at the top of every settings page, not just the main one" = "將待重新啟動的變更固定在每個設定頁面頂部，而不僅是主頁面";
+"Get the matching build from the RyukSign store or the official Telegram channel." = "請從 RyukSign 商店或官方 Telegram 頻道取得對應版本。";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         ADVANCED EXPERIMENTAL                            //
@@ -2756,6 +2880,18 @@
 "Hold the heart on a story to send a super like" = "長按限時動態上的愛心傳送超級讚";
 "Friends row" = "朋友列";
 "Notes, stories and Instants from friends in one row above your chats" = "朋友的便利貼、限時動態和 Instants 在聊天上方排成一列";
+"Hold for 2x on feed videos" = "長按動態影片 2 倍速";
+"Hold the left or right edge of a feed video" = "長按動態影片的左側或右側邊緣";
+"Reels save button" = "Reels 儲存按鈕";
+"Save a reel straight from the side buttons" = "直接從側邊按鈕儲存 Reels";
+"Following and For you tabs" = "「追蹤中」與「為你推薦」分頁";
+"Switch home feeds from tabs at the top" = "用頂部分頁切換首頁動態";
+"Explore shortcuts" = "探索捷徑";
+"History, Saved and more chips at the top of Explore" = "在探索頂部顯示紀錄、珍藏等標籤";
+"Full screen notes" = "全螢幕便利貼";
+"Browse every note full screen from the notes row" = "從便利貼列全螢幕瀏覽所有便利貼";
+"Profile tools" = "個人檔案工具";
+"Your tools button and bigger highlights on profiles" = "個人檔案上的「你的工具」按鈕和更大的精選動態";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  DEBUG                                   //
@@ -2910,6 +3046,10 @@
 "Open in %@" = "在 %@ 中開啟";
 "%@ isn't installed" = "未安裝 %@";
 "Voice message" = "語音訊息";
+"Mute song" = "靜音歌曲";
+"Unmute song" = "取消靜音歌曲";
+"Song muted" = "已靜音歌曲";
+"Song unmuted" = "已取消靜音歌曲";
 
 //////////////////////////////////////////////////////////////////////////////
 //                      STORIES & MESSAGES (FEATURES)                       //
@@ -3027,6 +3167,8 @@
 "Hide activity, typing, seen and story views for a while" = "暫時隱藏活動、正在輸入、已讀和限時動態查看";
 "Typing shown in this chat" = "此聊天顯示輸入狀態";
 "Typing hidden in this chat" = "此聊天已隱藏輸入狀態";
+"Not sent" = "未傳送";
+"Drop it next to a message that wasn't unsent" = "請放在未收回的訊息旁邊";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               CHAT THEMES                                //
@@ -3041,7 +3183,6 @@
 "Couldn't import video" = "無法匯入影片";
 "Crop & resize" = "裁剪與調整大小";
 "Crop & trim" = "裁剪與修剪";
-"Enter a username, chat name, or thread ID." = "輸入使用者名稱、聊天名稱或對話 ID。";
 "Group" = "群組";
 "Their messages" = "對方的訊息";
 "Your messages" = "你的訊息";
@@ -3067,7 +3208,6 @@
 "Theme collection" = "主題合輯";
 "That file isn't a chat theme." = "該檔案不是聊天主題。";
 "Text and icons" = "文字和圖示";
-"Single chats" = "個別聊天";
 "Pick a chat to give it a look of its own. Every other chat keeps the all-chats theme." = "選擇一個聊天，為它設定專屬外觀。其他聊天保持所有聊天的主題。";
 "No chats with their own theme" = "沒有單獨設定主題的聊天";
 "%lu chats" = "%lu 個聊天";
@@ -3175,6 +3315,7 @@
 "%@ light" = "%@ 淺色";
 "%@ dark" = "%@ 深色";
 "Pop" = "彈出";
+"Paper" = "紙白";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             GENERAL FEATURES                             //
@@ -3306,17 +3447,18 @@
 "Day & night" = "白天與夜晚";
 "Day theme" = "白天主題";
 "Night theme" = "夜晚主題";
-"A theme you pick yourself stays until the next switch. Fonts change after a restart." = "你手動選的主題會保持到下次切換。字體在重新啟動後生效。";
 "Day starts" = "白天開始";
 "Night starts" = "夜晚開始";
 "Light & dark" = "淺色與深色";
 "Wins over the background on that tab." = "在該分頁優先於背景。";
 "Night" = "夜晚";
-"Pure black shows in dark mode. Pick + for your own color or gradient." = "純黑在深色模式下顯示。點 + 選擇自己的顏色或漸層。";
 "Per screen" = "按頁面";
-"Colors here win over the background on that screen." = "這裡的顏色會覆蓋該頁面的背景。";
 "Home" = "首頁";
 "Your theme as it is set right now. Swipe to see each screen." = "目前設定的主題。滑動查看每個頁面。";
+"Story rings" = "限時動態光環";
+"Unseen" = "未看";
+"Hide comment box" = "隱藏留言框";
+"Removes the typing bar under comments" = "移除留言下方的輸入列";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            PROFILE ANALYZER                              //
@@ -3520,7 +3662,6 @@
 "No results" = "無結果";
 "No scan yet" = "尚未掃描";
 "Not following you back" = "未回追你";
-"Not verified only" = "僅限未認證";
 "Nothing is uploaded — everything stays on this device and can be wiped from the trash icon." = "不會上傳任何資料 — 所有資料僅保留在此裝置，可透過垃圾桶圖示清除。";
 "Nothing was applied." = "未套用任何變更。";
 "OK" = "OK";
@@ -3529,7 +3670,6 @@
 "Posts" = "貼文";
 "Previous scan" = "上次掃描";
 "Private account" = "私人帳號";
-"Private only" = "僅限私人";
 "Profile Analyzer" = "個人檔案分析器";
 "Profile Analyzer data" = "個人檔案分析器資料";
 "Profile updates" = "個人檔案更新";
@@ -3584,7 +3724,6 @@
 "Username Z → A" = "使用者名稱 Z → A";
 "Username, name or picture changes" = "使用者名稱、名稱或大頭貼變更";
 "Using %@ across %lu snapshots." = "在 %2$lu 個快照中使用 %1$@。";
-"Verified only" = "僅限已認證";
 "Visited" = "已瀏覽";
 "Visited profiles" = "瀏覽過的個人檔案";
 "We refuse to run when the follower count exceeds %ld to avoid Instagram rate limits." = "粉絲數超過 %ld 時我們拒絕執行，以避免 Instagram 速率限制。";
@@ -3663,6 +3802,9 @@
 "Added to this list" = "加入此列表";
 "Added %@" = "加入於 %@";
 "Since %@" = "自 %@ 起";
+"Instagram's count changed, your followers list didn't" = "Instagram 的計數變了，你的粉絲清單沒有變";
+"Not verified" = "未驗證";
+"Group by" = "分組方式";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         SETTINGS VIEWS & DIALOGS                         //
@@ -3671,7 +3813,6 @@
 
 "Add chat" = "新增聊天";
 "Add custom domain" = "新增自訂網域";
-"Add to list?" = "要加入清單嗎？";
 "Add user" = "新增使用者";
 "Apply" = "套用";
 "Apply to" = "套用至";
@@ -3722,7 +3863,6 @@
 "Time" = "時間";
 "Use this location" = "使用此位置";
 "User '%@' not found" = "找不到使用者 '%@'";
-"Username (A–Z)" = "使用者名稱 (A–Z)";
 "Within %ld days" = "%ld 天以內";
 "Within 1 day" = "1 天以內";
 "Privacy & control" = "隱私與控制";
@@ -3801,6 +3941,16 @@
 "%lu members" = "%lu 位成員";
 "Each new story is kept once" = "每則新故事儲存一次";
 "Auto-save their stories" = "自動儲存其故事";
+"Searched %@ posts" = "已搜尋 %@ 則貼文";
+"Searched all %@ posts" = "已搜尋全部 %@ 則貼文";
+"Couldn't load posts" = "無法載入貼文";
+"No posts" = "沒有貼文";
+"Caption" = "說明文字";
+"Collaborators" = "合作者";
+"Searched %@ of %@ posts" = "已搜尋 %1$@/%2$@ 則貼文";
+"1 match" = "1 個結果";
+"%@ matches" = "%@ 個結果";
+"Use # for hashtags and @ for people" = "用 # 搜主題標籤，用 @ 搜人";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                   MISC                                   //
@@ -3995,10 +4145,10 @@
 "Reporting a bug?" = "要回報問題嗎？";
 "Add your report to the post so we have your versions and settings." = "請把報告加到貼文中，方便我們查看版本與設定。";
 "Just open Telegram" = "只開啟 Telegram";
-"Some features may not work. Get the build for your Instagram from the RyukSign store or ask on Telegram." = "部分功能可能無法使用。請從 RyukSign 商店取得適用於你 Instagram 的版本，或在 Telegram 詢問。";
 "Made for" = "適用於";
 "You have" = "你的版本";
 "Ukrainian translation" = "烏克蘭語翻譯";
+"Some features may not work. Get the build for your Instagram from the RyukSign store or the official Telegram channel." = "部分功能可能無法使用。請從 RyukSign 商店或官方 Telegram 頻道取得適用你的 Instagram 的版本。";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             HD DOWNLOADS                                 //
@@ -4251,6 +4401,7 @@
 "Same as %@" = "與%@相同";
 "Every RyukGram button here follows this." = "這裡的所有 RyukGram 按鈕都使用此樣式。";
 "Set the action button apart from the rest." = "讓操作按鈕與其他按鈕不同。";
+"Turn on Search posts in Profile" = "在「個人檔案」中開啟「搜尋貼文」";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 GALLERY                                  //
@@ -4614,6 +4765,13 @@
 "Modern" = "現代";
 "Typewriter" = "打字機";
 "Script" = "手寫";
+"Share as ZIP" = "以 ZIP 分享";
+"20 or more files" = "20 個以上檔案";
+"Confirm sharing and saving" = "分享和儲存前確認";
+"Share %lu file(s)?" = "分享 %lu 個檔案？";
+"Share %lu file(s) as ZIP?" = "以 ZIP 分享 %lu 個檔案？";
+"Make GIF" = "製作 GIF";
+"Small" = "小";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              HOME SHORTCUT                               //
@@ -4687,6 +4845,10 @@
 "A button at the top of Settings and activity" = "在「設定和活動」頂部顯示按鈕";
 "In the shake menu" = "在搖一搖選單中";
 "A button in the menu that opens when you shake your phone" = "在搖動手機開啟的選單中顯示按鈕";
+"A color sets light or dark for the whole app. Pick + for your own color or gradient." = "顏色決定整個 App 的淺色或深色。點 + 選擇自己的顏色或漸層。";
+"Day look" = "白天外觀";
+"Night look" = "夜間外觀";
+"What you pick on the Theme page saves to the current day or night slot. Fonts change after a restart." = "在主題頁面選擇的內容會儲存到目前的白天或夜晚時段。字體在重新啟動後生效。";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              NOTIFICATIONS                               //
@@ -4717,7 +4879,6 @@
 "Bubble downloads" = "泡泡下載";
 "Pill downloads" = "膠囊下載";
 "Pill" = "膠囊";
-"Cancel download" = "取消下載";
 "Routing" = "路由";
 "Style" = "樣式";
 "Position" = "位置";
@@ -4935,7 +5096,6 @@
 "Hide name and text" = "隱藏名稱和內容";
 "Applies to push notifications and in-app banners." = "適用於推播通知和應用程式內橫幅。";
 "Push notifications need the notification extension, see Notification check." = "推播通知需要通知擴充功能，請查看通知檢查。";
-"Group chats are set from their + menu." = "群組聊天需在其 + 選單中設定。";
 "No chat found" = "找不到聊天";
 "Deliver quietly" = "靜默傳送";
 "No banner or sound, still in Notification Center" = "無橫幅和聲音，仍在通知中心";
@@ -4985,6 +5145,27 @@
 "Instagram toasts" = "Instagram 提示";
 "Classic" = "經典";
 "Shows the sender's profile picture on DM notifications, even where Instagram leaves it out." = "在私訊通知中顯示傳送者的頭像，即使 Instagram 未顯示。";
+"To @%@" = "傳給 @%@";
+"Other progress" = "其他進度";
+"Same" = "相同";
+"Backups, Google Drive, cache clearing and other long tasks. Same follows downloads." = "備份、Google 雲端硬碟、清除快取等耗時工作。「相同」跟隨下載設定。";
+"Cancel all" = "全部取消";
+"Chat export" = "聊天匯出";
+"Spam protection" = "防洗版";
+"Fewer alerts when someone sends many messages in a row" = "有人連發多則訊息時減少提醒";
+"Messages past the limit still reach Notification Center, without sound or banner." = "超出限制的訊息仍會進入通知中心，但沒有聲音和橫幅。";
+"Give one chat its own limit, or turn it off there, from Per-chat settings." = "可在「依聊天設定」中為某個聊天設定單獨限制或關閉。";
+"Alerts allowed" = "允許提醒次數";
+"Alerts allowed in each time window." = "每個時間範圍內允許的提醒次數。";
+"Time window" = "時間範圍";
+"Time window in seconds." = "時間範圍（秒）。";
+"Messages in a burst" = "連發的訊息";
+"Keep separate" = "分開顯示";
+"Merge into one" = "合併為一則";
+"One notification that grows with each message" = "一則通知，隨每則訊息追加";
+"Extra messages arrive without sound or banner" = "多出的訊息無聲音和橫幅";
+"%1$@ per %2$@" = "每 %2$@ %1$@ 次";
+"Chat name, username or link" = "聊天名稱、用戶名稱或連結";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              READ RECEIPTS                               //
@@ -5070,21 +5251,31 @@
 "Full reset to a brand-new device" = "完整重設為全新裝置";
 "Device ID" = "裝置 ID";
 "Hide button until relaunch" = "隱藏按鈕直到重新啟動";
-"Device identity" = "裝置身分";
-"Masked" = "已遮罩";
-"Real" = "真實";
 "Show button on login screen" = "在登入畫面顯示按鈕";
 "Floating Device ID button while signed out" = "登出時顯示的浮動裝置 ID 按鈕";
 "Masks the identifiers Instagram uses to fingerprint this device: device ID, family device ID, vendor ID and machine ID. Changes apply after a relaunch. The same controls appear on the login screen." = "遮罩 Instagram 用來識別此裝置指紋的識別碼：裝置 ID、家庭裝置 ID、供應商 ID 和機器 ID。變更在重新啟動後套用。相同的控制項也會出現在登入畫面。";
 "Forgets every saved login, cookie and the stored device identity, then relaunches so Instagram starts as a brand-new device. You'll sign in again afterwards." = "忘記所有已儲存的登入資訊、Cookie 和已儲存的裝置身分，然後重新啟動，讓 Instagram 以全新裝置啟動。之後你需要重新登入。";
 "Rolls a fresh device ID, family device ID, vendor ID and clears the machine ID so Instagram re-registers as a new device. Or also wipe saved logins for a full reset." = "產生全新的裝置 ID、家庭裝置 ID、供應商 ID，並清除機器 ID，讓 Instagram 以新裝置重新註冊。或一併清除已儲存的登入資訊以進行完整重設。";
 "Apple attestation" = "Apple 認證";
-"Blocks Instagram's Apple device attestation (DeviceCheck and App Attest). These are bound to the hardware and can't be changed, so they keep linking the device across resets. Blocking makes Instagram see a device that doesn't support them. Only works while masking is on." = "封鎖 Instagram 的 Apple 裝置認證（DeviceCheck 和 App Attest）。這些與硬體綁定且無法變更，因此會在每次重設後持續連結此裝置。封鎖後會讓 Instagram 看到一台不支援這些功能的裝置。僅在開啟遮罩時有效。";
 "Block Apple device attestation" = "封鎖 Apple 裝置認證";
 "Stop the hardware attestation that links the device" = "停止連結此裝置的硬體認證";
 "Block Apple attestation: %@" = "封鎖 Apple 認證：%@";
 "Attestation blocked" = "認證已封鎖";
 "Attestation allowed" = "認證已允許";
+"New masked device" = "全新偽裝裝置";
+"Device model" = "裝置型號";
+"Clearing also removes Instagram's trust token, secure device ID, reinstall markers and their iCloud copies, so a new device isn't linked back to the old one." = "清除也會移除 Instagram 的信任權杖、安全裝置 ID、重裝標記及其 iCloud 副本，讓新裝置不再關聯到舊裝置。";
+"Enter a real iPhone's values so they stay consistent." = "請輸入真實 iPhone 的數值以保持一致。";
+"Model identifier" = "型號識別碼";
+"iOS version" = "iOS 版本";
+"Scale" = "縮放";
+"A smaller device reports a lower resolution, which can lower media quality." = "較小的裝置會回報較低的解析度，可能降低媒體品質。";
+"Masking on" = "偽裝已開啟";
+"Masking off" = "偽裝已關閉";
+"Reporting your real device identity" = "正在回報你的真實裝置身分";
+"Identifiers masked" = "識別碼已偽裝";
+"Hardware" = "硬體";
+"Both apply while masking is on. Apple attestation is tied to the hardware and survives resets, so blocking it makes Instagram see a device without it." = "兩項都在偽裝開啟時生效。Apple 證明與硬體綁定，重置後依然存在，攔截後 Instagram 會把它視為不支援證明的裝置。";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         FOLLOW REQUESTS TRACKER                          //

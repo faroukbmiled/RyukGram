@@ -423,6 +423,12 @@
 "Silent shutter" = "Obturador silencioso";
 "No click when you take a photo in Instagram's camera" = "Sin clic al tomar una foto con la cámara de Instagram";
 "Hides your recent searches and stops saving new ones" = "Oculta tus búsquedas recientes y deja de guardar nuevas";
+"Turn on %@ first" = "Activa %@ primero";
+"%@ already covers this" = "%@ ya cubre esto";
+"Hide GIF and photo comments" = "Ocultar comentarios con GIF y fotos";
+"Removes comments that have a GIF or photo" = "Quita los comentarios que tienen un GIF o una foto";
+"Sort comments" = "Ordenar comentarios";
+"Adds Instagram's sort menu to comments and remembers your pick" = "Añade el menú de orden de Instagram a los comentarios y recuerda tu elección";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               DATE FORMAT                                //
@@ -647,6 +653,14 @@
 "Reels and stories open at the same spot, in Expand and PiP" = "Reels e historias se abren en el mismo punto, en Ampliar y PiP";
 "GIF from link" = "GIF desde enlace";
 "Paste a Giphy link or ID into any GIF search to use that GIF" = "Pega un enlace o ID de Giphy en cualquier búsqueda de GIF para usar ese GIF";
+"Muted songs" = "Canciones silenciadas";
+"No muted songs" = "No hay canciones silenciadas";
+"Use Mute song in a reel, post or story menu. Everything with that song plays silent." = "Usa Silenciar canción en el menú de un reel, publicación o historia. Todo lo que use esa canción se reproduce sin sonido.";
+"Reels, posts and stories using these songs play muted." = "Los reels, publicaciones e historias con estas canciones se reproducen sin sonido.";
+"Watch again in feed" = "Volver a ver en el feed";
+"Replays the reel in place instead of opening Reels" = "Repite el reel ahí mismo en vez de abrir Reels";
+"No Instagram prompts" = "Sin avisos de Instagram";
+"Hides cards like security update or turn on notifications" = "Oculta tarjetas como actualización de seguridad o activar notificaciones";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  REELS                                   //
@@ -847,6 +861,8 @@
 "Continue watching on profiles" = "Seguir viendo en perfiles";
 "A profile opened from a reel gets a button that jumps to that reel in their grid" = "Un perfil abierto desde un reel muestra un botón que salta a ese reel en su cuadrícula";
 "Just watched" = "Visto hace poco";
+"Hide friend activity" = "Ocultar actividad de amigos";
+"Removes Liked by, Followed by and Reposted by under reels" = "Quita Le gusta a, Lo sigue y Compartido por debajo de los reels";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 PROFILE                                  //
@@ -931,6 +947,11 @@
 "Profile grids show squares instead of tall tiles" = "Las cuadrículas de perfil muestran cuadrados en vez de mosaicos altos";
 "Replace with current" = "Reemplazar con el actual";
 "Save as preset" = "Guardar como preajuste";
+"Story likes show as hearts on your viewers." = "Los me gusta de la historia se ven como corazones en tus espectadores.";
+"Hide story rings in lists" = "Ocultar anillos de historia en listas";
+"Followers, search, activity and comments" = "Seguidores, búsqueda, actividad y comentarios";
+"Search posts" = "Buscar publicaciones";
+"Find posts by caption, tag or mention" = "Busca publicaciones por texto, etiqueta o mención";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            SAVING & DOWNLOADS                            //
@@ -1210,6 +1231,9 @@
 "3 hours" = "3 horas";
 "Disable swipe up to reply" = "Desactivar deslizar hacia arriba para responder";
 "Swiping up won't open the reply box or reactions" = "Deslizar hacia arriba no abrirá la respuesta ni las reacciones";
+"Turned on so Hide watched stories knows what you watched. No seen receipt is sent." = "Activado para que Ocultar historias vistas sepa lo que viste. No se envía confirmación de visto.";
+"Hide reply box" = "Ocultar cuadro de respuesta";
+"Removes Send message from other people's stories" = "Quita Enviar mensaje de las historias de otros";
 
 //////////////////////////////////////////////////////////////////////////////
 //                       MESSAGES — ACTIVITY NOTIFICATIONS                  //
@@ -1547,6 +1571,11 @@
 "Busiest day" = "Día más activo";
 "%@ deleted" = "%@ eliminados";
 "Insights fill in once someone unsends a message." = "Las estadísticas aparecen cuando alguien anula el envío de un mensaje.";
+"Replied to you" = "Te respondió";
+"Replied to %@" = "Respondió a %@";
+"Drawing" = "Dibujo";
+"Removed drawing" = "Quitó un dibujo";
+"Removed sticker" = "Quitó un sticker";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 MESSAGES                                 //
@@ -1573,7 +1602,6 @@
 "Off, sender isn't told" = "Desactivado, el remitente no lo sabe";
 "Read here, sender not told yet" = "Leído aquí, el remitente aún no lo sabe";
 
-"In the Draw tool, send an image as your doodle, from the gallery, Photos, stickers or paste, with a built-in crop and background removal editor" = "En la herramienta Dibujar, envía una imagen como tu dibujo, desde la galería, Fotos, stickers o pegar, con un editor integrado para recortar y quitar el fondo";
 "Draw a line or shape, then tap Send and pick where to get the image from: gallery, Photos, stickers or paste.\n\nThe image takes the place of what you drew and matches its position and size, so draw bigger for a bigger image.\n\nRestart Instagram for it to take effect." = "Dibuja una línea o forma, luego toca Enviar y elige de dónde tomar la imagen: galería, Fotos, stickers o pegar.\n\nLa imagen ocupa el lugar de lo que dibujaste y toma su posición y tamaño, así que dibuja más grande para una imagen más grande.\n\nReinicia Instagram para que surta efecto.";
 
 "Send image as drawing" = "Enviar imagen como dibujo";
@@ -1713,6 +1741,67 @@
 "Tap to record" = "Toca para grabar";
 "Microphone access denied" = "Acceso al micrófono denegado";
 "Alien" = "Alienígena";
+"Export chat" = "Exportar chat";
+"Exporting chat…" = "Exportando chat…";
+"Export failed" = "Error al exportar";
+"%lu messages" = "%lu mensajes";
+"Last %@ messages" = "Últimos %@ mensajes";
+"Story reply" = "Respuesta a historia";
+"Send an image in place of your drawing, at the size and spot you drew" = "Envía una imagen en lugar de tu dibujo, con el tamaño y la posición que dibujaste";
+"%lu exports" = "%lu exportaciones";
+"Calls and events" = "Llamadas y eventos";
+"Chat page" = "Página de chat";
+"Chats you saved as text, HTML, PDF and more" = "Chats que guardaste como texto, HTML, PDF y más";
+"Days" = "Días";
+"Export a chat from the + button in any chat" = "Exporta un chat desde el botón + de cualquier chat";
+"Export again" = "Exportar de nuevo";
+"Exported chats" = "Chats exportados";
+"File not found" = "Archivo no encontrado";
+"Last %@ days" = "Últimos %@ días";
+"Links to photos, videos and voice. They expire after a while" = "Enlaces a fotos, videos y audios. Caducan al cabo de un tiempo";
+"Media links" = "Enlaces de medios";
+"No exported chats" = "No hay chats exportados";
+"No messages match" = "Ningún mensaje coincide";
+"Replies" = "Respuestas";
+"Search chats" = "Buscar chats";
+"Save a chat as text, HTML, PDF and more from the + button" = "Guarda un chat como texto, HTML, PDF y más desde el botón +";
+"%lu media" = "%lu archivos multimedia";
+"Export chat is off" = "Exportar chat está desactivado";
+"Export chat is off · Tap to turn on" = "Exportar chat está desactivado · Toca para activarlo";
+"For spreadsheets and other apps" = "Para hojas de cálculo y otras apps";
+"Keep at least one person" = "Deja al menos a una persona";
+"Looks like the chat and opens in any browser" = "Se ve como el chat y se abre en cualquier navegador";
+"Plain text that opens anywhere" = "Texto simple que se abre en cualquier lugar";
+"Ready to print or send" = "Listo para imprimir o enviar";
+"The newest %@ messages" = "Los %@ mensajes más recientes";
+"Turn it on to get Export chat in the + menu of every chat." = "Actívalo para tener Exportar chat en el menú + de cada chat.";
+"Turn someone off to leave out their messages. Replies to them still show what they said." = "Desactiva a alguien para dejar fuera sus mensajes. Las respuestas a esa persona siguen mostrando lo que dijo.";
+"You can leave the chat or Instagram while it runs. If you swipe Instagram away, it starts again the next time you open it." = "Puedes salir del chat o de Instagram mientras se ejecuta. Si cierras Instagram deslizando, empieza de nuevo la próxima vez que lo abras.";
+"You can leave the chat while it runs. Turn this on to keep going outside Instagram. If you swipe Instagram away, it starts again the next time you open it." = "Puedes salir del chat mientras se ejecuta. Actívalo para que siga fuera de Instagram. Si cierras Instagram deslizando, empieza de nuevo la próxima vez que lo abras.";
+"Also saves each photo and video to these places, with who sent it and when" = "También guarda cada foto y video en estos lugares, con quién lo envió y cuándo";
+"Copy media to" = "Copiar multimedia a";
+"ID %@" = "ID %@";
+"Instagram asked to slow down. Resuming at %@" = "Instagram pidió ir más despacio. Se reanuda a las %@";
+"Keeps only messages of these kinds. A keyword keeps only messages that have it, leave it empty for all." = "Solo guarda mensajes de estos tipos. Una palabra clave solo guarda los mensajes que la tienen; déjala vacía para todos.";
+"Keyword" = "Palabra clave";
+"No media in these messages" = "No hay multimedia en estos mensajes";
+"Only the messages, as a file" = "Solo los mensajes, como archivo";
+"Only the photos, videos, voice messages and GIFs, without the messages" = "Solo fotos, videos, mensajes de voz y GIF, sin los mensajes";
+"Save media to Gallery" = "Guardar multimedia en la galería";
+"Save media to Photos" = "Guardar multimedia en Fotos";
+"The messages as a file, with photos, videos, voice messages and GIFs next to it. Shared as a ZIP" = "Los mensajes como archivo, con fotos, videos, mensajes de voz y GIF al lado. Se comparte como ZIP";
+"View media" = "Ver multimedia";
+"Everything as a ZIP" = "Todo como ZIP";
+"Export chat in the + menu" = "Exportar chat en el menú +";
+"Save as" = "Guardar como";
+"Exporting %lu chats · %ld%%" = "Exportando %lu chats · %ld%%";
+"Exporting %@ · %ld%%" = "Exportando %@ · %ld%%";
+"Exporting a chat · %ld%%" = "Exportando un chat · %ld%%";
+"It keeps going while you use Instagram. It shows up here when it's done." = "Sigue mientras usas Instagram. Aparece aquí cuando termine.";
+"Stop export" = "Detener exportación";
+"Open in Instagram" = "Abrir en Instagram";
+"Export paused. It picks up when you reopen Instagram on @%@." = "Exportación en pausa. Seguirá cuando vuelvas a abrir Instagram con @%@.";
+"The whole chat, up to its newest 20,000 messages. Long chats take a while." = "Todo el chat, hasta sus 20.000 mensajes más recientes. Los chats largos tardan un rato.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                INSTANTS                                  //
@@ -2039,7 +2128,6 @@
 "New messages in hidden chats don't count on the messages tab" = "Los mensajes nuevos en chats ocultos no cuentan en la pestaña de mensajes";
 "Also hide them when sharing posts and reels" = "También ocultarlos al compartir publicaciones y reels";
 "Hide message preview" = "Ocultar vista previa del mensaje";
-"Hide this chat?" = "¿Ocultar este chat?";
 "Idle timeout" = "Tiempo de inactividad";
 "Instagram" = "Instagram";
 "Keep this target locked separately" = "Mantener este objetivo bloqueado por separado";
@@ -2051,7 +2139,6 @@
 "Lock targets" = "Destinos de bloqueo";
 "Lock the tweak" = "Bloquear el tweak";
 "Lock this chat" = "Bloquear este chat";
-"Lock this chat?" = "¿Bloquear este chat?";
 "Lock with passcode" = "Bloquear con código";
 "Locked chats" = "Chats bloqueados";
 "Long-press a chat to lock it individually" = "Mantén pulsado un chat para bloquearlo individualmente";
@@ -2112,8 +2199,6 @@
 "Unlock Instagram" = "Desbloquear Instagram";
 "Unlock this chat" = "Desbloquear este chat";
 "Use %@" = "Usar %@";
-"Username (looks up the DM thread) or raw thread ID" = "Nombre de usuario (busca el chat) o ID de chat sin procesar";
-"Username or thread ID" = "Nombre de usuario o ID de chat";
 "Wrong passcode" = "Código incorrecto";
 "Wrong passcode • %ld attempts" = "Código incorrecto • %ld intentos";
 "Passcode with Face ID or Touch ID for the app, settings, gallery, logs and chats." = "Código con Face ID o Touch ID para la app, ajustes, galería, registros y chats.";
@@ -2221,9 +2306,7 @@
 "Notify when done" = "Avisar al terminar";
 "Remind me when due" = "Recordarme cuando toque";
 "Back up now" = "Hacer copia ahora";
-"Backing up…" = "Haciendo copia…";
 "Backups" = "Copias";
-"Runs when Instagram opens and a backup is due. Find them in Files under On My iPhone › Instagram › RyukGram Backups." = "Se ejecuta al abrir Instagram cuando toca una copia. Están en Archivos, en En mi iPhone › Instagram › RyukGram Backups.";
 "Keep last" = "Conservar las últimas";
 "Not enough free space" = "No hay espacio suficiente";
 "Backup saved" = "Copia guardada";
@@ -2345,6 +2428,47 @@
 "Profile: %@" = "Perfil: %@";
 "Auto-save stories" = "Guardar historias automáticamente";
 "Watched stories" = "Historias vistas";
+"Readable ZIP" = "ZIP legible";
+"Can't be restored" = "No se puede restaurar";
+"A plain ZIP with your media and data as normal files. It can't be imported back." = "Un ZIP normal con tus archivos multimedia y datos como archivos comunes. No se puede volver a importar.";
+"Google Drive" = "Google Drive";
+"Connect Google Drive" = "Conectar Google Drive";
+"Disconnect" = "Desconectar";
+"Disconnect Google Drive?" = "¿Desconectar Google Drive?";
+"Backups already in your Drive stay there." = "Las copias que ya están en tu Drive se quedan ahí.";
+"Backups go to a RyukGram Backups folder in your Drive. RyukGram can only see files it created there." = "Las copias van a una carpeta RyukGram Backups en tu Drive. RyukGram solo ve los archivos que creó allí.";
+"Last upload failed: %@" = "Falló la última subida: %@";
+"Google Drive is full" = "Google Drive está lleno";
+"Sign in to Google Drive again" = "Vuelve a iniciar sesión en Google Drive";
+"Couldn't reach Google Drive" = "No se pudo conectar con Google Drive";
+"Google Drive isn't set up in this build" = "Google Drive no está configurado en esta versión";
+"Sign-in failed" = "Error al iniciar sesión";
+"Google Drive access not granted" = "No se dio acceso a Google Drive";
+"Connect again and allow access to Google Drive." = "Vuelve a conectar y permite el acceso a Google Drive.";
+"Google Drive connected" = "Google Drive conectado";
+"The upload didn't finish" = "La subida no terminó";
+"Uploading to Google Drive…" = "Subiendo a Google Drive…";
+"Upload to Google Drive failed" = "Falló la subida a Google Drive";
+"Uploaded to Google Drive" = "Subido a Google Drive";
+"%@ MB" = "%@ MB";
+"Clean up" = "Limpieza";
+"Clean up now" = "Limpiar ahora";
+"Delete after" = "Eliminar después de";
+"Delete backups older than this many days." = "Elimina las copias con más de estos días.";
+"This backup is bigger than your storage limit" = "Esta copia supera tu límite de almacenamiento";
+"Also used for exports." = "También se usa al exportar.";
+"Downloading backup" = "Descargando copia";
+"Most space backups may use in each place, in MB." = "Espacio máximo que pueden usar las copias en cada sitio, en MB.";
+"On this iPhone" = "En este iPhone";
+"Runs after every backup in each place, oldest first. The newest backup always stays." = "Se aplica tras cada copia en cada sitio, primero las más antiguas. La más reciente siempre se conserva.";
+"Runs when Instagram opens and a backup is due. Backups on this iPhone are in Files under On My iPhone › Instagram › RyukGram Backups." = "Se ejecuta al abrir Instagram cuando toca. Las copias de este iPhone están en Archivos › En mi iPhone › Instagram › RyukGram Backups.";
+"Tap to cancel" = "Toca para cancelar";
+"This iPhone" = "Este iPhone";
+"To upload on a schedule, pick Google Drive under Automatic backups › Save to." = "Para subir con un horario, elige Google Drive en Copias automáticas › Guardar en.";
+"Version in file name" = "Versión en el nombre";
+"Preparing %d%%" = "Preparando %d%%";
+"Uploading %d%%" = "Subiendo %d%%";
+"Cancel backup?" = "¿Cancelar la copia de seguridad?";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 ADVANCED                                 //
@@ -2566,12 +2690,12 @@
 "Install type" = "Tipo de instalación";
 "Other tweaks" = "Otros tweaks";
 "None found" = "Ninguno";
-"Get the matching build from the RyukSign store or ask on Telegram." = "Consigue la versión correcta en la tienda RyukSign o pregunta en Telegram.";
 "Tweaks" = "Tweaks";
 "Other tweaks can clash with RyukGram. Remove them if something breaks." = "Otros tweaks pueden chocar con RyukGram. Quítalos si algo falla.";
 "Clear NEW tags" = "Quitar etiquetas NEW";
 "Restart notice on every page" = "Aviso de reinicio en cada página";
 "Keep pending restart changes pinned at the top of every settings page, not just the main one" = "Mantén los cambios pendientes de reinicio fijados arriba en cada página de ajustes, no solo en la principal";
+"Get the matching build from the RyukSign store or the official Telegram channel." = "Consigue la versión correspondiente en la tienda RyukSign o en el canal oficial de Telegram.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         ADVANCED EXPERIMENTAL                            //
@@ -2756,6 +2880,18 @@
 "Hold the heart on a story to send a super like" = "Mantén el corazón en una historia para enviar un súper me gusta";
 "Friends row" = "Fila de amigos";
 "Notes, stories and Instants from friends in one row above your chats" = "Notas, historias e Instants de amigos en una fila sobre tus chats";
+"Hold for 2x on feed videos" = "Mantén pulsado para 2x en videos del feed";
+"Hold the left or right edge of a feed video" = "Mantén pulsado el borde izquierdo o derecho de un video del feed";
+"Reels save button" = "Botón de guardar en reels";
+"Save a reel straight from the side buttons" = "Guarda un reel directamente desde los botones laterales";
+"Following and For you tabs" = "Pestañas Siguiendo y Para ti";
+"Switch home feeds from tabs at the top" = "Cambia de feed de inicio con pestañas arriba";
+"Explore shortcuts" = "Accesos directos en Explorar";
+"History, Saved and more chips at the top of Explore" = "Historial, Guardado y más chips arriba en Explorar";
+"Full screen notes" = "Notas a pantalla completa";
+"Browse every note full screen from the notes row" = "Mira todas las notas a pantalla completa desde la fila de notas";
+"Profile tools" = "Herramientas del perfil";
+"Your tools button and bigger highlights on profiles" = "Botón Tus herramientas y destacadas más grandes en los perfiles";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  DEBUG                                   //
@@ -2910,6 +3046,10 @@
 "Open in %@" = "Abrir en %@";
 "%@ isn't installed" = "%@ no está instalado";
 "Voice message" = "Mensaje de voz";
+"Mute song" = "Silenciar canción";
+"Unmute song" = "Activar sonido de la canción";
+"Song muted" = "Canción silenciada";
+"Song unmuted" = "Sonido de la canción activado";
 
 //////////////////////////////////////////////////////////////////////////////
 //                      STORIES & MESSAGES (FEATURES)                       //
@@ -3027,6 +3167,8 @@
 "Hide activity, typing, seen and story views for a while" = "Oculta actividad, escribiendo, visto y vistas de historias un rato";
 "Typing shown in this chat" = "Escribiendo visible en este chat";
 "Typing hidden in this chat" = "Escribiendo oculto en este chat";
+"Not sent" = "No enviado";
+"Drop it next to a message that wasn't unsent" = "Suéltalo junto a un mensaje que no se haya anulado";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               CHAT THEMES                                //
@@ -3041,7 +3183,6 @@
 "Couldn't import video" = "No se pudo importar el vídeo";
 "Crop & resize" = "Recortar y redimensionar";
 "Crop & trim" = "Recortar y acortar";
-"Enter a username, chat name, or thread ID." = "Introduce un nombre de usuario, nombre de chat o ID de hilo.";
 "Group" = "Grupo";
 "Their messages" = "Sus mensajes";
 "Your messages" = "Tus mensajes";
@@ -3067,7 +3208,6 @@
 "Theme collection" = "Colección de temas";
 "That file isn't a chat theme." = "Ese archivo no es un tema de chat.";
 "Text and icons" = "Texto e iconos";
-"Single chats" = "Chats individuales";
 "Pick a chat to give it a look of its own. Every other chat keeps the all-chats theme." = "Elige un chat para darle un aspecto propio. Los demás mantienen el tema de todos los chats.";
 "No chats with their own theme" = "Ningún chat tiene tema propio";
 "%lu chats" = "%lu chats";
@@ -3175,6 +3315,7 @@
 "%@ light" = "%@ claro";
 "%@ dark" = "%@ oscuro";
 "Pop" = "Emerger";
+"Paper" = "Papel";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             GENERAL FEATURES                             //
@@ -3306,17 +3447,18 @@
 "Day & night" = "Día y noche";
 "Day theme" = "Tema de día";
 "Night theme" = "Tema de noche";
-"A theme you pick yourself stays until the next switch. Fonts change after a restart." = "Un tema que elijas tú se mantiene hasta el siguiente cambio. Las fuentes cambian tras reiniciar.";
 "Day starts" = "Empieza el día";
 "Night starts" = "Empieza la noche";
 "Light & dark" = "Claro y oscuro";
 "Wins over the background on that tab." = "Tiene prioridad sobre el fondo en esa pestaña.";
 "Night" = "Noche";
-"Pure black shows in dark mode. Pick + for your own color or gradient." = "El negro puro se ve en modo oscuro. Elige + para tu propio color o degradado.";
 "Per screen" = "Por pantalla";
-"Colors here win over the background on that screen." = "Estos colores tienen prioridad sobre el fondo en esa pantalla.";
 "Home" = "Inicio";
 "Your theme as it is set right now. Swipe to see each screen." = "Tu tema tal como está ahora. Desliza para ver cada pantalla.";
+"Story rings" = "Anillos de historias";
+"Unseen" = "Sin ver";
+"Hide comment box" = "Ocultar cuadro de comentario";
+"Removes the typing bar under comments" = "Quita la barra de escritura bajo los comentarios";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            PROFILE ANALYZER                              //
@@ -3520,7 +3662,6 @@
 "No results" = "Sin resultados";
 "No scan yet" = "Aún sin análisis";
 "Not following you back" = "No te siguen de vuelta";
-"Not verified only" = "Solo no verificadas";
 "Nothing is uploaded — everything stays on this device and can be wiped from the trash icon." = "No se sube nada — todo queda en este dispositivo y puede borrarse desde el icono de la papelera.";
 "Nothing was applied." = "No se aplicó nada.";
 "OK" = "OK";
@@ -3529,7 +3670,6 @@
 "Posts" = "Publicaciones";
 "Previous scan" = "Escaneo anterior";
 "Private account" = "Cuenta privada";
-"Private only" = "Solo privadas";
 "Profile Analyzer" = "Analizador de perfil";
 "Profile Analyzer data" = "Datos del analizador de perfil";
 "Profile updates" = "Cambios de perfil";
@@ -3584,7 +3724,6 @@
 "Username Z → A" = "Usuario Z → A";
 "Username, name or picture changes" = "Cambios de usuario, nombre o foto";
 "Using %@ across %lu snapshots." = "Usando %@ en %lu capturas.";
-"Verified only" = "Solo verificadas";
 "Visited" = "Visitado";
 "Visited profiles" = "Perfiles visitados";
 "We refuse to run when the follower count exceeds %ld to avoid Instagram rate limits." = "No se ejecuta cuando los seguidores superan %ld, para evitar límites de Instagram.";
@@ -3663,6 +3802,9 @@
 "Added to this list" = "Añadido a esta lista";
 "Added %@" = "Añadido %@";
 "Since %@" = "Desde %@";
+"Instagram's count changed, your followers list didn't" = "El recuento de Instagram cambió, tu lista de seguidores no";
+"Not verified" = "No verificado";
+"Group by" = "Agrupar por";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         SETTINGS VIEWS & DIALOGS                         //
@@ -3671,7 +3813,6 @@
 
 "Add chat" = "Añadir conversación";
 "Add custom domain" = "Añadir dominio personalizado";
-"Add to list?" = "¿Añadir a la lista?";
 "Add user" = "Añadir usuario";
 "Apply" = "Aplicar";
 "Apply to" = "Aplicar a";
@@ -3722,7 +3863,6 @@
 "Time" = "Hora";
 "Use this location" = "Usar esta ubicación";
 "User '%@' not found" = "Usuario '%@' no encontrado";
-"Username (A–Z)" = "Usuario (A–Z)";
 "Within %ld days" = "Dentro de %ld días";
 "Within 1 day" = "Dentro de 1 día";
 "Privacy & control" = "Privacidad y control";
@@ -3801,6 +3941,16 @@
 "%lu members" = "%lu miembros";
 "Each new story is kept once" = "Cada historia nueva se guarda una vez";
 "Auto-save their stories" = "Guardar sus historias automáticamente";
+"Searched %@ posts" = "%@ publicaciones revisadas";
+"Searched all %@ posts" = "Revisadas las %@ publicaciones";
+"Couldn't load posts" = "No se pudieron cargar las publicaciones";
+"No posts" = "Sin publicaciones";
+"Caption" = "Descripción";
+"Collaborators" = "Colaboradores";
+"Searched %@ of %@ posts" = "%1$@ de %2$@ publicaciones revisadas";
+"1 match" = "1 coincidencia";
+"%@ matches" = "%@ coincidencias";
+"Use # for hashtags and @ for people" = "Usa # para hashtags y @ para personas";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                   MISC                                   //
@@ -3995,10 +4145,10 @@
 "Reporting a bug?" = "¿Vas a informar de un error?";
 "Add your report to the post so we have your versions and settings." = "Añade tu informe a la publicación para tener tus versiones y ajustes.";
 "Just open Telegram" = "Solo abrir Telegram";
-"Some features may not work. Get the build for your Instagram from the RyukSign store or ask on Telegram." = "Algunas funciones pueden fallar. Consigue la versión para tu Instagram en la tienda RyukSign o pregunta en Telegram.";
 "Made for" = "Hecho para";
 "You have" = "Tienes";
 "Ukrainian translation" = "Traducción al ucraniano";
+"Some features may not work. Get the build for your Instagram from the RyukSign store or the official Telegram channel." = "Algunas funciones pueden no funcionar. Consigue la versión para tu Instagram en la tienda RyukSign o en el canal oficial de Telegram.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             HD DOWNLOADS                                 //
@@ -4251,6 +4401,7 @@
 "Same as %@" = "Igual que %@";
 "Every RyukGram button here follows this." = "Todos los botones de RyukGram aquí siguen esto.";
 "Set the action button apart from the rest." = "Diferencia el botón de acción del resto.";
+"Turn on Search posts in Profile" = "Activa Buscar publicaciones en Perfil";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 GALLERY                                  //
@@ -4614,6 +4765,13 @@
 "Modern" = "Moderno";
 "Typewriter" = "Máquina de escribir";
 "Script" = "Manuscrita";
+"Share as ZIP" = "Compartir como ZIP";
+"20 or more files" = "20 archivos o más";
+"Confirm sharing and saving" = "Confirmar al compartir y guardar";
+"Share %lu file(s)?" = "¿Compartir %lu archivo(s)?";
+"Share %lu file(s) as ZIP?" = "¿Compartir %lu archivo(s) como ZIP?";
+"Make GIF" = "Crear GIF";
+"Small" = "Pequeño";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              HOME SHORTCUT                               //
@@ -4687,6 +4845,10 @@
 "A button at the top of Settings and activity" = "Un botón arriba en Configuración y actividad";
 "In the shake menu" = "En el menú al agitar";
 "A button in the menu that opens when you shake your phone" = "Un botón en el menú que se abre al agitar el teléfono";
+"A color sets light or dark for the whole app. Pick + for your own color or gradient." = "Un color fija claro u oscuro para toda la app. Toca + para tu propio color o degradado.";
+"Day look" = "Aspecto de día";
+"Night look" = "Aspecto de noche";
+"What you pick on the Theme page saves to the current day or night slot. Fonts change after a restart." = "Lo que elijas en la página de Tema se guarda en la franja actual de día o noche. Las fuentes cambian tras reiniciar.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              NOTIFICATIONS                               //
@@ -4717,7 +4879,6 @@
 "Bubble downloads" = "Descargas en burbuja";
 "Pill downloads" = "Descargas en píldora";
 "Pill" = "Píldora";
-"Cancel download" = "Cancelar descarga";
 "Routing" = "Enrutamiento";
 "Style" = "Estilo";
 "Position" = "Posición";
@@ -4935,7 +5096,6 @@
 "Hide name and text" = "Ocultar nombre y texto";
 "Applies to push notifications and in-app banners." = "Se aplica a notificaciones push y banners en la app.";
 "Push notifications need the notification extension, see Notification check." = "Las notificaciones push necesitan la extensión de notificaciones, mira Comprobar notificaciones.";
-"Group chats are set from their + menu." = "Los chats de grupo se configuran desde su menú +.";
 "No chat found" = "No se encontró el chat";
 "Deliver quietly" = "Entregar en silencio";
 "No banner or sound, still in Notification Center" = "Sin banner ni sonido, sigue en el Centro de notificaciones";
@@ -4985,6 +5145,27 @@
 "Instagram toasts" = "Avisos de Instagram";
 "Classic" = "Clásico";
 "Shows the sender's profile picture on DM notifications, even where Instagram leaves it out." = "Muestra la foto de perfil del remitente en las notificaciones de mensajes, incluso cuando Instagram no la incluye.";
+"To @%@" = "Para @%@";
+"Other progress" = "Otro progreso";
+"Same" = "Igual";
+"Backups, Google Drive, cache clearing and other long tasks. Same follows downloads." = "Copias de seguridad, Google Drive, limpieza de caché y otras tareas largas. Igual sigue a las descargas.";
+"Cancel all" = "Cancelar todo";
+"Chat export" = "Exportación de chat";
+"Spam protection" = "Protección contra spam";
+"Fewer alerts when someone sends many messages in a row" = "Menos avisos cuando alguien envía muchos mensajes seguidos";
+"Messages past the limit still reach Notification Center, without sound or banner." = "Los mensajes que superan el límite llegan al Centro de notificaciones, sin sonido ni banner.";
+"Give one chat its own limit, or turn it off there, from Per-chat settings." = "Dale a un chat su propio límite, o desactívalo ahí, desde Ajustes por chat.";
+"Alerts allowed" = "Avisos permitidos";
+"Alerts allowed in each time window." = "Avisos permitidos en cada intervalo.";
+"Time window" = "Intervalo";
+"Time window in seconds." = "Intervalo en segundos.";
+"Messages in a burst" = "Mensajes seguidos";
+"Keep separate" = "Mantener separados";
+"Merge into one" = "Unir en uno";
+"One notification that grows with each message" = "Una notificación que crece con cada mensaje";
+"Extra messages arrive without sound or banner" = "Los mensajes extra llegan sin sonido ni banner";
+"%1$@ per %2$@" = "%1$@ cada %2$@";
+"Chat name, username or link" = "Nombre del chat, usuario o enlace";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              READ RECEIPTS                               //
@@ -5070,21 +5251,31 @@
 "Full reset to a brand-new device" = "Reinicio total a un dispositivo completamente nuevo";
 "Device ID" = "ID de dispositivo";
 "Hide button until relaunch" = "Ocultar botón hasta reiniciar";
-"Device identity" = "Identidad del dispositivo";
-"Masked" = "Enmascarado";
-"Real" = "Real";
 "Show button on login screen" = "Mostrar botón en la pantalla de inicio de sesión";
 "Floating Device ID button while signed out" = "Botón flotante de ID de dispositivo mientras no hay sesión";
 "Masks the identifiers Instagram uses to fingerprint this device: device ID, family device ID, vendor ID and machine ID. Changes apply after a relaunch. The same controls appear on the login screen." = "Enmascara los identificadores que usa Instagram para identificar este dispositivo: ID de dispositivo, ID de dispositivo familiar, ID de proveedor e ID de máquina. Los cambios se aplican tras reiniciar. Los mismos controles aparecen en la pantalla de inicio de sesión.";
 "Forgets every saved login, cookie and the stored device identity, then relaunches so Instagram starts as a brand-new device. You'll sign in again afterwards." = "Olvida todos los inicios de sesión, cookies y la identidad de dispositivo guardada, y luego reinicia para que Instagram arranque como un dispositivo nuevo. Tendrás que iniciar sesión de nuevo.";
 "Rolls a fresh device ID, family device ID, vendor ID and clears the machine ID so Instagram re-registers as a new device. Or also wipe saved logins for a full reset." = "Genera un nuevo ID de dispositivo, ID de dispositivo familiar e ID de proveedor, y borra el ID de máquina para que Instagram se registre de nuevo como un dispositivo nuevo. O también borra los inicios de sesión guardados para un reinicio total.";
 "Apple attestation" = "Atestación de Apple";
-"Blocks Instagram's Apple device attestation (DeviceCheck and App Attest). These are bound to the hardware and can't be changed, so they keep linking the device across resets. Blocking makes Instagram see a device that doesn't support them. Only works while masking is on." = "Bloquea la atestación de dispositivo de Apple que usa Instagram (DeviceCheck y App Attest). Están vinculadas al hardware y no se pueden cambiar, por lo que siguen enlazando el dispositivo entre reinicios. Al bloquearlas, Instagram ve un dispositivo que no las admite. Solo funciona mientras el enmascaramiento está activado.";
 "Block Apple device attestation" = "Bloquear la atestación de dispositivo de Apple";
 "Stop the hardware attestation that links the device" = "Detén la atestación de hardware que enlaza el dispositivo";
 "Block Apple attestation: %@" = "Bloquear atestación de Apple: %@";
 "Attestation blocked" = "Atestación bloqueada";
 "Attestation allowed" = "Atestación permitida";
+"New masked device" = "Nuevo dispositivo enmascarado";
+"Device model" = "Modelo del dispositivo";
+"Clearing also removes Instagram's trust token, secure device ID, reinstall markers and their iCloud copies, so a new device isn't linked back to the old one." = "Borrar también elimina el token de confianza de Instagram, el ID de dispositivo seguro, los marcadores de reinstalación y sus copias en iCloud, para que un dispositivo nuevo no quede vinculado al anterior.";
+"Enter a real iPhone's values so they stay consistent." = "Introduce los valores de un iPhone real para que sean coherentes.";
+"Model identifier" = "Identificador del modelo";
+"iOS version" = "Versión de iOS";
+"Scale" = "Escala";
+"A smaller device reports a lower resolution, which can lower media quality." = "Un dispositivo más pequeño informa una resolución menor, lo que puede reducir la calidad del contenido.";
+"Masking on" = "Enmascaramiento activado";
+"Masking off" = "Enmascaramiento desactivado";
+"Reporting your real device identity" = "Informando la identidad real de tu dispositivo";
+"Identifiers masked" = "Identificadores enmascarados";
+"Hardware" = "Hardware";
+"Both apply while masking is on. Apple attestation is tied to the hardware and survives resets, so blocking it makes Instagram see a device without it." = "Ambos se aplican mientras el enmascaramiento está activado. La atestación de Apple está ligada al hardware y sobrevive a los restablecimientos, así que bloquearla hace que Instagram vea un dispositivo sin ella.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         FOLLOW REQUESTS TRACKER                          //

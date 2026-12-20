@@ -4,7 +4,7 @@
 
 **The Instagram tweak for iOS power users.**
 
-`v2.0.0` · Instagram 458.0.0 | Instagram 410.1.0
+`v2.1.0` · Instagram 459.1.0 | Instagram 410.1.0
 
 <sub>The Instagram 410 build is for older iOS versions and trails the main build on newer features.</sub>
 
@@ -94,7 +94,7 @@ Open settings by holding the button at the top of your profile or the home butto
 - Start videos with sound on, even on silent, or muted, and silence the camera shutter
 - Copy captions, comments, profile info and links, or select part of the text
 - Clean shared links of tracking, and open links in a browser or from the clipboard
-- Paste a Giphy link into any GIF search, pin favorite GIFs, save image and GIF comments
+- Paste a Giphy link into any GIF search, pin favorite GIFs, save or hide image and GIF comments
 - Instagram Plus features, native color picker and liquid glass controls
 - Anonymous live viewing, accounts first in search and stat pills on Explore
 - Notes: hide the tray or friends map, custom note themes
@@ -105,6 +105,7 @@ Open settings by holding the button at the top of your profile or the home butto
 ### Feed & filters
 - Filters for age, type, length, paid partnerships, ads, AI, words, accounts and engagement, per place or shared
 - Hide like this: an account, hashtag, word or AI posts in one tap, with undo
+- Mute a song everywhere it plays
 - Grid feed: your home feed as thumbnails with stats and quick actions
 - Hide the stories tray, suggested posts, reels, threads or the whole feed
 - Story tray without watched stories or muted accounts, or close friends only
@@ -143,9 +144,9 @@ Open settings by holding the button at the top of your profile or the home butto
 - Private library for every download: images, video, audio and GIFs
 - Filters, sorting and smart folders that fill themselves
 - Repost any photo, video or GIF as a story, post or reel
-- Photo, video and audio editor with filters, adjustments, text, speed, trims and added sound
+- Photo, video and audio editor with filters, adjustments, text, speed, trims, added sound and GIFs
 - Pick from it to send or post several at once
-- Upgrade saved media to HD and save whole folders to Photos
+- Upgrade saved media to HD, save whole folders to Photos or share them as a ZIP
 - Lock single folders with your passcode
 
 ### Stories
@@ -168,8 +169,9 @@ Open settings by holding the button at the top of your profile or the home butto
 - Auto-save photos and videos from people you pick
 - Send any audio or video as a voice note with trim, speed and effects, and download voice notes
 - Chat themes with wallpapers, bubble and text colors, schedules and a generator
-- Per-chat notifications and DM sender photos
+- Per-chat notifications, spam protection and DM sender photos
 - Unsend several messages at once
+- Export chats with their media as a page, PDF, text, JSON or CSV
 - Hide shared reels, story rings and the call button
 
 ### Instants
@@ -185,7 +187,8 @@ Open settings by holding the button at the top of your profile or the home butto
 ### Profiles
 - Zoom or save profile pictures and highlight covers
 - Follows you back indicator and full counts
-- Spoof your profile details and badges on your device, save them as presets, or clone any profile
+- Search a profile's posts and tagged posts
+- Spoof your profile details, badges and stats on your device, save them as presets, or clone any profile
 - Follow request tracker with bulk confirm
 - User hub for anyone: everything saved about them, hide their posts without unfollowing
 
@@ -211,13 +214,13 @@ Open settings by holding the button at the top of your profile or the home butto
 - Ghost mode hides activity, typing, seen and story views, on a schedule or from Shortcuts
 - Passcode or Face ID lock for the app, tabs, chats and archives
 - Hidden chats per account, kept out of badges, search and notifications
-- Mask device identifiers and fake your location
+- Mask device identifiers and model, and fake your location
 - Everything RyukGram saves is encrypted on the device
 - Hide RyukGram's buttons in screenshots and recordings
 
 ### Backup & more
-- Export and restore settings and feature data, password-protected if you want
-- Automatic backups on your schedule
+- Export and restore settings and feature data, password-protected or as a plain ZIP
+- Automatic backups on your schedule, on the phone or in Google Drive
 - Setup profiles that switch with your accounts
 - Feature lab with Instagram's hidden flags and tested presets
 - Messages-only mode on a schedule

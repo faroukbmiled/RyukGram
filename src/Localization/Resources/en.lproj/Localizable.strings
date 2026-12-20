@@ -423,6 +423,12 @@
 "Silent shutter" = "Silent shutter";
 "No click when you take a photo in Instagram's camera" = "No click when you take a photo in Instagram's camera";
 "Hides your recent searches and stops saving new ones" = "Hides your recent searches and stops saving new ones";
+"Turn on %@ first" = "Turn on %@ first";
+"%@ already covers this" = "%@ already covers this";
+"Hide GIF and photo comments" = "Hide GIF and photo comments";
+"Removes comments that have a GIF or photo" = "Removes comments that have a GIF or photo";
+"Sort comments" = "Sort comments";
+"Adds Instagram's sort menu to comments and remembers your pick" = "Adds Instagram's sort menu to comments and remembers your pick";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               DATE FORMAT                                //
@@ -647,6 +653,14 @@
 "Reels and stories open at the same spot, in Expand and PiP" = "Reels and stories open at the same spot, in Expand and PiP";
 "GIF from link" = "GIF from link";
 "Paste a Giphy link or ID into any GIF search to use that GIF" = "Paste a Giphy link or ID into any GIF search to use that GIF";
+"Muted songs" = "Muted songs";
+"No muted songs" = "No muted songs";
+"Use Mute song in a reel, post or story menu. Everything with that song plays silent." = "Use Mute song in a reel, post or story menu. Everything with that song plays silent.";
+"Reels, posts and stories using these songs play muted." = "Reels, posts and stories using these songs play muted.";
+"Watch again in feed" = "Watch again in feed";
+"Replays the reel in place instead of opening Reels" = "Replays the reel in place instead of opening Reels";
+"No Instagram prompts" = "No Instagram prompts";
+"Hides cards like security update or turn on notifications" = "Hides cards like security update or turn on notifications";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  REELS                                   //
@@ -847,6 +861,8 @@
 "Continue watching on profiles" = "Continue watching on profiles";
 "A profile opened from a reel gets a button that jumps to that reel in their grid" = "A profile opened from a reel gets a button that jumps to that reel in their grid";
 "Just watched" = "Just watched";
+"Hide friend activity" = "Hide friend activity";
+"Removes Liked by, Followed by and Reposted by under reels" = "Removes Liked by, Followed by and Reposted by under reels";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 PROFILE                                  //
@@ -931,6 +947,11 @@
 "Profile grids show squares instead of tall tiles" = "Profile grids show squares instead of tall tiles";
 "Replace with current" = "Replace with current";
 "Save as preset" = "Save as preset";
+"Story likes show as hearts on your viewers." = "Story likes show as hearts on your viewers.";
+"Hide story rings in lists" = "Hide story rings in lists";
+"Followers, search, activity and comments" = "Followers, search, activity and comments";
+"Search posts" = "Search posts";
+"Find posts by caption, tag or mention" = "Find posts by caption, tag or mention";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            SAVING & DOWNLOADS                            //
@@ -1210,6 +1231,9 @@
 "3 hours" = "3 hours";
 "Disable swipe up to reply" = "Disable swipe up to reply";
 "Swiping up won't open the reply box or reactions" = "Swiping up won't open the reply box or reactions";
+"Turned on so Hide watched stories knows what you watched. No seen receipt is sent." = "Turned on so Hide watched stories knows what you watched. No seen receipt is sent.";
+"Hide reply box" = "Hide reply box";
+"Removes Send message from other people's stories" = "Removes Send message from other people's stories";
 
 //////////////////////////////////////////////////////////////////////////////
 //                       MESSAGES — ACTIVITY NOTIFICATIONS                  //
@@ -1547,6 +1571,11 @@
 "Busiest day" = "Busiest day";
 "%@ deleted" = "%@ deleted";
 "Insights fill in once someone unsends a message." = "Insights fill in once someone unsends a message.";
+"Replied to you" = "Replied to you";
+"Replied to %@" = "Replied to %@";
+"Drawing" = "Drawing";
+"Removed drawing" = "Removed drawing";
+"Removed sticker" = "Removed sticker";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 MESSAGES                                 //
@@ -1573,7 +1602,6 @@
 "Off, sender isn't told" = "Off, sender isn't told";
 "Read here, sender not told yet" = "Read here, sender not told yet";
 
-"In the Draw tool, send an image as your doodle, from the gallery, Photos, stickers or paste, with a built-in crop and background removal editor" = "In the Draw tool, send an image as your doodle, from the gallery, Photos, stickers or paste, with a built-in crop and background removal editor";
 "Draw a line or shape, then tap Send and pick where to get the image from: gallery, Photos, stickers or paste.\n\nThe image takes the place of what you drew and matches its position and size, so draw bigger for a bigger image.\n\nRestart Instagram for it to take effect." = "Draw a line or shape, then tap Send and pick where to get the image from: gallery, Photos, stickers or paste.\n\nThe image takes the place of what you drew and matches its position and size, so draw bigger for a bigger image.\n\nRestart Instagram for it to take effect.";
 
 "Send image as drawing" = "Send image as drawing";
@@ -1713,6 +1741,67 @@
 "Tap to record" = "Tap to record";
 "Microphone access denied" = "Microphone access denied";
 "Alien" = "Alien";
+"Export chat" = "Export chat";
+"Exporting chat…" = "Exporting chat…";
+"Export failed" = "Export failed";
+"%lu messages" = "%lu messages";
+"Last %@ messages" = "Last %@ messages";
+"Story reply" = "Story reply";
+"Send an image in place of your drawing, at the size and spot you drew" = "Send an image in place of your drawing, at the size and spot you drew";
+"%lu exports" = "%lu exports";
+"Calls and events" = "Calls and events";
+"Chat page" = "Chat page";
+"Chats you saved as text, HTML, PDF and more" = "Chats you saved as text, HTML, PDF and more";
+"Days" = "Days";
+"Export a chat from the + button in any chat" = "Export a chat from the + button in any chat";
+"Export again" = "Export again";
+"Exported chats" = "Exported chats";
+"File not found" = "File not found";
+"Last %@ days" = "Last %@ days";
+"Links to photos, videos and voice. They expire after a while" = "Links to photos, videos and voice. They expire after a while";
+"Media links" = "Media links";
+"No exported chats" = "No exported chats";
+"No messages match" = "No messages match";
+"Replies" = "Replies";
+"Search chats" = "Search chats";
+"Save a chat as text, HTML, PDF and more from the + button" = "Save a chat as text, HTML, PDF and more from the + button";
+"%lu media" = "%lu media";
+"Export chat is off" = "Export chat is off";
+"Export chat is off · Tap to turn on" = "Export chat is off · Tap to turn on";
+"For spreadsheets and other apps" = "For spreadsheets and other apps";
+"Keep at least one person" = "Keep at least one person";
+"Looks like the chat and opens in any browser" = "Looks like the chat and opens in any browser";
+"Plain text that opens anywhere" = "Plain text that opens anywhere";
+"Ready to print or send" = "Ready to print or send";
+"The newest %@ messages" = "The newest %@ messages";
+"Turn it on to get Export chat in the + menu of every chat." = "Turn it on to get Export chat in the + menu of every chat.";
+"Turn someone off to leave out their messages. Replies to them still show what they said." = "Turn someone off to leave out their messages. Replies to them still show what they said.";
+"You can leave the chat or Instagram while it runs. If you swipe Instagram away, it starts again the next time you open it." = "You can leave the chat or Instagram while it runs. If you swipe Instagram away, it starts again the next time you open it.";
+"You can leave the chat while it runs. Turn this on to keep going outside Instagram. If you swipe Instagram away, it starts again the next time you open it." = "You can leave the chat while it runs. Turn this on to keep going outside Instagram. If you swipe Instagram away, it starts again the next time you open it.";
+"Also saves each photo and video to these places, with who sent it and when" = "Also saves each photo and video to these places, with who sent it and when";
+"Copy media to" = "Copy media to";
+"ID %@" = "ID %@";
+"Instagram asked to slow down. Resuming at %@" = "Instagram asked to slow down. Resuming at %@";
+"Keeps only messages of these kinds. A keyword keeps only messages that have it, leave it empty for all." = "Keeps only messages of these kinds. A keyword keeps only messages that have it, leave it empty for all.";
+"Keyword" = "Keyword";
+"No media in these messages" = "No media in these messages";
+"Only the messages, as a file" = "Only the messages, as a file";
+"Only the photos, videos, voice messages and GIFs, without the messages" = "Only the photos, videos, voice messages and GIFs, without the messages";
+"Save media to Gallery" = "Save media to Gallery";
+"Save media to Photos" = "Save media to Photos";
+"The messages as a file, with photos, videos, voice messages and GIFs next to it. Shared as a ZIP" = "The messages as a file, with photos, videos, voice messages and GIFs next to it. Shared as a ZIP";
+"View media" = "View media";
+"Everything as a ZIP" = "Everything as a ZIP";
+"Export chat in the + menu" = "Export chat in the + menu";
+"Save as" = "Save as";
+"Exporting %lu chats · %ld%%" = "Exporting %lu chats · %ld%%";
+"Exporting %@ · %ld%%" = "Exporting %@ · %ld%%";
+"Exporting a chat · %ld%%" = "Exporting a chat · %ld%%";
+"It keeps going while you use Instagram. It shows up here when it's done." = "It keeps going while you use Instagram. It shows up here when it's done.";
+"Stop export" = "Stop export";
+"Open in Instagram" = "Open in Instagram";
+"Export paused. It picks up when you reopen Instagram on @%@." = "Export paused. It picks up when you reopen Instagram on @%@.";
+"The whole chat, up to its newest 20,000 messages. Long chats take a while." = "The whole chat, up to its newest 20,000 messages. Long chats take a while.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                INSTANTS                                  //
@@ -2039,7 +2128,6 @@
 "New messages in hidden chats don't count on the messages tab" = "New messages in hidden chats don't count on the messages tab";
 "Also hide them when sharing posts and reels" = "Also hide them when sharing posts and reels";
 "Hide message preview" = "Hide message preview";
-"Hide this chat?" = "Hide this chat?";
 "Idle timeout" = "Idle timeout";
 "Instagram" = "Instagram";
 "Keep this target locked separately" = "Keep this target locked separately";
@@ -2051,7 +2139,6 @@
 "Lock targets" = "Lock targets";
 "Lock the tweak" = "Lock the tweak";
 "Lock this chat" = "Lock this chat";
-"Lock this chat?" = "Lock this chat?";
 "Lock with passcode" = "Lock with passcode";
 "Locked chats" = "Locked chats";
 "Long-press a chat to lock it individually" = "Long-press a chat to lock it individually";
@@ -2112,8 +2199,6 @@
 "Unlock Instagram" = "Unlock Instagram";
 "Unlock this chat" = "Unlock this chat";
 "Use %@" = "Use %@";
-"Username (looks up the DM thread) or raw thread ID" = "Username (looks up the DM thread) or raw thread ID";
-"Username or thread ID" = "Username or thread ID";
 "Wrong passcode" = "Wrong passcode";
 "Wrong passcode • %ld attempts" = "Wrong passcode • %ld attempts";
 "Passcode with Face ID or Touch ID for the app, settings, gallery, logs and chats." = "Passcode with Face ID or Touch ID for the app, settings, gallery, logs and chats.";
@@ -2221,9 +2306,7 @@
 "Notify when done" = "Notify when done";
 "Remind me when due" = "Remind me when due";
 "Back up now" = "Back up now";
-"Backing up…" = "Backing up…";
 "Backups" = "Backups";
-"Runs when Instagram opens and a backup is due. Find them in Files under On My iPhone › Instagram › RyukGram Backups." = "Runs when Instagram opens and a backup is due. Find them in Files under On My iPhone › Instagram › RyukGram Backups.";
 "Keep last" = "Keep last";
 "Not enough free space" = "Not enough free space";
 "Backup saved" = "Backup saved";
@@ -2345,6 +2428,47 @@
 "Profile: %@" = "Profile: %@";
 "Auto-save stories" = "Auto-save stories";
 "Watched stories" = "Watched stories";
+"Readable ZIP" = "Readable ZIP";
+"Can't be restored" = "Can't be restored";
+"A plain ZIP with your media and data as normal files. It can't be imported back." = "A plain ZIP with your media and data as normal files. It can't be imported back.";
+"Google Drive" = "Google Drive";
+"Connect Google Drive" = "Connect Google Drive";
+"Disconnect" = "Disconnect";
+"Disconnect Google Drive?" = "Disconnect Google Drive?";
+"Backups already in your Drive stay there." = "Backups already in your Drive stay there.";
+"Backups go to a RyukGram Backups folder in your Drive. RyukGram can only see files it created there." = "Backups go to a RyukGram Backups folder in your Drive. RyukGram can only see files it created there.";
+"Last upload failed: %@" = "Last upload failed: %@";
+"Google Drive is full" = "Google Drive is full";
+"Sign in to Google Drive again" = "Sign in to Google Drive again";
+"Couldn't reach Google Drive" = "Couldn't reach Google Drive";
+"Google Drive isn't set up in this build" = "Google Drive isn't set up in this build";
+"Sign-in failed" = "Sign-in failed";
+"Google Drive access not granted" = "Google Drive access not granted";
+"Connect again and allow access to Google Drive." = "Connect again and allow access to Google Drive.";
+"Google Drive connected" = "Google Drive connected";
+"The upload didn't finish" = "The upload didn't finish";
+"Uploading to Google Drive…" = "Uploading to Google Drive…";
+"Upload to Google Drive failed" = "Upload to Google Drive failed";
+"Uploaded to Google Drive" = "Uploaded to Google Drive";
+"%@ MB" = "%@ MB";
+"Clean up" = "Clean up";
+"Clean up now" = "Clean up now";
+"Delete after" = "Delete after";
+"Delete backups older than this many days." = "Delete backups older than this many days.";
+"This backup is bigger than your storage limit" = "This backup is bigger than your storage limit";
+"Also used for exports." = "Also used for exports.";
+"Downloading backup" = "Downloading backup";
+"Most space backups may use in each place, in MB." = "Most space backups may use in each place, in MB.";
+"On this iPhone" = "On this iPhone";
+"Runs after every backup in each place, oldest first. The newest backup always stays." = "Runs after every backup in each place, oldest first. The newest backup always stays.";
+"Runs when Instagram opens and a backup is due. Backups on this iPhone are in Files under On My iPhone › Instagram › RyukGram Backups." = "Runs when Instagram opens and a backup is due. Backups on this iPhone are in Files under On My iPhone › Instagram › RyukGram Backups.";
+"Tap to cancel" = "Tap to cancel";
+"This iPhone" = "This iPhone";
+"To upload on a schedule, pick Google Drive under Automatic backups › Save to." = "To upload on a schedule, pick Google Drive under Automatic backups › Save to.";
+"Version in file name" = "Version in file name";
+"Preparing %d%%" = "Preparing %d%%";
+"Uploading %d%%" = "Uploading %d%%";
+"Cancel backup?" = "Cancel backup?";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 ADVANCED                                 //
@@ -2566,12 +2690,12 @@
 "Install type" = "Install type";
 "Other tweaks" = "Other tweaks";
 "None found" = "None found";
-"Get the matching build from the RyukSign store or ask on Telegram." = "Get the matching build from the RyukSign store or ask on Telegram.";
 "Tweaks" = "Tweaks";
 "Other tweaks can clash with RyukGram. Remove them if something breaks." = "Other tweaks can clash with RyukGram. Remove them if something breaks.";
 "Clear NEW tags" = "Clear NEW tags";
 "Restart notice on every page" = "Restart notice on every page";
 "Keep pending restart changes pinned at the top of every settings page, not just the main one" = "Keep pending restart changes pinned at the top of every settings page, not just the main one";
+"Get the matching build from the RyukSign store or the official Telegram channel." = "Get the matching build from the RyukSign store or the official Telegram channel.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         ADVANCED EXPERIMENTAL                            //
@@ -2756,6 +2880,18 @@
 "Hold the heart on a story to send a super like" = "Hold the heart on a story to send a super like";
 "Friends row" = "Friends row";
 "Notes, stories and Instants from friends in one row above your chats" = "Notes, stories and Instants from friends in one row above your chats";
+"Hold for 2x on feed videos" = "Hold for 2x on feed videos";
+"Hold the left or right edge of a feed video" = "Hold the left or right edge of a feed video";
+"Reels save button" = "Reels save button";
+"Save a reel straight from the side buttons" = "Save a reel straight from the side buttons";
+"Following and For you tabs" = "Following and For you tabs";
+"Switch home feeds from tabs at the top" = "Switch home feeds from tabs at the top";
+"Explore shortcuts" = "Explore shortcuts";
+"History, Saved and more chips at the top of Explore" = "History, Saved and more chips at the top of Explore";
+"Full screen notes" = "Full screen notes";
+"Browse every note full screen from the notes row" = "Browse every note full screen from the notes row";
+"Profile tools" = "Profile tools";
+"Your tools button and bigger highlights on profiles" = "Your tools button and bigger highlights on profiles";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  DEBUG                                   //
@@ -2910,6 +3046,10 @@
 "Open in %@" = "Open in %@";
 "%@ isn't installed" = "%@ isn't installed";
 "Voice message" = "Voice message";
+"Mute song" = "Mute song";
+"Unmute song" = "Unmute song";
+"Song muted" = "Song muted";
+"Song unmuted" = "Song unmuted";
 
 //////////////////////////////////////////////////////////////////////////////
 //                      STORIES & MESSAGES (FEATURES)                       //
@@ -3027,6 +3167,8 @@
 "Hide activity, typing, seen and story views for a while" = "Hide activity, typing, seen and story views for a while";
 "Typing shown in this chat" = "Typing shown in this chat";
 "Typing hidden in this chat" = "Typing hidden in this chat";
+"Not sent" = "Not sent";
+"Drop it next to a message that wasn't unsent" = "Drop it next to a message that wasn't unsent";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               CHAT THEMES                                //
@@ -3041,7 +3183,6 @@
 "Couldn't import video" = "Couldn't import video";
 "Crop & resize" = "Crop & resize";
 "Crop & trim" = "Crop & trim";
-"Enter a username, chat name, or thread ID." = "Enter a username, chat name, or thread ID.";
 "Group" = "Group";
 "Their messages" = "Their messages";
 "Your messages" = "Your messages";
@@ -3067,7 +3208,6 @@
 "Theme collection" = "Theme collection";
 "That file isn't a chat theme." = "That file isn't a chat theme.";
 "Text and icons" = "Text and icons";
-"Single chats" = "Single chats";
 "Pick a chat to give it a look of its own. Every other chat keeps the all-chats theme." = "Pick a chat to give it a look of its own. Every other chat keeps the all-chats theme.";
 "No chats with their own theme" = "No chats with their own theme";
 "%lu chats" = "%lu chats";
@@ -3175,6 +3315,7 @@
 "%@ light" = "%@ light";
 "%@ dark" = "%@ dark";
 "Pop" = "Pop";
+"Paper" = "Paper";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             GENERAL FEATURES                             //
@@ -3306,17 +3447,18 @@
 "Day & night" = "Day & night";
 "Day theme" = "Day theme";
 "Night theme" = "Night theme";
-"A theme you pick yourself stays until the next switch. Fonts change after a restart." = "A theme you pick yourself stays until the next switch. Fonts change after a restart.";
 "Day starts" = "Day starts";
 "Night starts" = "Night starts";
 "Light & dark" = "Light & dark";
 "Wins over the background on that tab." = "Wins over the background on that tab.";
 "Night" = "Night";
-"Pure black shows in dark mode. Pick + for your own color or gradient." = "Pure black shows in dark mode. Pick + for your own color or gradient.";
 "Per screen" = "Per screen";
-"Colors here win over the background on that screen." = "Colors here win over the background on that screen.";
 "Home" = "Home";
 "Your theme as it is set right now. Swipe to see each screen." = "Your theme as it is set right now. Swipe to see each screen.";
+"Story rings" = "Story rings";
+"Unseen" = "Unseen";
+"Hide comment box" = "Hide comment box";
+"Removes the typing bar under comments" = "Removes the typing bar under comments";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            PROFILE ANALYZER                              //
@@ -3520,7 +3662,6 @@
 "No results" = "No results";
 "No scan yet" = "No scan yet";
 "Not following you back" = "Not following you back";
-"Not verified only" = "Not verified only";
 "Nothing is uploaded — everything stays on this device and can be wiped from the trash icon." = "Nothing is uploaded — everything stays on this device and can be wiped from the trash icon.";
 "Nothing was applied." = "Nothing was applied.";
 "OK" = "OK";
@@ -3529,7 +3670,6 @@
 "Posts" = "Posts";
 "Previous scan" = "Previous scan";
 "Private account" = "Private account";
-"Private only" = "Private only";
 "Profile Analyzer" = "Profile Analyzer";
 "Profile Analyzer data" = "Profile Analyzer data";
 "Profile updates" = "Profile updates";
@@ -3584,7 +3724,6 @@
 "Username Z → A" = "Username Z → A";
 "Username, name or picture changes" = "Username, name or picture changes";
 "Using %@ across %lu snapshots." = "Using %@ across %lu snapshots.";
-"Verified only" = "Verified only";
 "Visited" = "Visited";
 "Visited profiles" = "Visited profiles";
 "We refuse to run when the follower count exceeds %ld to avoid Instagram rate limits." = "We refuse to run when the follower count exceeds %ld to avoid Instagram rate limits.";
@@ -3663,6 +3802,9 @@
 "Added to this list" = "Added to this list";
 "Added %@" = "Added %@";
 "Since %@" = "Since %@";
+"Instagram's count changed, your followers list didn't" = "Instagram's count changed, your followers list didn't";
+"Not verified" = "Not verified";
+"Group by" = "Group by";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         SETTINGS VIEWS & DIALOGS                         //
@@ -3671,7 +3813,6 @@
 
 "Add chat" = "Add chat";
 "Add custom domain" = "Add custom domain";
-"Add to list?" = "Add to list?";
 "Add user" = "Add user";
 "Apply" = "Apply";
 "Apply to" = "Apply to";
@@ -3722,7 +3863,6 @@
 "Time" = "Time";
 "Use this location" = "Use this location";
 "User '%@' not found" = "User '%@' not found";
-"Username (A–Z)" = "Username (A–Z)";
 "Within %ld days" = "Within %ld days";
 "Within 1 day" = "Within 1 day";
 "Privacy & control" = "Privacy & control";
@@ -3801,6 +3941,16 @@
 "%lu members" = "%lu members";
 "Each new story is kept once" = "Each new story is kept once";
 "Auto-save their stories" = "Auto-save their stories";
+"Searched %@ posts" = "Searched %@ posts";
+"Searched all %@ posts" = "Searched all %@ posts";
+"Couldn't load posts" = "Couldn't load posts";
+"No posts" = "No posts";
+"Caption" = "Caption";
+"Collaborators" = "Collaborators";
+"Searched %@ of %@ posts" = "Searched %@ of %@ posts";
+"1 match" = "1 match";
+"%@ matches" = "%@ matches";
+"Use # for hashtags and @ for people" = "Use # for hashtags and @ for people";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                   MISC                                   //
@@ -3995,10 +4145,10 @@
 "Reporting a bug?" = "Reporting a bug?";
 "Add your report to the post so we have your versions and settings." = "Add your report to the post so we have your versions and settings.";
 "Just open Telegram" = "Just open Telegram";
-"Some features may not work. Get the build for your Instagram from the RyukSign store or ask on Telegram." = "Some features may not work. Get the build for your Instagram from the RyukSign store or ask on Telegram.";
 "Made for" = "Made for";
 "You have" = "You have";
 "Ukrainian translation" = "Ukrainian translation";
+"Some features may not work. Get the build for your Instagram from the RyukSign store or the official Telegram channel." = "Some features may not work. Get the build for your Instagram from the RyukSign store or the official Telegram channel.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             HD DOWNLOADS                                 //
@@ -4251,6 +4401,7 @@
 "Same as %@" = "Same as %@";
 "Every RyukGram button here follows this." = "Every RyukGram button here follows this.";
 "Set the action button apart from the rest." = "Set the action button apart from the rest.";
+"Turn on Search posts in Profile" = "Turn on Search posts in Profile";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 GALLERY                                  //
@@ -4614,6 +4765,13 @@
 "Modern" = "Modern";
 "Typewriter" = "Typewriter";
 "Script" = "Script";
+"Share as ZIP" = "Share as ZIP";
+"20 or more files" = "20 or more files";
+"Confirm sharing and saving" = "Confirm sharing and saving";
+"Share %lu file(s)?" = "Share %lu file(s)?";
+"Share %lu file(s) as ZIP?" = "Share %lu file(s) as ZIP?";
+"Make GIF" = "Make GIF";
+"Small" = "Small";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              HOME SHORTCUT                               //
@@ -4687,6 +4845,10 @@
 "A button at the top of Settings and activity" = "A button at the top of Settings and activity";
 "In the shake menu" = "In the shake menu";
 "A button in the menu that opens when you shake your phone" = "A button in the menu that opens when you shake your phone";
+"A color sets light or dark for the whole app. Pick + for your own color or gradient." = "A color sets light or dark for the whole app. Pick + for your own color or gradient.";
+"Day look" = "Day look";
+"Night look" = "Night look";
+"What you pick on the Theme page saves to the current day or night slot. Fonts change after a restart." = "What you pick on the Theme page saves to the current day or night slot. Fonts change after a restart.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              NOTIFICATIONS                               //
@@ -4717,7 +4879,6 @@
 "Bubble downloads" = "Bubble downloads";
 "Pill downloads" = "Pill downloads";
 "Pill" = "Pill";
-"Cancel download" = "Cancel download";
 "Routing" = "Routing";
 "Style" = "Style";
 "Position" = "Position";
@@ -4935,7 +5096,6 @@
 "Hide name and text" = "Hide name and text";
 "Applies to push notifications and in-app banners." = "Applies to push notifications and in-app banners.";
 "Push notifications need the notification extension, see Notification check." = "Push notifications need the notification extension, see Notification check.";
-"Group chats are set from their + menu." = "Group chats are set from their + menu.";
 "No chat found" = "No chat found";
 "Deliver quietly" = "Deliver quietly";
 "No banner or sound, still in Notification Center" = "No banner or sound, still in Notification Center";
@@ -4985,6 +5145,27 @@
 "Instagram toasts" = "Instagram toasts";
 "Classic" = "Classic";
 "Shows the sender's profile picture on DM notifications, even where Instagram leaves it out." = "Shows the sender's profile picture on DM notifications, even where Instagram leaves it out.";
+"To @%@" = "To @%@";
+"Other progress" = "Other progress";
+"Same" = "Same";
+"Backups, Google Drive, cache clearing and other long tasks. Same follows downloads." = "Backups, Google Drive, cache clearing and other long tasks. Same follows downloads.";
+"Cancel all" = "Cancel all";
+"Chat export" = "Chat export";
+"Spam protection" = "Spam protection";
+"Fewer alerts when someone sends many messages in a row" = "Fewer alerts when someone sends many messages in a row";
+"Messages past the limit still reach Notification Center, without sound or banner." = "Messages past the limit still reach Notification Center, without sound or banner.";
+"Give one chat its own limit, or turn it off there, from Per-chat settings." = "Give one chat its own limit, or turn it off there, from Per-chat settings.";
+"Alerts allowed" = "Alerts allowed";
+"Alerts allowed in each time window." = "Alerts allowed in each time window.";
+"Time window" = "Time window";
+"Time window in seconds." = "Time window in seconds.";
+"Messages in a burst" = "Messages in a burst";
+"Keep separate" = "Keep separate";
+"Merge into one" = "Merge into one";
+"One notification that grows with each message" = "One notification that grows with each message";
+"Extra messages arrive without sound or banner" = "Extra messages arrive without sound or banner";
+"%1$@ per %2$@" = "%1$@ per %2$@";
+"Chat name, username or link" = "Chat name, username or link";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              READ RECEIPTS                               //
@@ -5070,21 +5251,31 @@
 "Full reset to a brand-new device" = "Full reset to a brand-new device";
 "Device ID" = "Device ID";
 "Hide button until relaunch" = "Hide button until relaunch";
-"Device identity" = "Device identity";
-"Masked" = "Masked";
-"Real" = "Real";
 "Show button on login screen" = "Show button on login screen";
 "Floating Device ID button while signed out" = "Floating Device ID button while signed out";
 "Masks the identifiers Instagram uses to fingerprint this device: device ID, family device ID, vendor ID and machine ID. Changes apply after a relaunch. The same controls appear on the login screen." = "Masks the identifiers Instagram uses to fingerprint this device: device ID, family device ID, vendor ID and machine ID. Changes apply after a relaunch. The same controls appear on the login screen.";
 "Forgets every saved login, cookie and the stored device identity, then relaunches so Instagram starts as a brand-new device. You'll sign in again afterwards." = "Forgets every saved login, cookie and the stored device identity, then relaunches so Instagram starts as a brand-new device. You'll sign in again afterwards.";
 "Rolls a fresh device ID, family device ID, vendor ID and clears the machine ID so Instagram re-registers as a new device. Or also wipe saved logins for a full reset." = "Rolls a fresh device ID, family device ID, vendor ID and clears the machine ID so Instagram re-registers as a new device. Or also wipe saved logins for a full reset.";
 "Apple attestation" = "Apple attestation";
-"Blocks Instagram's Apple device attestation (DeviceCheck and App Attest). These are bound to the hardware and can't be changed, so they keep linking the device across resets. Blocking makes Instagram see a device that doesn't support them. Only works while masking is on." = "Blocks Instagram's Apple device attestation (DeviceCheck and App Attest). These are bound to the hardware and can't be changed, so they keep linking the device across resets. Blocking makes Instagram see a device that doesn't support them. Only works while masking is on.";
 "Block Apple device attestation" = "Block Apple device attestation";
 "Stop the hardware attestation that links the device" = "Stop the hardware attestation that links the device";
 "Block Apple attestation: %@" = "Block Apple attestation: %@";
 "Attestation blocked" = "Attestation blocked";
 "Attestation allowed" = "Attestation allowed";
+"New masked device" = "New masked device";
+"Device model" = "Device model";
+"Clearing also removes Instagram's trust token, secure device ID, reinstall markers and their iCloud copies, so a new device isn't linked back to the old one." = "Clearing also removes Instagram's trust token, secure device ID, reinstall markers and their iCloud copies, so a new device isn't linked back to the old one.";
+"Enter a real iPhone's values so they stay consistent." = "Enter a real iPhone's values so they stay consistent.";
+"Model identifier" = "Model identifier";
+"iOS version" = "iOS version";
+"Scale" = "Scale";
+"A smaller device reports a lower resolution, which can lower media quality." = "A smaller device reports a lower resolution, which can lower media quality.";
+"Masking on" = "Masking on";
+"Masking off" = "Masking off";
+"Reporting your real device identity" = "Reporting your real device identity";
+"Identifiers masked" = "Identifiers masked";
+"Hardware" = "Hardware";
+"Both apply while masking is on. Apple attestation is tied to the hardware and survives resets, so blocking it makes Instagram see a device without it." = "Both apply while masking is on. Apple attestation is tied to the hardware and survives resets, so blocking it makes Instagram see a device without it.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         FOLLOW REQUESTS TRACKER                          //

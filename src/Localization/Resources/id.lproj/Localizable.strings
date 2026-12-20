@@ -423,6 +423,12 @@
 "Silent shutter" = "Rana senyap";
 "No click when you take a photo in Instagram's camera" = "Tanpa bunyi klik saat memotret di kamera Instagram";
 "Hides your recent searches and stops saving new ones" = "Menyembunyikan pencarian terbaru dan berhenti menyimpan yang baru";
+"Turn on %@ first" = "Aktifkan %@ dulu";
+"%@ already covers this" = "%@ sudah mencakup ini";
+"Hide GIF and photo comments" = "Sembunyikan komentar GIF dan foto";
+"Removes comments that have a GIF or photo" = "Menghapus komentar yang berisi GIF atau foto";
+"Sort comments" = "Urutkan komentar";
+"Adds Instagram's sort menu to comments and remembers your pick" = "Menambahkan menu urutan Instagram ke komentar dan mengingat pilihanmu";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               DATE FORMAT                                //
@@ -647,6 +653,14 @@
 "Reels and stories open at the same spot, in Expand and PiP" = "Reels dan cerita terbuka di titik yang sama, di Perluas dan PiP";
 "GIF from link" = "GIF dari tautan";
 "Paste a Giphy link or ID into any GIF search to use that GIF" = "Tempel tautan atau ID Giphy di pencarian GIF mana pun untuk memakai GIF itu";
+"Muted songs" = "Lagu yang dibisukan";
+"No muted songs" = "Tidak ada lagu yang dibisukan";
+"Use Mute song in a reel, post or story menu. Everything with that song plays silent." = "Gunakan Bisukan lagu di menu reel, postingan, atau story. Semua yang memakai lagu itu diputar tanpa suara.";
+"Reels, posts and stories using these songs play muted." = "Reel, postingan, dan story yang memakai lagu ini diputar tanpa suara.";
+"Watch again in feed" = "Tonton lagi di feed";
+"Replays the reel in place instead of opening Reels" = "Memutar ulang reel di tempat, tanpa membuka Reels";
+"No Instagram prompts" = "Tanpa prompt Instagram";
+"Hides cards like security update or turn on notifications" = "Menyembunyikan kartu seperti pembaruan keamanan atau aktifkan notifikasi";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  REELS                                   //
@@ -847,6 +861,8 @@
 "Continue watching on profiles" = "Lanjutkan menonton di profil";
 "A profile opened from a reel gets a button that jumps to that reel in their grid" = "Profil yang dibuka dari reel menampilkan tombol untuk langsung ke reel itu di grid mereka";
 "Just watched" = "Baru ditonton";
+"Hide friend activity" = "Sembunyikan aktivitas teman";
+"Removes Liked by, Followed by and Reposted by under reels" = "Menghapus Disukai oleh, Diikuti oleh, dan Diposting ulang oleh di bawah reel";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 PROFILE                                  //
@@ -931,6 +947,11 @@
 "Profile grids show squares instead of tall tiles" = "Grid profil menampilkan persegi, bukan ubin tinggi";
 "Replace with current" = "Ganti dengan yang sekarang";
 "Save as preset" = "Simpan sebagai preset";
+"Story likes show as hearts on your viewers." = "Suka story tampil sebagai hati pada penontonmu.";
+"Hide story rings in lists" = "Sembunyikan cincin story di daftar";
+"Followers, search, activity and comments" = "Pengikut, pencarian, aktivitas, dan komentar";
+"Search posts" = "Cari postingan";
+"Find posts by caption, tag or mention" = "Cari postingan dari keterangan, tag, atau sebutan";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            SAVING & DOWNLOADS                            //
@@ -1210,6 +1231,9 @@
 "3 hours" = "3 jam";
 "Disable swipe up to reply" = "Nonaktifkan geser ke atas untuk membalas";
 "Swiping up won't open the reply box or reactions" = "Geser ke atas tidak membuka kotak balasan atau reaksi";
+"Turned on so Hide watched stories knows what you watched. No seen receipt is sent." = "Diaktifkan agar Sembunyikan cerita yang sudah dilihat tahu apa yang sudah kamu tonton. Tanda dilihat tidak dikirim.";
+"Hide reply box" = "Sembunyikan kotak balasan";
+"Removes Send message from other people's stories" = "Menghapus Kirim pesan dari story orang lain";
 
 //////////////////////////////////////////////////////////////////////////////
 //                       MESSAGES — ACTIVITY NOTIFICATIONS                  //
@@ -1547,6 +1571,11 @@
 "Busiest day" = "Hari tersibuk";
 "%@ deleted" = "%@ dihapus";
 "Insights fill in once someone unsends a message." = "Statistik muncul setelah seseorang membatalkan pengiriman pesan.";
+"Replied to you" = "Membalas kamu";
+"Replied to %@" = "Membalas %@";
+"Drawing" = "Gambar";
+"Removed drawing" = "Menghapus gambar";
+"Removed sticker" = "Menghapus stiker";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 MESSAGES                                 //
@@ -1573,7 +1602,6 @@
 "Off, sender isn't told" = "Nonaktif, pengirim tidak diberi tahu";
 "Read here, sender not told yet" = "Dibaca di sini, pengirim belum diberi tahu";
 
-"In the Draw tool, send an image as your doodle, from the gallery, Photos, stickers or paste, with a built-in crop and background removal editor" = "Di alat Gambar, kirim gambar sebagai coretan kamu, dari galeri, Foto, stiker, atau tempel, dengan editor crop dan penghapus latar bawaan";
 "Draw a line or shape, then tap Send and pick where to get the image from: gallery, Photos, stickers or paste.\n\nThe image takes the place of what you drew and matches its position and size, so draw bigger for a bigger image.\n\nRestart Instagram for it to take effect." = "Gambar garis atau bentuk, lalu ketuk Kirim dan pilih dari mana gambar diambil: galeri, Foto, stiker, atau tempel.\n\nGambar menggantikan apa yang kamu gambar dan menyesuaikan posisi serta ukurannya, jadi gambar lebih besar untuk gambar yang lebih besar.\n\nMulai ulang Instagram agar perubahan berlaku.";
 
 "Send image as drawing" = "Kirim gambar sebagai coretan";
@@ -1713,6 +1741,67 @@
 "Tap to record" = "Ketuk untuk merekam";
 "Microphone access denied" = "Akses mikrofon ditolak";
 "Alien" = "Alien";
+"Export chat" = "Ekspor obrolan";
+"Exporting chat…" = "Mengekspor obrolan…";
+"Export failed" = "Ekspor gagal";
+"%lu messages" = "%lu pesan";
+"Last %@ messages" = "%@ pesan terakhir";
+"Story reply" = "Balasan cerita";
+"Send an image in place of your drawing, at the size and spot you drew" = "Kirim gambar sebagai ganti coretanmu, dengan ukuran dan posisi yang kamu gambar";
+"%lu exports" = "%lu ekspor";
+"Calls and events" = "Panggilan dan peristiwa";
+"Chat page" = "Halaman obrolan";
+"Chats you saved as text, HTML, PDF and more" = "Obrolan yang kamu simpan sebagai teks, HTML, PDF, dan lainnya";
+"Days" = "Hari";
+"Export a chat from the + button in any chat" = "Ekspor obrolan dari tombol + di obrolan mana pun";
+"Export again" = "Ekspor lagi";
+"Exported chats" = "Obrolan yang diekspor";
+"File not found" = "File tidak ditemukan";
+"Last %@ days" = "%@ hari terakhir";
+"Links to photos, videos and voice. They expire after a while" = "Tautan ke foto, video, dan suara. Akan kedaluwarsa setelah beberapa waktu";
+"Media links" = "Tautan media";
+"No exported chats" = "Belum ada obrolan yang diekspor";
+"No messages match" = "Tidak ada pesan yang cocok";
+"Replies" = "Balasan";
+"Search chats" = "Cari obrolan";
+"Save a chat as text, HTML, PDF and more from the + button" = "Simpan obrolan sebagai teks, HTML, PDF, dan lainnya dari tombol +";
+"%lu media" = "%lu media";
+"Export chat is off" = "Ekspor chat nonaktif";
+"Export chat is off · Tap to turn on" = "Ekspor chat nonaktif · Ketuk untuk menyalakan";
+"For spreadsheets and other apps" = "Untuk spreadsheet dan aplikasi lain";
+"Keep at least one person" = "Sisakan minimal satu orang";
+"Looks like the chat and opens in any browser" = "Tampil seperti chat dan terbuka di browser apa pun";
+"Plain text that opens anywhere" = "Teks biasa yang bisa dibuka di mana saja";
+"Ready to print or send" = "Siap dicetak atau dikirim";
+"The newest %@ messages" = "%@ pesan terbaru";
+"Turn it on to get Export chat in the + menu of every chat." = "Nyalakan agar Ekspor chat muncul di menu + setiap chat.";
+"Turn someone off to leave out their messages. Replies to them still show what they said." = "Matikan seseorang untuk mengecualikan pesannya. Balasan untuknya tetap menampilkan ucapannya.";
+"You can leave the chat or Instagram while it runs. If you swipe Instagram away, it starts again the next time you open it." = "Kamu bisa keluar dari chat atau Instagram selama berjalan. Jika Instagram ditutup dengan menggeser, akan dimulai lagi saat dibuka berikutnya.";
+"You can leave the chat while it runs. Turn this on to keep going outside Instagram. If you swipe Instagram away, it starts again the next time you open it." = "Kamu bisa keluar dari chat selama berjalan. Nyalakan ini agar tetap jalan di luar Instagram. Jika Instagram ditutup dengan menggeser, akan dimulai lagi saat dibuka berikutnya.";
+"Also saves each photo and video to these places, with who sent it and when" = "Juga menyimpan setiap foto dan video ke tempat ini, dengan pengirim dan waktunya";
+"Copy media to" = "Salin media ke";
+"ID %@" = "ID %@";
+"Instagram asked to slow down. Resuming at %@" = "Instagram meminta melambat. Lanjut pukul %@";
+"Keeps only messages of these kinds. A keyword keeps only messages that have it, leave it empty for all." = "Hanya menyimpan pesan jenis ini. Kata kunci hanya menyimpan pesan yang memuatnya, kosongkan untuk semua.";
+"Keyword" = "Kata kunci";
+"No media in these messages" = "Tidak ada media di pesan ini";
+"Only the messages, as a file" = "Hanya pesan, sebagai file";
+"Only the photos, videos, voice messages and GIFs, without the messages" = "Hanya foto, video, pesan suara, dan GIF, tanpa pesan";
+"Save media to Gallery" = "Simpan media ke Galeri";
+"Save media to Photos" = "Simpan media ke Foto";
+"The messages as a file, with photos, videos, voice messages and GIFs next to it. Shared as a ZIP" = "Pesan sebagai file, dengan foto, video, pesan suara, dan GIF di sampingnya. Dibagikan sebagai ZIP";
+"View media" = "Lihat media";
+"Everything as a ZIP" = "Semua sebagai ZIP";
+"Export chat in the + menu" = "Ekspor chat di menu +";
+"Save as" = "Simpan sebagai";
+"Exporting %lu chats · %ld%%" = "Mengekspor %lu chat · %ld%%";
+"Exporting %@ · %ld%%" = "Mengekspor %@ · %ld%%";
+"Exporting a chat · %ld%%" = "Mengekspor chat · %ld%%";
+"It keeps going while you use Instagram. It shows up here when it's done." = "Tetap berjalan saat kamu memakai Instagram. Muncul di sini saat selesai.";
+"Stop export" = "Hentikan ekspor";
+"Open in Instagram" = "Buka di Instagram";
+"Export paused. It picks up when you reopen Instagram on @%@." = "Ekspor dijeda. Akan berlanjut saat kamu membuka Instagram lagi di @%@.";
+"The whole chat, up to its newest 20,000 messages. Long chats take a while." = "Seluruh obrolan, hingga 20.000 pesan terbaru. Obrolan panjang butuh waktu.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                INSTANTS                                  //
@@ -2039,7 +2128,6 @@
 "New messages in hidden chats don't count on the messages tab" = "Pesan baru di chat tersembunyi tidak dihitung di tab pesan";
 "Also hide them when sharing posts and reels" = "Sembunyikan juga saat membagikan postingan dan reels";
 "Hide message preview" = "Sembunyikan pratinjau pesan";
-"Hide this chat?" = "Sembunyikan chat ini?";
 "Idle timeout" = "Batas waktu tidak aktif";
 "Instagram" = "Instagram";
 "Keep this target locked separately" = "Jaga target ini tetap terkunci secara terpisah";
@@ -2051,7 +2139,6 @@
 "Lock targets" = "Target kunci";
 "Lock the tweak" = "Kunci tweak";
 "Lock this chat" = "Kunci chat ini";
-"Lock this chat?" = "Kunci chat ini?";
 "Lock with passcode" = "Kunci dengan kode sandi";
 "Locked chats" = "Chat terkunci";
 "Long-press a chat to lock it individually" = "Tekan lama chat untuk menguncinya satu per satu";
@@ -2112,8 +2199,6 @@
 "Unlock Instagram" = "Buka kunci Instagram";
 "Unlock this chat" = "Buka kunci chat ini";
 "Use %@" = "Gunakan %@";
-"Username (looks up the DM thread) or raw thread ID" = "Username (mencari thread DM) atau ID thread mentah";
-"Username or thread ID" = "Username atau ID thread";
 "Wrong passcode" = "Kode sandi salah";
 "Wrong passcode • %ld attempts" = "Kode sandi salah • %ld percobaan";
 "Passcode with Face ID or Touch ID for the app, settings, gallery, logs and chats." = "Kode sandi dengan Face ID atau Touch ID untuk aplikasi, pengaturan, galeri, log, dan obrolan.";
@@ -2221,9 +2306,7 @@
 "Notify when done" = "Beri tahu saat selesai";
 "Remind me when due" = "Ingatkan saat jatuh tempo";
 "Back up now" = "Cadangkan sekarang";
-"Backing up…" = "Mencadangkan…";
 "Backups" = "Cadangan";
-"Runs when Instagram opens and a backup is due. Find them in Files under On My iPhone › Instagram › RyukGram Backups." = "Berjalan saat Instagram dibuka dan cadangan sudah waktunya. Ada di File, di Di iPhone Saya › Instagram › RyukGram Backups.";
 "Keep last" = "Simpan terakhir";
 "Not enough free space" = "Ruang kosong tidak cukup";
 "Backup saved" = "Cadangan disimpan";
@@ -2345,6 +2428,47 @@
 "Profile: %@" = "Profil: %@";
 "Auto-save stories" = "Simpan story otomatis";
 "Watched stories" = "Story yang ditonton";
+"Readable ZIP" = "ZIP yang bisa dibuka";
+"Can't be restored" = "Tidak bisa dipulihkan";
+"A plain ZIP with your media and data as normal files. It can't be imported back." = "ZIP biasa berisi media dan datamu sebagai file biasa. Tidak bisa diimpor kembali.";
+"Google Drive" = "Google Drive";
+"Connect Google Drive" = "Hubungkan Google Drive";
+"Disconnect" = "Putuskan";
+"Disconnect Google Drive?" = "Putuskan Google Drive?";
+"Backups already in your Drive stay there." = "Cadangan yang sudah ada di Drive tetap di sana.";
+"Backups go to a RyukGram Backups folder in your Drive. RyukGram can only see files it created there." = "Cadangan disimpan di folder RyukGram Backups di Drive. RyukGram hanya bisa melihat file yang dibuatnya di sana.";
+"Last upload failed: %@" = "Unggahan terakhir gagal: %@";
+"Google Drive is full" = "Google Drive penuh";
+"Sign in to Google Drive again" = "Masuk lagi ke Google Drive";
+"Couldn't reach Google Drive" = "Tidak bisa menjangkau Google Drive";
+"Google Drive isn't set up in this build" = "Google Drive belum diatur di build ini";
+"Sign-in failed" = "Gagal masuk";
+"Google Drive access not granted" = "Akses Google Drive tidak diberikan";
+"Connect again and allow access to Google Drive." = "Hubungkan lagi dan izinkan akses ke Google Drive.";
+"Google Drive connected" = "Google Drive terhubung";
+"The upload didn't finish" = "Unggahan tidak selesai";
+"Uploading to Google Drive…" = "Mengunggah ke Google Drive…";
+"Upload to Google Drive failed" = "Gagal mengunggah ke Google Drive";
+"Uploaded to Google Drive" = "Diunggah ke Google Drive";
+"%@ MB" = "%@ MB";
+"Clean up" = "Pembersihan";
+"Clean up now" = "Bersihkan sekarang";
+"Delete after" = "Hapus setelah";
+"Delete backups older than this many days." = "Hapus cadangan yang lebih lama dari jumlah hari ini.";
+"This backup is bigger than your storage limit" = "Cadangan ini lebih besar dari batas penyimpanan";
+"Also used for exports." = "Juga dipakai untuk ekspor.";
+"Downloading backup" = "Mengunduh cadangan";
+"Most space backups may use in each place, in MB." = "Ruang maksimal untuk cadangan di tiap tempat, dalam MB.";
+"On this iPhone" = "Di iPhone ini";
+"Runs after every backup in each place, oldest first. The newest backup always stays." = "Berjalan setelah setiap cadangan di tiap tempat, yang terlama dulu. Cadangan terbaru selalu disimpan.";
+"Runs when Instagram opens and a backup is due. Backups on this iPhone are in Files under On My iPhone › Instagram › RyukGram Backups." = "Berjalan saat Instagram dibuka dan cadangan sudah waktunya. Cadangan di iPhone ini ada di File › Di iPhone Saya › Instagram › RyukGram Backups.";
+"Tap to cancel" = "Ketuk untuk membatalkan";
+"This iPhone" = "iPhone ini";
+"To upload on a schedule, pick Google Drive under Automatic backups › Save to." = "Untuk unggah terjadwal, pilih Google Drive di Cadangan otomatis › Simpan ke.";
+"Version in file name" = "Versi di nama file";
+"Preparing %d%%" = "Menyiapkan %d%%";
+"Uploading %d%%" = "Mengunggah %d%%";
+"Cancel backup?" = "Batalkan cadangan?";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 ADVANCED                                 //
@@ -2566,12 +2690,12 @@
 "Install type" = "Jenis instalasi";
 "Other tweaks" = "Tweak lain";
 "None found" = "Tidak ada";
-"Get the matching build from the RyukSign store or ask on Telegram." = "Dapatkan versi yang cocok di toko RyukSign atau tanya di Telegram.";
 "Tweaks" = "Tweak";
 "Other tweaks can clash with RyukGram. Remove them if something breaks." = "Tweak lain bisa bentrok dengan RyukGram. Hapus jika ada yang rusak.";
 "Clear NEW tags" = "Hapus tanda NEW";
 "Restart notice on every page" = "Pemberitahuan mulai ulang di setiap halaman";
 "Keep pending restart changes pinned at the top of every settings page, not just the main one" = "Sematkan perubahan yang menunggu mulai ulang di atas setiap halaman pengaturan, bukan hanya halaman utama";
+"Get the matching build from the RyukSign store or the official Telegram channel." = "Dapatkan build yang sesuai dari toko RyukSign atau channel Telegram resmi.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         ADVANCED EXPERIMENTAL                            //
@@ -2756,6 +2880,18 @@
 "Hold the heart on a story to send a super like" = "Tahan hati di cerita untuk mengirim super suka";
 "Friends row" = "Baris teman";
 "Notes, stories and Instants from friends in one row above your chats" = "Catatan, cerita, dan Instants teman dalam satu baris di atas chat";
+"Hold for 2x on feed videos" = "Tahan untuk 2x di video feed";
+"Hold the left or right edge of a feed video" = "Tahan tepi kiri atau kanan video feed";
+"Reels save button" = "Tombol simpan di reels";
+"Save a reel straight from the side buttons" = "Simpan reel langsung dari tombol samping";
+"Following and For you tabs" = "Tab Mengikuti dan Untuk Anda";
+"Switch home feeds from tabs at the top" = "Ganti feed beranda dari tab di atas";
+"Explore shortcuts" = "Pintasan Jelajahi";
+"History, Saved and more chips at the top of Explore" = "Chip Riwayat, Tersimpan, dan lainnya di atas Jelajahi";
+"Full screen notes" = "Catatan layar penuh";
+"Browse every note full screen from the notes row" = "Jelajahi semua catatan layar penuh dari baris catatan";
+"Profile tools" = "Alat profil";
+"Your tools button and bigger highlights on profiles" = "Tombol Alat Anda dan sorotan lebih besar di profil";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  DEBUG                                   //
@@ -2910,6 +3046,10 @@
 "Open in %@" = "Buka di %@";
 "%@ isn't installed" = "%@ belum terpasang";
 "Voice message" = "Pesan suara";
+"Mute song" = "Bisukan lagu";
+"Unmute song" = "Bunyikan lagu";
+"Song muted" = "Lagu dibisukan";
+"Song unmuted" = "Lagu dibunyikan";
 
 //////////////////////////////////////////////////////////////////////////////
 //                      STORIES & MESSAGES (FEATURES)                       //
@@ -3027,6 +3167,8 @@
 "Hide activity, typing, seen and story views for a while" = "Sembunyikan aktivitas, mengetik, dilihat, dan tayangan cerita sebentar";
 "Typing shown in this chat" = "Mengetik ditampilkan di chat ini";
 "Typing hidden in this chat" = "Mengetik disembunyikan di chat ini";
+"Not sent" = "Tidak terkirim";
+"Drop it next to a message that wasn't unsent" = "Letakkan di samping pesan yang tidak ditarik";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               CHAT THEMES                                //
@@ -3041,7 +3183,6 @@
 "Couldn't import video" = "Tidak dapat mengimpor video";
 "Crop & resize" = "Potong & ubah ukuran";
 "Crop & trim" = "Potong & trim";
-"Enter a username, chat name, or thread ID." = "Masukkan username, nama chat, atau ID thread.";
 "Group" = "Grup";
 "Their messages" = "Pesan mereka";
 "Your messages" = "Pesan kamu";
@@ -3067,7 +3208,6 @@
 "Theme collection" = "Koleksi tema";
 "That file isn't a chat theme." = "File itu bukan tema chat.";
 "Text and icons" = "Teks dan ikon";
-"Single chats" = "Chat tertentu";
 "Pick a chat to give it a look of its own. Every other chat keeps the all-chats theme." = "Pilih chat untuk diberi tampilan sendiri. Chat lain tetap memakai tema semua chat.";
 "No chats with their own theme" = "Belum ada chat dengan tema sendiri";
 "%lu chats" = "%lu chat";
@@ -3175,6 +3315,7 @@
 "%@ light" = "%@ terang";
 "%@ dark" = "%@ gelap";
 "Pop" = "Pop";
+"Paper" = "Kertas";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             GENERAL FEATURES                             //
@@ -3306,17 +3447,18 @@
 "Day & night" = "Siang & malam";
 "Day theme" = "Tema siang";
 "Night theme" = "Tema malam";
-"A theme you pick yourself stays until the next switch. Fonts change after a restart." = "Tema yang kamu pilih sendiri tetap sampai pergantian berikutnya. Font berubah setelah dimulai ulang.";
 "Day starts" = "Siang mulai";
 "Night starts" = "Malam mulai";
 "Light & dark" = "Terang & gelap";
 "Wins over the background on that tab." = "Menggantikan latar di tab itu.";
 "Night" = "Malam";
-"Pure black shows in dark mode. Pick + for your own color or gradient." = "Hitam pekat tampil di mode gelap. Pilih + untuk warna atau gradien sendiri.";
 "Per screen" = "Per layar";
-"Colors here win over the background on that screen." = "Warna di sini menggantikan latar di layar itu.";
 "Home" = "Beranda";
 "Your theme as it is set right now. Swipe to see each screen." = "Temamu seperti yang diatur sekarang. Geser untuk melihat tiap layar.";
+"Story rings" = "Lingkaran cerita";
+"Unseen" = "Belum dilihat";
+"Hide comment box" = "Sembunyikan kotak komentar";
+"Removes the typing bar under comments" = "Menghapus bilah ketik di bawah komentar";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            PROFILE ANALYZER                              //
@@ -3520,7 +3662,6 @@
 "No results" = "Tidak ada hasil";
 "No scan yet" = "Belum ada pemindaian";
 "Not following you back" = "Tidak mengikutimu balik";
-"Not verified only" = "Tidak terverifikasi saja";
 "Nothing is uploaded — everything stays on this device and can be wiped from the trash icon." = "Tidak ada yang diunggah — semuanya tetap di perangkat ini dan bisa dihapus dari ikon tempat sampah.";
 "Nothing was applied." = "Tidak ada yang diterapkan.";
 "OK" = "OK";
@@ -3529,7 +3670,6 @@
 "Posts" = "Postingan";
 "Previous scan" = "Pemindaian sebelumnya";
 "Private account" = "Akun privat";
-"Private only" = "Privat saja";
 "Profile Analyzer" = "Penganalisis Profil";
 "Profile Analyzer data" = "Data Penganalisis Profil";
 "Profile updates" = "Pembaruan profil";
@@ -3584,7 +3724,6 @@
 "Username Z → A" = "Username Z → A";
 "Username, name or picture changes" = "Perubahan username, nama, atau foto";
 "Using %@ across %lu snapshots." = "Menggunakan %@ di %lu snapshot.";
-"Verified only" = "Terverifikasi saja";
 "Visited" = "Dikunjungi";
 "Visited profiles" = "Profil yang dikunjungi";
 "We refuse to run when the follower count exceeds %ld to avoid Instagram rate limits." = "Kami menolak untuk berjalan saat jumlah pengikut melebihi %ld untuk menghindari batas kecepatan Instagram.";
@@ -3663,6 +3802,9 @@
 "Added to this list" = "Masuk daftar ini";
 "Added %@" = "Masuk %@";
 "Since %@" = "Sejak %@";
+"Instagram's count changed, your followers list didn't" = "Jumlah di Instagram berubah, daftar pengikutmu tidak";
+"Not verified" = "Tidak terverifikasi";
+"Group by" = "Kelompokkan menurut";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         SETTINGS VIEWS & DIALOGS                         //
@@ -3671,7 +3813,6 @@
 
 "Add chat" = "Tambahkan chat";
 "Add custom domain" = "Tambahkan domain kustom";
-"Add to list?" = "Tambahkan ke daftar?";
 "Add user" = "Tambahkan pengguna";
 "Apply" = "Terapkan";
 "Apply to" = "Terapkan ke";
@@ -3722,7 +3863,6 @@
 "Time" = "Waktu";
 "Use this location" = "Gunakan lokasi ini";
 "User '%@' not found" = "Pengguna '%@' tidak ditemukan";
-"Username (A–Z)" = "Username (A–Z)";
 "Within %ld days" = "Dalam %ld hari";
 "Within 1 day" = "Dalam 1 hari";
 "Privacy & control" = "Privasi & kontrol";
@@ -3801,6 +3941,16 @@
 "%lu members" = "%lu anggota";
 "Each new story is kept once" = "Setiap story baru disimpan sekali";
 "Auto-save their stories" = "Simpan story mereka otomatis";
+"Searched %@ posts" = "%@ postingan diperiksa";
+"Searched all %@ posts" = "Semua %@ postingan diperiksa";
+"Couldn't load posts" = "Tidak dapat memuat postingan";
+"No posts" = "Tidak ada postingan";
+"Caption" = "Keterangan";
+"Collaborators" = "Kolaborator";
+"Searched %@ of %@ posts" = "%1$@ dari %2$@ postingan diperiksa";
+"1 match" = "1 hasil";
+"%@ matches" = "%@ hasil";
+"Use # for hashtags and @ for people" = "Pakai # untuk tagar dan @ untuk orang";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                   MISC                                   //
@@ -3995,10 +4145,10 @@
 "Reporting a bug?" = "Mau lapor bug?";
 "Add your report to the post so we have your versions and settings." = "Tambahkan laporanmu ke postingan agar kami tahu versi dan pengaturanmu.";
 "Just open Telegram" = "Buka Telegram saja";
-"Some features may not work. Get the build for your Instagram from the RyukSign store or ask on Telegram." = "Beberapa fitur mungkin tidak berfungsi. Dapatkan versi untuk Instagram-mu di toko RyukSign atau tanya di Telegram.";
 "Made for" = "Dibuat untuk";
 "You have" = "Kamu punya";
 "Ukrainian translation" = "Terjemahan bahasa Ukraina";
+"Some features may not work. Get the build for your Instagram from the RyukSign store or the official Telegram channel." = "Beberapa fitur mungkin tidak berfungsi. Dapatkan build untuk Instagram kamu dari toko RyukSign atau channel Telegram resmi.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             HD DOWNLOADS                                 //
@@ -4251,6 +4401,7 @@
 "Same as %@" = "Sama dengan %@";
 "Every RyukGram button here follows this." = "Semua tombol RyukGram di sini mengikuti ini.";
 "Set the action button apart from the rest." = "Bedakan tombol aksi dari yang lain.";
+"Turn on Search posts in Profile" = "Aktifkan Cari postingan di Profil";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 GALLERY                                  //
@@ -4614,6 +4765,13 @@
 "Modern" = "Modern";
 "Typewriter" = "Mesin tik";
 "Script" = "Tulisan tangan";
+"Share as ZIP" = "Bagikan sebagai ZIP";
+"20 or more files" = "20 file atau lebih";
+"Confirm sharing and saving" = "Konfirmasi berbagi dan menyimpan";
+"Share %lu file(s)?" = "Bagikan %lu file?";
+"Share %lu file(s) as ZIP?" = "Bagikan %lu file sebagai ZIP?";
+"Make GIF" = "Buat GIF";
+"Small" = "Kecil";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              HOME SHORTCUT                               //
@@ -4687,6 +4845,10 @@
 "A button at the top of Settings and activity" = "Tombol di atas Pengaturan dan aktivitas";
 "In the shake menu" = "Di menu goyang";
 "A button in the menu that opens when you shake your phone" = "Tombol di menu yang terbuka saat kamu menggoyangkan ponsel";
+"A color sets light or dark for the whole app. Pick + for your own color or gradient." = "Warna menentukan mode terang atau gelap untuk seluruh aplikasi. Pilih + untuk warna atau gradien sendiri.";
+"Day look" = "Tampilan siang";
+"Night look" = "Tampilan malam";
+"What you pick on the Theme page saves to the current day or night slot. Fonts change after a restart." = "Yang kamu pilih di halaman Tema tersimpan ke slot siang atau malam saat ini. Font berubah setelah dimulai ulang.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              NOTIFICATIONS                               //
@@ -4717,7 +4879,6 @@
 "Bubble downloads" = "Unduhan gelembung";
 "Pill downloads" = "Unduhan pil";
 "Pill" = "Pil";
-"Cancel download" = "Batalkan unduhan";
 "Routing" = "Perutean";
 "Style" = "Gaya";
 "Position" = "Posisi";
@@ -4935,7 +5096,6 @@
 "Hide name and text" = "Sembunyikan nama dan teks";
 "Applies to push notifications and in-app banners." = "Berlaku untuk notifikasi push dan banner dalam aplikasi.";
 "Push notifications need the notification extension, see Notification check." = "Notifikasi push butuh ekstensi notifikasi, lihat Cek notifikasi.";
-"Group chats are set from their + menu." = "Chat grup diatur dari menu + miliknya.";
 "No chat found" = "Chat tidak ditemukan";
 "Deliver quietly" = "Kirim dengan tenang";
 "No banner or sound, still in Notification Center" = "Tanpa banner atau suara, tetap di Pusat Notifikasi";
@@ -4985,6 +5145,27 @@
 "Instagram toasts" = "Toast Instagram";
 "Classic" = "Klasik";
 "Shows the sender's profile picture on DM notifications, even where Instagram leaves it out." = "Menampilkan foto profil pengirim di notifikasi DM, bahkan saat Instagram tidak menampilkannya.";
+"To @%@" = "Untuk @%@";
+"Other progress" = "Progres lainnya";
+"Same" = "Sama";
+"Backups, Google Drive, cache clearing and other long tasks. Same follows downloads." = "Cadangan, Google Drive, pembersihan cache, dan tugas panjang lainnya. Sama mengikuti unduhan.";
+"Cancel all" = "Batalkan semua";
+"Chat export" = "Ekspor obrolan";
+"Spam protection" = "Perlindungan spam";
+"Fewer alerts when someone sends many messages in a row" = "Lebih sedikit peringatan saat seseorang mengirim banyak pesan beruntun";
+"Messages past the limit still reach Notification Center, without sound or banner." = "Pesan di atas batas tetap masuk ke Pusat Notifikasi, tanpa suara atau banner.";
+"Give one chat its own limit, or turn it off there, from Per-chat settings." = "Beri satu chat batasnya sendiri, atau matikan di sana, dari Pengaturan per chat.";
+"Alerts allowed" = "Peringatan diizinkan";
+"Alerts allowed in each time window." = "Peringatan yang diizinkan dalam tiap rentang waktu.";
+"Time window" = "Rentang waktu";
+"Time window in seconds." = "Rentang waktu dalam detik.";
+"Messages in a burst" = "Pesan beruntun";
+"Keep separate" = "Tetap terpisah";
+"Merge into one" = "Gabung jadi satu";
+"One notification that grows with each message" = "Satu notifikasi yang bertambah tiap ada pesan";
+"Extra messages arrive without sound or banner" = "Pesan tambahan masuk tanpa suara atau banner";
+"%1$@ per %2$@" = "%1$@ per %2$@";
+"Chat name, username or link" = "Nama chat, username, atau tautan";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              READ RECEIPTS                               //
@@ -5070,21 +5251,31 @@
 "Full reset to a brand-new device" = "Reset penuh ke perangkat baru";
 "Device ID" = "ID Perangkat";
 "Hide button until relaunch" = "Sembunyikan tombol sampai diluncurkan ulang";
-"Device identity" = "Identitas perangkat";
-"Masked" = "Disaput";
-"Real" = "Asli";
 "Show button on login screen" = "Tampilkan tombol di layar masuk";
 "Floating Device ID button while signed out" = "Tombol ID Perangkat mengambang saat keluar";
 "Masks the identifiers Instagram uses to fingerprint this device: device ID, family device ID, vendor ID and machine ID. Changes apply after a relaunch. The same controls appear on the login screen." = "Menyamarkan pengidentifikasi yang digunakan Instagram untuk sidik jari perangkat ini: ID perangkat, ID perangkat keluarga, ID vendor, dan ID mesin. Perubahan berlaku setelah peluncuran ulang. Kontrol yang sama muncul di layar masuk.";
 "Forgets every saved login, cookie and the stored device identity, then relaunches so Instagram starts as a brand-new device. You'll sign in again afterwards." = "Melupakan setiap login tersimpan, cookie, dan identitas perangkat yang tersimpan, lalu meluncurkan ulang agar Instagram mulai sebagai perangkat baru. Kamu akan masuk kembali setelahnya.";
 "Rolls a fresh device ID, family device ID, vendor ID and clears the machine ID so Instagram re-registers as a new device. Or also wipe saved logins for a full reset." = "Membuat ID perangkat baru, ID perangkat keluarga, ID vendor, dan menghapus ID mesin agar Instagram mendaftar ulang sebagai perangkat baru. Atau juga hapus login tersimpan untuk reset penuh.";
 "Apple attestation" = "Atestasi Apple";
-"Blocks Instagram's Apple device attestation (DeviceCheck and App Attest). These are bound to the hardware and can't be changed, so they keep linking the device across resets. Blocking makes Instagram see a device that doesn't support them. Only works while masking is on." = "Memblokir atestasi perangkat Apple Instagram (DeviceCheck dan App Attest). Ini terikat pada hardware dan tidak bisa diubah, sehingga terus menghubungkan perangkat meski di-reset. Pemblokiran membuat Instagram melihat perangkat yang tidak mendukungnya. Hanya berfungsi saat penyamaran aktif.";
 "Block Apple device attestation" = "Blokir atestasi perangkat Apple";
 "Stop the hardware attestation that links the device" = "Hentikan atestasi hardware yang menghubungkan perangkat";
 "Block Apple attestation: %@" = "Blokir atestasi Apple: %@";
 "Attestation blocked" = "Atestasi diblokir";
 "Attestation allowed" = "Atestasi diizinkan";
+"New masked device" = "Perangkat tersamar baru";
+"Device model" = "Model perangkat";
+"Clearing also removes Instagram's trust token, secure device ID, reinstall markers and their iCloud copies, so a new device isn't linked back to the old one." = "Membersihkan juga menghapus token kepercayaan Instagram, ID perangkat aman, penanda instal ulang, dan salinan iCloud-nya, agar perangkat baru tidak tertaut ke yang lama.";
+"Enter a real iPhone's values so they stay consistent." = "Masukkan nilai iPhone asli agar tetap konsisten.";
+"Model identifier" = "Pengenal model";
+"iOS version" = "Versi iOS";
+"Scale" = "Skala";
+"A smaller device reports a lower resolution, which can lower media quality." = "Perangkat lebih kecil melaporkan resolusi lebih rendah, yang bisa menurunkan kualitas media.";
+"Masking on" = "Penyamaran aktif";
+"Masking off" = "Penyamaran mati";
+"Reporting your real device identity" = "Melaporkan identitas asli perangkatmu";
+"Identifiers masked" = "Pengenal disamarkan";
+"Hardware" = "Perangkat keras";
+"Both apply while masking is on. Apple attestation is tied to the hardware and survives resets, so blocking it makes Instagram see a device without it." = "Keduanya berlaku selama penyamaran aktif. Atestasi Apple terikat pada perangkat keras dan bertahan setelah reset, jadi memblokirnya membuat Instagram melihat perangkat tanpanya.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         FOLLOW REQUESTS TRACKER                          //
