@@ -253,7 +253,7 @@ RyukGram got its start from [SCInsta](https://github.com/SoCuul/SCInsta) by [@So
 - [**@n3d1117**](https://github.com/n3d1117) for the Following feed
 - [**BillyCurtis**](https://github.com/BillyCurtis/OpenInstagramSafariExtension) for the Safari extension base
 - [**@asdfzxcvbn**](https://github.com/asdfzxcvbn) for ipapatch and zxPluginsInject
-- Furamako, [@ZomkaDEV](https://github.com/ZomkaDEV), [@ch1tmdgus](https://github.com/ch1tmdgus), [@hooray804](https://github.com/hooray804), [@bruuhim](https://github.com/bruuhim), [@jaydenjcpy](https://github.com/jaydenjcpy), [@brunorainha](https://github.com/brunorainha), [@yesnt10](https://github.com/yesnt10), [@tranbinh02](https://github.com/tranbinh02), [@yannouuuu](https://github.com/yannouuuu), [@willybilly981](https://github.com/willybilly981), [@diemasmahendra](https://github.com/diemasmahendra), [@dddaaadddooo](https://github.com/dddaaadddooo), [@deleteBlack666](https://github.com/deleteBlack666), and [@Watel2](https://github.com/Watel2) for translations
+- Furamako, [@ZomkaDEV](https://github.com/ZomkaDEV), [@ch1tmdgus](https://github.com/ch1tmdgus), [@hooray804](https://github.com/hooray804), [@bruuhim](https://github.com/bruuhim), [@jaydenjcpy](https://github.com/jaydenjcpy), [@brunorainha](https://github.com/brunorainha), [@boss74x](https://github.com/boss74x), [@yesnt10](https://github.com/yesnt10), [@tranbinh02](https://github.com/tranbinh02), [@yannouuuu](https://github.com/yannouuuu), [@willybilly981](https://github.com/willybilly981), [@diemasmahendra](https://github.com/diemasmahendra), [@dddaaadddooo](https://github.com/dddaaadddooo), [@deleteBlack666](https://github.com/deleteBlack666), and [@Watel2](https://github.com/Watel2) for translations
 
 ## Support
 
