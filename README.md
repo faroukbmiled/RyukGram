@@ -4,7 +4,7 @@
 
 **The Instagram tweak for iOS power users.**
 
-`v2.1.0` · Instagram 459.1.0 | Instagram 410.1.0
+`v2.2.0` · Instagram 460.0.0 | Instagram 410.1.0
 
 <sub>The Instagram 410 build is for older iOS versions and trails the main build on newer features.</sub>
 
@@ -88,7 +88,7 @@ Open settings by holding the button at the top of your profile or the home butto
 ### General
 - Hide ads, Meta AI, Muse, Instagram Plus upsells and the TestFlight popup
 - Declutter: every hide switch for suggestions, trending, surveys and promos in one place
-- Max media quality: best video and full-size photos in feed, reels and stories on any network
+- Max media quality in feed, reels and stories on any network, and for the photos you upload
 - Play songs Instagram mutes in your region on posts and reels
 - Reopen where you left off instead of Instagram jumping back to Home
 - Start videos with sound on, even on silent, or muted, and silence the camera shutter
@@ -114,7 +114,7 @@ Open settings by holding the button at the top of your profile or the home butto
 - Reorder or hide post buttons and their counts
 
 ### Reels
-- Custom tap and hold controls, enhanced pause and play
+- Custom tap and hold controls, turn off hold to speed up, enhanced pause and play
 - Auto scroll that skips sponsored and photo reels
 - Playback panel for speed, seek, volume, brightness and picture in picture
 - Download every episode of a series
@@ -158,6 +158,8 @@ Open settings by holding the button at the top of your profile or the home butto
 - View mentions, reveal poll and quiz results, bypass Reveal stickers
 - Story music up to 45 seconds, and long videos post as back to back parts
 - Custom sticker colors, gradient text and fonts
+- Add any story to yours, even when the owner turned resharing off
+- Peek a story by holding its ring
 
 ### Messages
 - Keep deleted and unsent messages in a searchable log with insights
@@ -169,13 +171,14 @@ Open settings by holding the button at the top of your profile or the home butto
 - Auto-save photos and videos from people you pick
 - Send any audio or video as a voice note with trim, speed and effects, and download voice notes
 - Chat themes with wallpapers, bubble and text colors, schedules and a generator
-- Per-chat notifications, spam protection and DM sender photos
+- Per-chat notifications, spam prevention and DM sender photos
 - Unsend several messages at once
+- Scroll chat previews from the inbox without marking them as seen
 - Export chats with their media as a page, PDF, text, JSON or CSV
 - Hide shared reels, story rings and the call button
 
 ### Instants
-- Send Instants from your album in full quality, with edits and text
+- Send Instants from your album in full quality, also to your own lists, with edits and text
 - Keep Instants unseen until you mark them
 - Confirm with a preview of the exact photo, or watch a video first
 - Screenshot Instants, or turn Instants off completely
@@ -190,6 +193,7 @@ Open settings by holding the button at the top of your profile or the home butto
 - Search a profile's posts and tagged posts
 - Spoof your profile details, badges and stats on your device, save them as presets, or clone any profile
 - Follow request tracker with bulk confirm
+- Browse your watch history, likes, comments and more, and clear them in bulk
 - User hub for anyone: everything saved about them, hide their posts without unfollowing
 
 ### Profile analyzer
@@ -205,7 +209,7 @@ Open settings by holding the button at the top of your profile or the home butto
 - Shareable presets that carry your theme, fonts, chat theme and app icon
 - Custom fonts, imported or downloaded
 - Notification pill with styles, sounds and history
-- Reorder and hide tabs, change their icons, and add RyukGram screens, Saved or Activity
+- Reorder and hide tabs, change their icons, and add RyukGram or Instagram screens
 - Home shortcut panel with your pinned settings
 - Bring back the old Instagram logo
 - Confirm likes, follows, reposts, calls and more, with an alert or an undo timer
@@ -224,8 +228,9 @@ Open settings by holding the button at the top of your profile or the home butto
 - Setup profiles that switch with your accounts
 - Feature lab with Instagram's hidden flags and tested presets
 - Messages-only mode on a schedule
+- Installation check that explains signing and notification problems
 - Shortcuts links that flip any setting
-- 15 languages, and Instagram itself in any supported language
+- 16 languages, and Instagram itself in any supported language
 
 ## Translating
 
@@ -248,7 +253,7 @@ RyukGram got its start from [SCInsta](https://github.com/SoCuul/SCInsta) by [@So
 - [**@n3d1117**](https://github.com/n3d1117) for the Following feed
 - [**BillyCurtis**](https://github.com/BillyCurtis/OpenInstagramSafariExtension) for the Safari extension base
 - [**@asdfzxcvbn**](https://github.com/asdfzxcvbn) for ipapatch and zxPluginsInject
-- Furamako, [@ZomkaDEV](https://github.com/ZomkaDEV), [@ch1tmdgus](https://github.com/ch1tmdgus), [@hooray804](https://github.com/hooray804), [@bruuhim](https://github.com/bruuhim), [@jaydenjcpy](https://github.com/jaydenjcpy), [@brunorainha](https://github.com/brunorainha), [@yesnt10](https://github.com/yesnt10), [@tranbinh02](https://github.com/tranbinh02), [@yannouuuu](https://github.com/yannouuuu), [@willybilly981](https://github.com/willybilly981), [@diemasmahendra](https://github.com/diemasmahendra), [@dddaaadddooo](https://github.com/dddaaadddooo), and [@deleteBlack666](https://github.com/deleteBlack666) for translations
+- Furamako, [@ZomkaDEV](https://github.com/ZomkaDEV), [@ch1tmdgus](https://github.com/ch1tmdgus), [@hooray804](https://github.com/hooray804), [@bruuhim](https://github.com/bruuhim), [@jaydenjcpy](https://github.com/jaydenjcpy), [@brunorainha](https://github.com/brunorainha), [@yesnt10](https://github.com/yesnt10), [@tranbinh02](https://github.com/tranbinh02), [@yannouuuu](https://github.com/yannouuuu), [@willybilly981](https://github.com/willybilly981), [@diemasmahendra](https://github.com/diemasmahendra), [@dddaaadddooo](https://github.com/dddaaadddooo), [@deleteBlack666](https://github.com/deleteBlack666), and [@Watel2](https://github.com/Watel2) for translations
 
 ## Support
 

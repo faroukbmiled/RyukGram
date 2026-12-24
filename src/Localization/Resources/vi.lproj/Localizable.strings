@@ -429,6 +429,13 @@
 "Removes comments that have a GIF or photo" = "Xóa bình luận có GIF hoặc ảnh";
 "Sort comments" = "Sắp xếp bình luận";
 "Adds Instagram's sort menu to comments and remembers your pick" = "Thêm menu sắp xếp của Instagram vào bình luận và ghi nhớ lựa chọn";
+"Cards and full screens like Update your iPhone or turn on notifications" = "Thẻ và màn hình đầy như Cập nhật iPhone hoặc bật thông báo";
+"Max upload quality" = "Chất lượng tải lên tối đa";
+"Photos in your stories and posts upload with much less compression" = "Ảnh trong tin và bài viết được tải lên với mức nén thấp hơn nhiều";
+"Follower count" = "Số người theo dõi";
+"Choose where they're removed" = "Chọn nơi ẩn";
+"Suggestions under your chats and in new chat" = "Gợi ý dưới đoạn chat và trong đoạn chat mới";
+"Suggested for you on profiles and follower lists" = "Gợi ý trên trang cá nhân và danh sách người theo dõi";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               DATE FORMAT                                //
@@ -473,7 +480,6 @@
 "Max" = "Tối đa";
 "Medium" = "Trung bình";
 "Mute/Unmute" = "Tắt/Bật âm thanh";
-"Notes, comments, stories" = "Ghi chú, bình luận, story";
 "now" = "ngay bây giờ";
 "Open menu" = "Mở menu";
 "Pause/Play" = "Tạm dừng/Phát";
@@ -660,7 +666,6 @@
 "Watch again in feed" = "Xem lại trong bảng feed";
 "Replays the reel in place instead of opening Reels" = "Phát lại reel tại chỗ thay vì mở Reels";
 "No Instagram prompts" = "Không có lời nhắc Instagram";
-"Hides cards like security update or turn on notifications" = "Ẩn các thẻ như cập nhật bảo mật hoặc bật thông báo";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  REELS                                   //
@@ -863,6 +868,8 @@
 "Just watched" = "Vừa xem";
 "Hide friend activity" = "Ẩn hoạt động của bạn bè";
 "Removes Liked by, Followed by and Reposted by under reels" = "Xóa Được thích bởi, Được theo dõi bởi và Được đăng lại bởi dưới reels";
+"Disable hold to speed up" = "Tắt giữ để tua nhanh";
+"Holding the edge of a reel won't play it at 2x" = "Giữ cạnh reel sẽ không phát ở tốc độ 2x";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 PROFILE                                  //
@@ -952,6 +959,18 @@
 "Followers, search, activity and comments" = "Người theo dõi, tìm kiếm, hoạt động và bình luận";
 "Search posts" = "Tìm bài viết";
 "Find posts by caption, tag or mention" = "Tìm bài viết theo chú thích, thẻ hoặc lượt nhắc";
+"Hide professional dashboard" = "Ẩn bảng điều khiển chuyên nghiệp";
+"On your own profile" = "Trên hồ sơ của bạn";
+"Watch history" = "Lịch sử xem";
+"Clean up activity" = "Dọn dẹp hoạt động";
+"%lu removed" = "Đã xóa %lu";
+"Still cleaning up" = "Vẫn đang dọn dẹp";
+"Browse likes, comments and more, and remove them in bulk" = "Xem lượt thích, bình luận và nhiều mục khác rồi xóa hàng loạt";
+"Items go in small batches so Instagram doesn't limit your account. Keep Instagram open until it's done." = "Các mục được xóa theo từng đợt nhỏ để Instagram không hạn chế tài khoản của bạn. Hãy mở Instagram cho đến khi xong.";
+"Sticker responses" = "Phản hồi nhãn dán";
+"Not interested" = "Không quan tâm";
+"On screen" = "Trên màn hình";
+"Everything, up to %lu" = "Tất cả, tối đa %lu";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            SAVING & DOWNLOADS                            //
@@ -1002,13 +1021,14 @@
 "Photos with music" = "Ảnh có nhạc";
 "Adds Send from gallery to the + menu in chats, or hold the Gallery button. Photos, videos and voice notes send directly. GIFs send as short videos." = "Thêm Gửi từ thư viện vào menu + trong trò chuyện, hoặc giữ nút Thư viện. Ảnh, video và tin nhắn thoại được gửi trực tiếp. GIF được gửi dưới dạng video ngắn.";
 "Prefix" = "Tiền tố";
-"Letters, numbers, dots and dashes. Leave empty to restore the default." = "Chữ, số, dấu chấm và gạch ngang. Để trống để khôi phục mặc định.";
-"Prefix text" = "Văn bản tiền tố";
-"@ and the account the media came from" = "@ và tài khoản đăng nội dung";
 "feed, story, reel, dm and so on" = "bảng tin, tin, reels, tin nhắn, v.v.";
 "File names" = "Tên tệp";
 "Used for every download, gallery save, Photos save and share. Carousel and bulk saves add a number at the end." = "Dùng cho mọi lần tải, lưu vào thư viện, lưu vào Ảnh và chia sẻ. Băng chuyền và lưu hàng loạt thêm số ở cuối.";
-"Unix time" = "Thời gian Unix";
+"The account the media came from" = "Tài khoản đăng nội dung";
+"Custom format" = "Định dạng tùy chỉnh";
+"Goes before every file name. Leave empty for none." = "Đứng trước mọi tên tệp. Để trống nếu không cần.";
+"Replaces the options above" = "Thay cho các tùy chọn ở trên";
+"Date only" = "Chỉ ngày";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         DOWNLOAD QUEUE & MANAGER                         //
@@ -1142,8 +1162,6 @@
 "Username or raw user PK. Pinned viewers always stay at the top of your story viewers list." = "Tên người dùng hoặc PK người dùng. Người xem đã ghim luôn ở đầu danh sách người xem tin của bạn.";
 
 "Advance on story like" = "Chuyển tiếp khi thích tin";
-"Needs Feature lab to unlock the glasses editor. It'll be turned on and Instagram restarts." = "Cần Phòng thí nghiệm tính năng để mở trình chỉnh kính. Tính năng này sẽ được bật và Instagram khởi động lại.";
-"Needs Feature lab on" = "Cần bật Phòng thí nghiệm tính năng";
 "Advance on story reply" = "Chuyển tiếp khi trả lời tin";
 "Hide story comments" = "Ẩn bình luận tin";
 "Hides the comments shown on top of stories" = "Ẩn bình luận hiển thị trên tin";
@@ -1234,6 +1252,12 @@
 "Turned on so Hide watched stories knows what you watched. No seen receipt is sent." = "Đã bật để Ẩn tin đã xem biết bạn đã xem gì. Không gửi thông báo đã xem.";
 "Hide reply box" = "Ẩn ô trả lời";
 "Removes Send message from other people's stories" = "Xóa Gửi tin nhắn khỏi tin của người khác";
+"Text tool fonts turned off" = "Đã tắt phông chữ của công cụ văn bản";
+"Instagram closed while loading them in the text tool. Turn them back on in Fonts to try again." = "Instagram đã đóng khi tải chúng trong công cụ văn bản. Bật lại trong Phông chữ để thử lại.";
+"Add any story to yours" = "Thêm mọi tin vào tin của bạn";
+"Shows Add to story even when the owner turned resharing off" = "Hiện Thêm vào tin kể cả khi chủ sở hữu đã tắt chia sẻ lại";
+"Icon circle" = "Vòng tròn biểu tượng";
+"Strike through" = "Gạch ngang";
 
 //////////////////////////////////////////////////////////////////////////////
 //                       MESSAGES — ACTIVITY NOTIFICATIONS                  //
@@ -1351,7 +1375,6 @@
 "Text size" = "Cỡ chữ";
 "The tint stays put even when a chat background or theme repaints the other bubbles." = "Màu này vẫn giữ nguyên kể cả khi hình nền hay chủ đề tô lại các bong bóng khác.";
 "Tint" = "Tô màu";
-"Mix tag, fade and tint below, or turn them all off to keep messages silently." = "Kết hợp nhãn, làm mờ và tô màu bên dưới, hoặc tắt hết để giữ tin nhắn âm thầm.";
 "Where the tag sits" = "Vị trí của nhãn";
 "Your own wording stays as typed, in any language. Leave it empty for the default." = "Chữ bạn nhập giữ nguyên ở mọi ngôn ngữ. Để trống để dùng mặc định.";
 
@@ -1407,7 +1430,6 @@
 "Long-press a recipient to pin or unpin. Pinned recipients render at the top." = "Nhấn giữ một người nhận để ghim hoặc bỏ ghim. Người nhận đã ghim hiển thị ở trên cùng.";
 "Recipient pinned" = "Đã ghim người nhận";
 "Recipient unpinned" = "Đã bỏ ghim người nhận";
-"Couldn't resolve recipient id" = "Không thể phân giải ID người nhận";
 "Hide video call button" = "Ẩn nút gọi video";
 "Hide voice call button" = "Ẩn nút gọi thoại";
 "Hides the blend button in DMs" = "Ẩn nút blend trong DM";
@@ -1801,7 +1823,9 @@
 "Stop export" = "Dừng xuất";
 "Open in Instagram" = "Mở trong Instagram";
 "Export paused. It picks up when you reopen Instagram on @%@." = "Đã tạm dừng xuất. Sẽ tiếp tục khi bạn mở lại Instagram trên @%@.";
-"The whole chat, up to its newest 20,000 messages. Long chats take a while." = "Toàn bộ đoạn chat, tối đa 20.000 tin nhắn mới nhất. Chat dài sẽ mất một lúc.";
+"Members" = "Thành viên";
+"Needs the deleted messages log. Muted chats and Do Not Disturb still miss messages, \"Keep running in background\" covers those." = "Cần nhật ký tin nhắn đã xóa. Chat bị tắt tiếng và Không làm phiền vẫn bỏ lỡ tin nhắn, \"Tiếp tục chạy nền\" sẽ bù phần đó.";
+"The whole chat. Long chats take a while." = "Toàn bộ đoạn chat. Chat dài sẽ mất một lúc.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                INSTANTS                                  //
@@ -1835,7 +1859,6 @@
 "Saves every instant you view, once each" = "Lưu mỗi instant bạn xem, mỗi cái một lần";
 "No instants currently loaded" = "Hiện không có Instants nào được tải";
 "No media available to save" = "Không có media nào để lưu";
-"Queued %lu instants" = "Đã xếp hàng %lu Instants";
 "Save all to Gallery" = "Lưu tất cả vào Thư viện";
 "Save all to Photos" = "Lưu tất cả vào Ảnh";
 "Save to Gallery" = "Lưu vào Thư viện";
@@ -1949,6 +1972,8 @@
 "Hide what Ghost mode covers" = "Ẩn những gì chế độ bóng ma bao gồm";
 "Then turns back on" = "Sau đó bật lại";
 "Not now" = "Để sau";
+"Likes and history in Saved" = "Lượt thích và lịch sử trong Đã lưu";
+"Puts your likes and watch history at the top of the Saved page. Add Saved to the tab bar to keep all three one tap away." = "Đặt lượt thích và lịch sử xem ở đầu trang Đã lưu. Thêm Đã lưu vào thanh tab để mở cả ba chỉ với một chạm.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             CONFIRM ACTIONS                              //
@@ -2538,10 +2563,6 @@
 "Fake-signed, entitlements kept as-is" = "Ký giả, giữ nguyên quyền";
 "Fine, checks read the signature directly" = "Không sao, chữ ký được đọc trực tiếp";
 "Bundle ID" = "ID gói";
-"%@. Instagram only pushes to %@" = "%@. Instagram chỉ gửi tới %@";
-"Push entitlement" = "Quyền push";
-"Instagram only sends production pushes" = "Instagram chỉ gửi thông báo production";
-"Certificate has no push capability" = "Chứng chỉ không hỗ trợ push";
 "Not asked" = "Chưa hỏi";
 "Permission" = "Quyền";
 "iOS Settings > Notifications > Instagram" = "Cài đặt > Thông báo > Instagram";
@@ -2549,7 +2570,6 @@
 "When unlocked" = "Khi được mở khóa";
 "iOS hides message text" = "iOS ẩn nội dung tin nhắn";
 "Registered with Apple" = "Đã đăng ký với Apple";
-"No push token issued" = "Chưa cấp mã push";
 "Sender photos" = "Ảnh người gửi";
 "Communication entitlement missing" = "Thiếu quyền giao tiếp";
 "Notification extension" = "Tiện ích thông báo";
@@ -2568,16 +2588,10 @@
 "Signing" = "Ký";
 "Extension" = "Tiện ích";
 "No notifications" = "Không có thông báo";
-"Instagram can't deliver pushes to this install." = "Instagram không thể gửi thông báo tới bản cài này.";
 "Reinstall with the original bundle ID." = "Cài lại với ID gói gốc.";
 "Allow notifications for Instagram in iOS Settings." = "Cho phép thông báo của Instagram trong Cài đặt iOS.";
-"Sign with a paid distribution certificate that has push enabled." = "Ký bằng chứng chỉ phân phối trả phí đã bật push.";
 "Partial notifications" = "Thông báo một phần";
-"Messages show their text. Likes, comments and other alerts may be generic." = "Tin nhắn hiện nội dung. Lượt thích, bình luận và thông báo khác có thể chung chung.";
-"For full previews, install the regular build signed with app groups." = "Để xem trước đầy đủ, hãy cài bản thường được ký với nhóm ứng dụng.";
-"Messages may arrive as a generic \"new notification\"." = "Tin nhắn có thể đến dưới dạng “thông báo mới” chung chung.";
 "Use an official RyukGram IPA, it ships the sideload fix." = "Dùng IPA RyukGram chính thức, đã có sẵn bản sửa sideload.";
-"Re-sign with app groups enabled, or install the no-plugins build for readable messages." = "Ký lại với nhóm ứng dụng, hoặc cài bản không plugin để đọc được tin nhắn.";
 "Full notifications" = "Thông báo đầy đủ";
 "Rich previews for messages and activity." = "Xem trước đầy đủ cho tin nhắn và hoạt động.";
 "One banner per message while Instagram is open" = "Một biểu ngữ mỗi tin nhắn khi IG đang mở";
@@ -2668,7 +2682,6 @@
 "Badges and sync wait until you open the app. Turn on Background App Refresh and turn off Low Power Mode." = "Huy hiệu và đồng bộ chờ đến khi bạn mở ứng dụng. Bật Làm mới ứng dụng trong nền và tắt Chế độ nguồn điện thấp.";
 "Can't save (%d)" = "Không lưu được (%d)";
 "Expired" = "Đã hết hạn";
-"Free Apple ID: no push or app groups, and it expires after 7 days." = "Apple ID miễn phí: không có push hay nhóm ứng dụng, và hết hạn sau 7 ngày.";
 "Keychain" = "Chuỗi khóa";
 "Logins won't stick. Re-sign with a keychain access group." = "Đăng nhập sẽ không được lưu. Ký lại với nhóm truy cập chuỗi khóa.";
 "Missing" = "Thiếu";
@@ -2679,23 +2692,50 @@
 "Works" = "Hoạt động";
 "Installation check" = "Kiểm tra cài đặt";
 "Instagram version, other tweaks and notifications" = "Phiên bản Instagram, tweak khác và thông báo";
-"1 thing to check" = "1 mục cần kiểm tra";
-"%lu things to check" = "%lu mục cần kiểm tra";
-"See below" = "Xem bên dưới";
 "All good" = "Mọi thứ ổn";
-"Your install looks right" = "Bản cài đặt có vẻ ổn";
 "Instagram version" = "Phiên bản Instagram";
-"Matches this build" = "Khớp với bản này";
-"This build is made for %@" = "Bản này dành cho %@";
-"Install type" = "Kiểu cài đặt";
 "Other tweaks" = "Tweak khác";
 "None found" = "Không có";
-"Tweaks" = "Tweak";
-"Other tweaks can clash with RyukGram. Remove them if something breaks." = "Tweak khác có thể xung đột với RyukGram. Gỡ chúng nếu có lỗi.";
 "Clear NEW tags" = "Xóa nhãn NEW";
 "Restart notice on every page" = "Thông báo khởi động lại trên mọi trang";
 "Keep pending restart changes pinned at the top of every settings page, not just the main one" = "Ghim các thay đổi chờ khởi động lại ở đầu mọi trang cài đặt, không chỉ trang chính";
 "Get the matching build from the RyukSign store or the official Telegram channel." = "Tải bản dựng phù hợp từ cửa hàng RyukSign hoặc kênh Telegram chính thức.";
+"%@ can clash with RyukGram." = "%@ có thể xung đột với RyukGram.";
+"Certificate expires soon" = "Chứng chỉ sắp hết hạn";
+"If something breaks, remove them first." = "Nếu có lỗi, hãy gỡ chúng trước.";
+"Instagram only sends notifications to its original bundle ID." = "Instagram chỉ gửi thông báo tới bundle ID gốc.";
+"Instagram stops opening on %@." = "Instagram sẽ không mở được từ %@.";
+"Logins won't stick" = "Không giữ được đăng nhập";
+"Sideload fix missing" = "Thiếu bản sửa sideload";
+"Sign it again. If it keeps happening, try another signing app or certificate." = "Ký lại. Nếu vẫn bị, hãy thử ứng dụng ký hoặc chứng chỉ khác.";
+"Sign it with a new certificate before then." = "Hãy ký bằng chứng chỉ mới trước ngày đó.";
+"This build is made for %1$@ and you have %2$@. Some features may not work." = "Bản này dành cho %1$@ còn bạn đang dùng %2$@. Một số tính năng có thể không hoạt động.";
+"This install can't save to the keychain, so you may get logged out." = "Bản cài này không lưu được vào keychain nên bạn có thể bị đăng xuất.";
+"Needs attention" = "Cần chú ý";
+"Some features may not work." = "Một số tính năng có thể không hoạt động.";
+"A free Apple ID can't receive notifications, and Instagram stops opening after 7 days." = "Apple ID miễn phí không nhận được thông báo và Instagram sẽ không mở được sau 7 ngày.";
+"This is a development certificate. It can't receive Instagram's notifications." = "Đây là chứng chỉ phát triển. Nó không nhận được thông báo của Instagram.";
+"This certificate doesn't support notifications." = "Chứng chỉ này không hỗ trợ thông báo.";
+"This is the no-plugins build. Some notifications may be generic or not arrive." = "Đây là bản không plugin. Một số thông báo có thể chung chung hoặc không đến.";
+"App groups don't work here, so messages may arrive as a generic \"new notification\"." = "Nhóm ứng dụng không hoạt động ở đây, nên tin nhắn có thể đến dưới dạng \"thông báo mới\" chung chung.";
+"The sideload fix is missing, so messages may arrive as a generic \"new notification\"." = "Thiếu bản sửa sideload, nên tin nhắn có thể đến dưới dạng \"thông báo mới\" chung chung.";
+"You need a paid distribution certificate that supports notifications. Reinstalling with the same one won't help." = "Bạn cần chứng chỉ phân phối trả phí có hỗ trợ thông báo. Cài lại bằng chứng chỉ cũ sẽ không giúp được gì.";
+"Keep the original bundle ID too." = "Giữ cả bundle ID gốc.";
+"Your certificate supports the regular build. Install that one for full notifications." = "Chứng chỉ của bạn hỗ trợ bản thường. Cài bản đó để có thông báo đầy đủ.";
+"Your certificate has no app groups, so this is already the best build for it." = "Chứng chỉ của bạn không có nhóm ứng dụng, nên đây đã là bản phù hợp nhất.";
+"Sign it again with app groups turned on." = "Ký lại với nhóm ứng dụng được bật.";
+"Your certificate has no app groups. The no-plugins build works better with it." = "Chứng chỉ của bạn không có nhóm ứng dụng. Bản không plugin hoạt động tốt hơn.";
+"This install can't receive notifications" = "Bản cài này không nhận được thông báo";
+"Not available in the no-plugins build" = "Không có trong bản không plugin";
+"Needs working app groups" = "Cần nhóm ứng dụng hoạt động";
+"Certificate support" = "Hỗ trợ của chứng chỉ";
+"Free Apple ID" = "Apple ID miễn phí";
+"Official builds" = "Bản chính thức";
+"Made for" = "Dành cho";
+"You have" = "Bạn có";
+"RyukGram is loaded twice" = "RyukGram được tải hai lần";
+"One copy is inside the app and another is injected by your jailbreak. The second one stays off." = "Một bản nằm trong ứng dụng, bản kia do jailbreak chèn vào. Bản thứ hai được tắt.";
+"Remove one of them." = "Gỡ một trong hai.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         ADVANCED EXPERIMENTAL                            //
@@ -2729,7 +2769,6 @@
 "Added since last version" = "Thêm từ phiên bản trước";
 "Turn on & restart" = "Bật và khởi động lại";
 "Turn it on to browse and change flags. Instagram restarts to load them." = "Bật lên để duyệt và thay đổi cờ. Instagram khởi động lại để tải chúng.";
-"Needs Apply my changes on. Turning one off removes only its own values." = "Cần bật Áp dụng thay đổi của tôi. Tắt một mục chỉ xóa giá trị của riêng mục đó.";
 "Most of these only change how Instagram looks and behaves on this device. A few can break a screen until you switch them back, and Changed shows everything you changed." = "Hầu hết chỉ thay đổi giao diện và cách Instagram hoạt động trên thiết bị này. Một vài mục có thể làm hỏng một màn hình cho đến khi bạn đổi lại, và Đã đổi hiển thị mọi thứ bạn đã thay đổi.";
 "New flags" = "Cờ mới";
 "None yet" = "Chưa có";
@@ -2750,7 +2789,6 @@
 "%lu on" = "%lu đang bật";
 "%lu flags read so far" = "Đã đọc %lu cờ";
 "Classic navigation" = "Điều hướng cổ điển";
-"Old tab bar and inbox layout" = "Thanh tab và bố cục tin nhắn cũ";
 "Reels hold menu" = "Menu khi giữ reel";
 "Speed, full screen and captions when you hold a reel" = "Tốc độ, toàn màn hình và phụ đề khi giữ reel";
 "Instant hold to pause" = "Tạm dừng ngay khi giữ";
@@ -2880,8 +2918,6 @@
 "Hold the heart on a story to send a super like" = "Giữ trái tim trên tin để gửi siêu thích";
 "Friends row" = "Hàng bạn bè";
 "Notes, stories and Instants from friends in one row above your chats" = "Ghi chú, tin và Instants của bạn bè trong một hàng phía trên đoạn chat";
-"Hold for 2x on feed videos" = "Giữ để xem 2x video trong feed";
-"Hold the left or right edge of a feed video" = "Giữ cạnh trái hoặc phải của video trong feed";
 "Reels save button" = "Nút lưu trên reels";
 "Save a reel straight from the side buttons" = "Lưu reel ngay từ các nút bên cạnh";
 "Following and For you tabs" = "Thẻ Đang theo dõi và Dành cho bạn";
@@ -2892,6 +2928,12 @@
 "Browse every note full screen from the notes row" = "Xem mọi ghi chú toàn màn hình từ hàng ghi chú";
 "Profile tools" = "Công cụ hồ sơ";
 "Your tools button and bigger highlights on profiles" = "Nút Công cụ của bạn và tin nổi bật lớn hơn trên hồ sơ";
+"Centered chat header" = "Tiêu đề chat ở giữa";
+"Photo and name centered at the top of chats" = "Ảnh và tên ở giữa phía trên đoạn chat";
+"Notes effects" = "Hiệu ứng ghi chú";
+"Effect stickers in the note bubble editor" = "Nhãn dán hiệu ứng trong trình chỉnh bong bóng ghi chú";
+"Old tab bar, inbox and profile header" = "Thanh tab, hộp thư và đầu trang cá nhân kiểu cũ";
+"Turning one off removes only its own values." = "Tắt một mục chỉ xóa giá trị của riêng mục đó.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  DEBUG                                   //
@@ -2947,8 +2989,6 @@
 "%@ settings" = "Cài đặt %@";
 "%lu items" = "%lu mục";
 "Cancelled" = "Đã hủy";
-"Carousel" = "Băng chuyền";
-"Carousel · %lu items" = "Băng chuyền · %lu mục";
 "Copied %lu URLs" = "Đã sao chép %lu URL";
 "Copied caption" = "Đã sao chép chú thích";
 "Copied download URL" = "Đã sao chép URL tải xuống";
@@ -3050,6 +3090,7 @@
 "Unmute song" = "Bật tiếng bài hát";
 "Song muted" = "Đã tắt tiếng bài hát";
 "Song unmuted" = "Đã bật tiếng bài hát";
+"Carousel · %lu items" = "Băng chuyền · %lu mục";
 
 //////////////////////////////////////////////////////////////////////////////
 //                      STORIES & MESSAGES (FEATURES)                       //
@@ -3192,7 +3233,6 @@
 "Vertical" = "Dọc";
 "Horizontal" = "Ngang";
 "Diagonal" = "Chéo";
-"Text color" = "Màu chữ";
 "Library" = "Thư viện";
 "Opacity" = "Độ mờ";
 "Recently set" = "Đặt gần đây";
@@ -4054,6 +4094,7 @@
 "Hides posts from before %@" = "Ẩn bài đăng trước %@";
 "Hides posts from before this day." = "Ẩn bài viết trước ngày này.";
 "Colors you apply are saved here" = "Màu bạn dùng được lưu ở đây";
+"a lot: any text, shown as is" = "rất nhiều: chữ bất kỳ, hiện nguyên văn";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               ABOUT / CREDITS                            //
@@ -4145,10 +4186,8 @@
 "Reporting a bug?" = "Bạn muốn báo lỗi?";
 "Add your report to the post so we have your versions and settings." = "Thêm báo cáo vào bài đăng để chúng tôi biết phiên bản và cài đặt của bạn.";
 "Just open Telegram" = "Chỉ mở Telegram";
-"Made for" = "Dành cho";
-"You have" = "Bạn có";
 "Ukrainian translation" = "Bản dịch tiếng Ukraina";
-"Some features may not work. Get the build for your Instagram from the RyukSign store or the official Telegram channel." = "Một số tính năng có thể không hoạt động. Tải bản dựng cho Instagram của bạn từ cửa hàng RyukSign hoặc kênh Telegram chính thức.";
+"Thai translation" = "Bản dịch tiếng Thái";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             HD DOWNLOADS                                 //
@@ -4798,6 +4837,7 @@
 "Icon" = "Biểu tượng";
 "Changelog" = "Nhật ký thay đổi";
 "Tap opens %@" = "Chạm để mở %@";
+"Your activity" = "Hoạt động của bạn";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              INTERFACE PAGE                              //
@@ -5094,8 +5134,6 @@
 "Hide in-app banners" = "Ẩn banner trong ứng dụng";
 "Show name and text" = "Hiện tên và nội dung";
 "Hide name and text" = "Ẩn tên và nội dung";
-"Applies to push notifications and in-app banners." = "Áp dụng cho thông báo đẩy và banner trong ứng dụng.";
-"Push notifications need the notification extension, see Notification check." = "Thông báo đẩy cần tiện ích thông báo, xem Kiểm tra thông báo.";
 "No chat found" = "Không tìm thấy đoạn chat";
 "Deliver quietly" = "Gửi im lặng";
 "No banner or sound, still in Notification Center" = "Không banner hay âm thanh, vẫn có trong Trung tâm thông báo";
@@ -5146,12 +5184,8 @@
 "Classic" = "Cổ điển";
 "Shows the sender's profile picture on DM notifications, even where Instagram leaves it out." = "Hiện ảnh đại diện của người gửi trong thông báo tin nhắn, kể cả khi Instagram bỏ qua.";
 "To @%@" = "Gửi @%@";
-"Other progress" = "Tiến trình khác";
-"Same" = "Giống";
-"Backups, Google Drive, cache clearing and other long tasks. Same follows downloads." = "Sao lưu, Google Drive, xóa bộ nhớ đệm và các tác vụ dài khác. Giống sẽ theo tải xuống.";
 "Cancel all" = "Hủy tất cả";
 "Chat export" = "Xuất cuộc trò chuyện";
-"Spam protection" = "Chống spam";
 "Fewer alerts when someone sends many messages in a row" = "Ít thông báo hơn khi ai đó gửi nhiều tin liên tiếp";
 "Messages past the limit still reach Notification Center, without sound or banner." = "Tin vượt giới hạn vẫn vào Trung tâm thông báo, không có âm thanh hay biểu ngữ.";
 "Give one chat its own limit, or turn it off there, from Per-chat settings." = "Đặt giới hạn riêng cho một chat, hoặc tắt nó, trong Cài đặt theo đoạn chat.";
@@ -5166,6 +5200,10 @@
 "Extra messages arrive without sound or banner" = "Tin dư đến không có âm thanh hay biểu ngữ";
 "%1$@ per %2$@" = "%1$@ mỗi %2$@";
 "Chat name, username or link" = "Tên chat, tên người dùng hoặc liên kết";
+"Applies to notifications and in-app banners." = "Áp dụng cho thông báo và biểu ngữ trong ứng dụng.";
+"Spam prevention" = "Ngăn chặn spam";
+"Voice and view-once messages take longer to send, so they always count within a minute." = "Tin nhắn thoại và xem một lần mất nhiều thời gian gửi hơn nên luôn được tính trong một phút.";
+"Only downloads use the bubble. Other tasks always show as a toast." = "Chỉ tải xuống dùng bong bóng. Các tác vụ khác luôn hiện dưới dạng thông báo.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              READ RECEIPTS                               //
@@ -5269,13 +5307,13 @@
 "Model identifier" = "Mã kiểu máy";
 "iOS version" = "Phiên bản iOS";
 "Scale" = "Tỉ lệ";
-"A smaller device reports a lower resolution, which can lower media quality." = "Thiết bị nhỏ hơn báo độ phân giải thấp hơn, có thể giảm chất lượng nội dung.";
 "Masking on" = "Che danh tính bật";
 "Masking off" = "Che danh tính tắt";
 "Reporting your real device identity" = "Đang báo danh tính thật của thiết bị";
 "Identifiers masked" = "Đã che các mã định danh";
 "Hardware" = "Phần cứng";
 "Both apply while masking is on. Apple attestation is tied to the hardware and survives resets, so blocking it makes Instagram see a device without it." = "Cả hai áp dụng khi bật che danh tính. Chứng thực Apple gắn với phần cứng và tồn tại sau khi đặt lại, nên chặn nó khiến Instagram thấy một thiết bị không có nó.";
+"A smaller device reports a lower resolution, which can lower media quality. Instagram refuses logins from old iOS versions." = "Thiết bị nhỏ hơn báo độ phân giải thấp hơn, có thể giảm chất lượng nội dung. Instagram từ chối đăng nhập từ các phiên bản iOS cũ.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         FOLLOW REQUESTS TRACKER                          //
@@ -5377,7 +5415,6 @@
 "Tries to remove some Instagram Plus promos, badges and prompts" = "Cố gắng loại bỏ một số quảng bá, huy hiệu và lời mời Instagram Plus";
 "Every Instagram Plus feature turns off and Instagram restarts." = "Mọi tính năng Instagram Plus sẽ tắt và Instagram khởi động lại.";
 "Story peek" = "Xem nhanh tin";
-"Hold a story in the tray or an inbox avatar to preview it without opening it." = "Giữ một tin trong khay hoặc ảnh đại diện trong hộp thư để xem trước mà không cần mở.";
 "Story fonts" = "Phông chữ tin";
 "Adds the subscriber fonts when you add text to a story." = "Thêm các phông chữ dành cho người đăng ký khi bạn thêm chữ vào tin.";
 "Silent post to highlights" = "Thêm vào tin nổi bật âm thầm";
@@ -5387,6 +5424,9 @@
 "Chat fonts" = "Phông chữ trò chuyện";
 "Adds the subscriber fonts in direct messages." = "Thêm các phông chữ dành cho người đăng ký trong tin nhắn trực tiếp.";
 "App icons" = "Biểu tượng ứng dụng";
+"Hold any story ring to preview it without opening it." = "Giữ vòng tin bất kỳ để xem trước mà không mở.";
+"Scroll in preview" = "Cuộn trong bản xem trước";
+"Also loads older messages" = "Cũng tải tin nhắn cũ hơn";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  CALLS                                   //
@@ -5588,7 +5628,6 @@
 "Delete all staged captures that haven't been unsent? Anything already saved to the log is kept." = "Xóa tất cả ảnh chụp đang chờ chưa bị thu hồi? Những gì đã lưu vào nhật ký vẫn được giữ.";
 "Capture while closed" = "Chụp khi app đã đóng";
 "Save media that arrives while Instagram is closed" = "Lưu nội dung đến khi Instagram đã đóng";
-"⚠️ Only works on the full Instagram build with plugins, signed with a paid, ad-hoc certificate under the default Instagram bundle id. The no-plugins build has no notification extension. Requires the deleted messages log to stay on.\n\nCatches view-once media (and normal media if enabled) that arrives while Instagram is fully closed, using the notification extension. Affects only this log and its media, nothing else in the app. It rides push notifications, so muted chats, Do Not Disturb or disabled notifications miss messages; \"Keep running in background\" is the fallback." = "⚠️ Chỉ hoạt động trên bản Instagram đầy đủ có plugin, được ký bằng chứng chỉ trả phí (ad-hoc) dưới mã bundle Instagram mặc định. Bản không plugin không có tiện ích thông báo. Yêu cầu nhật ký tin nhắn đã xóa vẫn bật.\n\nChụp nội dung xem một lần (và nội dung thường nếu bật) đến khi Instagram đóng hoàn toàn, bằng tiện ích thông báo. Chỉ ảnh hưởng đến nhật ký này và nội dung của nó, không gì khác trong app. Dựa vào thông báo đẩy, nên các cuộc trò chuyện tắt tiếng, chế độ Không làm phiền hoặc tắt thông báo sẽ bỏ lỡ tin nhắn; \"Giữ chạy nền\" là phương án dự phòng.";
 "Uses the notification extension to save media that arrives with the app closed" = "Dùng tiện ích thông báo để lưu nội dung đến khi app đã đóng";
 "Also capture normal media" = "Chụp cả nội dung thường";
 "Not just view-once. Uses a lot more storage" = "Không chỉ xem một lần. Dùng nhiều dung lượng hơn nhiều";
