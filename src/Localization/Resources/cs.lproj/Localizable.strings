@@ -2056,13 +2056,13 @@
 "Reposting" = "Repost";
 "Starting download" = "Zahájení stahování";
 "Ask first" = "Nejdřív se zeptat";
-"Undo timer" = "Časovač s vrácením";
+"Undo timer" = "Čas na vrácení akce";
 "Timer" = "Časovač";
 "If you scroll away" = "Když odscrolluješ";
 "Or leave the screen before the timer ends" = "Nebo když odejdeš z obrazovky, než časovač doběhne";
 "Send now" = "Odeslat hned";
 "How to confirm" = "Způsob potvrzení";
-"Undo toast" = "Vyskakovací zpráva s vrácením";
+"Undo toast" = "Vyskakovací zpráva pro vrácení akce";
 "Feed refresh" = "Obnovení hlavní stránky";
 "Reels refresh" = "Obnovení Reels";
 "Shows an alert before it goes through" = "Než se akce provede, zeptá se";
