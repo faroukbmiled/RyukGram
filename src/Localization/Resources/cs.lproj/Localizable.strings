@@ -145,7 +145,7 @@
 "Experimental features" = "Experimentální funkce";
 "Explore & search" = "Prozkoumat a hledání";
 "Fixed" = "Pevná";
-"Fixed prevents shrinking. Hide makes it disappear when scrolling down" = "Pevná se nezmenšuje. Skrýt ji při posouvání dolů schová";
+"Fixed prevents shrinking. Hide makes it disappear when scrolling down" = "„Pevná“ se nezmenšuje. „Skrýt“ ji při posouvání dolů schová";
 "When unfolded" = "Po rozevření";
 "Tabs on the side or at the bottom" = "Panely na boku, nebo dole";
 "Side" = "Na boku";
@@ -265,9 +265,9 @@
 "Stat pills on the posts and reels in search and explore. Open Card details to pick which stats show, reorder them, then apply." = "Štítky se statistikami na příspěvcích a reelech v hledání a v Prozkoumat. V Údajích na kartě vybereš, které se zobrazí a v jakém pořadí, a pak je použiješ.";
 "Strip tracking from links" = "Odstranit sledování z odkazů";
 "Strip tracking params" = "Odstranit sledovací parametry";
-"Known trackers" = "Známé sledovací";
+"Known trackers" = "Jen známé";
 "All params" = "Všechny parametry";
-"All params keeps only what a link needs to open the right slide or story." = "Všechny parametry nechají jen to, co odkaz potřebuje k otevření správného snímku nebo příběhu.";
+"All params keeps only what a link needs to open the right slide or story." = "„Všechny parametry“ odstraní všechno kromě toho, co odkaz potřebuje k otevření správného snímku nebo příběhu.";
 "Tracking params" = "Sledovací parametry";
 "Suppresses the \"It's time to update Instagram Beta\" nag" = "Potlačí výzvu „Je čas aktualizovat betaverzi Instagramu“";
 "Tap to apply" = "Použiješ klepnutím";
@@ -276,7 +276,7 @@
 "Toggle live comments" = "Přepínat komentáře v živém vysílání";
 "Use detailed color picker" = "Použít podrobný výběr barev";
 "Long-press a GIF in the picker to pin it. Favorites show first" = "Podržením GIF ve výběru připneš. Oblíbené se zobrazí první";
-"Wide media opens sideways" = "Široká média otevřít na šířku";
+"Wide media opens sideways" = "Otevírat široká média na šířku";
 "Landscape videos and photos start in landscape, even with Rotation Lock on" = "Videa a fotky na šířku se otevřou na šířku, i když je zapnutý zámek orientace";
 "Hide people you muted" = "Skrýt lidi, které máš ztlumené";
 "Hide watched stories" = "Skrýt zhlédnuté příběhy";
@@ -298,7 +298,7 @@
 "Rules" = "Pravidla";
 "Shared rules" = "Společná pravidla";
 "Used by every place without its own rules." = "Platí všude, kde nejsou vlastní pravidla.";
-"Videos are videos that aren't reels. Post types don't apply to the Reels tab." = "Videa znamenají videa, která nejsou reely. Typy příspěvků neplatí na panelu Reels.";
+"Videos are videos that aren't reels. Post types don't apply to the Reels tab." = "Jako videa se počítají jen videa, která nejsou reely. Typy příspěvků neplatí na panelu Reels.";
 "Video length" = "Délka videa";
 "No rules on" = "Žádná pravidla";
 "1 rule on" = "1 zapnuté pravidlo";
@@ -310,7 +310,7 @@
 "At least %@" = "Aspoň %@";
 "At most" = "Nejvýš";
 "Engagement limits" = "Limity ohlasů";
-"Filter %@" = "Filtrovat %@";
+"Filter %@" = "Filtrovat: %@";
 "Hidden words and accounts apply to comments too" = "Skrytá slova a účty platí i pro komentáře";
 "Hide when counts are hidden" = "Skrýt, když jsou počty skryté";
 "Leave a box empty for no limit" = "Prázdné pole znamená bez omezení";
@@ -321,7 +321,7 @@
 "Reels you open from a post, profile or share always show" = "Reely otevřené z příspěvku, profilu nebo sdílení se zobrazí vždycky";
 "Tap a count to set a range." = "Rozsah nastavíš klepnutím na počet.";
 "Use hidden words & accounts" = "Použít skrytá slova a účty";
-"Videos are videos that aren't reels." = "Videa znamenají videa, která nejsou reely.";
+"Videos are videos that aren't reels." = "Jako videa se počítají jen videa, která nejsou reely.";
 "Words & accounts" = "Slova a účty";
 "Words or #hashtags, comma separated" = "Slova nebo #hashtagy oddělené čárkou";
 "Only close friends stories" = "Jen příběhy pro blízké přátele";
@@ -479,7 +479,7 @@
 "Low" = "Nízká";
 "Max" = "Maximální";
 "Medium" = "Střední";
-"Mute/Unmute" = "Ztlumit/Zapnout zvuk";
+"Mute/Unmute" = "Vypnout/zapnout zvuk";
 "now" = "teď";
 "Open menu" = "Otevřít nabídku";
 "Pause/Play" = "Pozastavit/Přehrát";
@@ -490,7 +490,7 @@
 "Save to Photos" = "Uložit do Fotek";
 "Share sheet" = "Nabídka sdílení";
 "Standard" = "Standardní";
-"Toggle" = "Přepnout";
+"Toggle" = "Přepínač";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                   FEED                                   //
@@ -563,9 +563,9 @@
 "Hide stories tray" = "Skrýt lištu příběhů";
 "Hide suggested stories" = "Skrýt navrhované příběhy";
 "Hide story highlights" = "Skrýt výběry mezi příběhy";
-"Story cards" = "Karty v příbězích";
+"Story cards" = "Karty mezi příběhy";
 "Choose which cards Instagram adds between stories" = "Vyber, které karty Instagram vkládá mezi příběhy";
-"Blocks the Trending and Music cards from loading. Restart to apply." = "Zablokuje načítání karet s trendy a hudbou. Projeví se po restartu.";
+"Blocks the Trending and Music cards from loading. Restart to apply." = "Zablokuje načítání karet Populární a Hudba. Projeví se po restartu.";
 "Hide all promo cards" = "Skrýt všechny propagační karty";
 "Hide by type" = "Skrýt podle typu";
 "Restyle" = "Restyle";
@@ -584,10 +584,10 @@
 "Start media muted" = "Začít bez zvuku";
 "Expanded videos open with sound off" = "Zvětšená videa se otevřou bez zvuku";
 "Expanded player" = "Přehrávač na celou obrazovku";
-"Seek buttons, speed and sound for full-screen videos" = "Tlačítka posunu, rychlost a zvuk u videí na celou obrazovku";
+"Seek buttons, speed and sound for full-screen videos" = "Tlačítka přetáčení, rychlost a zvuk u videí na celou obrazovku";
 "Loop videos" = "Opakovat videa";
 "Hold to speed up" = "Zrychlit podržením";
-"Seek buttons" = "Tlačítka posunu";
+"Seek buttons" = "Tlačítka přetáčení";
 "Longer than %@" = "Delší než %@";
 "Adds back and forward buttons to the middle of the player, on every video or only on videos longer than the length you pick. Hold one to change the step. Double-tap either side of a video skips by the same step." = "Doprostřed přehrávače přidá tlačítka zpět a vpřed, buď u všech videí, nebo jen u videí delších, než určíš. Podržením změníš velikost kroku. Dvojité klepnutí na kraj videa posune o stejný krok.";
 "Media saving" = "Ukládání médií";
@@ -603,7 +603,7 @@
 "Prevents videos from playing automatically" = "Videa se nespustí sama";
 "Play in place" = "Přehrát na místě";
 "Play, then open" = "Přehrát a pak otevřít";
-"Refresh" = "Obnovování";
+"Refresh" = "Obnovit";
 "Removes all content from your home feed" = "Odstraní z hlavní stránky veškerý obsah";
 "Removes suggested accounts from the stories tray" = "Odstraní z lišty příběhů navrhované účty";
 "Removes suggested posts" = "Odstraní navrhované příspěvky";
@@ -653,7 +653,7 @@
 "Restores Instagram's order and shows every button and count." = "Vrátí pořadí z Instagramu a zobrazí všechna tlačítka a počty.";
 "Viewing" = "Prohlížení";
 "Tap controls" = "Ovládání klepnutím";
-"Open reels in" = "Otevírat reely v";
+"Open reels in" = "Kde otevírat reely";
 "Recent stories" = "Nedávné příběhy";
 "Continue where Instagram was" = "Pokračovat tam, kde byl Instagram";
 "Reels and stories open at the same spot, in Expand and PiP" = "Při zvětšení a v obrazu v obraze začnou reely a příběhy na stejném místě";
@@ -661,7 +661,7 @@
 "Paste a Giphy link or ID into any GIF search to use that GIF" = "Do hledání GIFů vlož odkaz nebo ID z Giphy a použij ten GIF";
 "Muted songs" = "Ztlumené skladby";
 "No muted songs" = "Žádné ztlumené skladby";
-"Use Mute song in a reel, post or story menu. Everything with that song plays silent." = "V nabídce reelu, příspěvku nebo příběhu zvol Ztlumit skladbu. Všechno s ní se pak přehraje potichu.";
+"Use Mute song in a reel, post or story menu. Everything with that song plays silent." = "V nabídce reelu, příspěvku nebo příběhu zvol „Ztlumit skladbu“. Všechno s ní se pak přehraje potichu.";
 "Reels, posts and stories using these songs play muted." = "Reely, příspěvky a příběhy s těmito skladbami se přehrávají bez zvuku.";
 "Watch again in feed" = "Přehrát znovu na hlavní stránce";
 "Replays the reel in place instead of opening Reels" = "Přehraje reel znovu na místě a neotevře Reels";
@@ -683,7 +683,7 @@
 "Long videos & series" = "Dlouhá videa a série";
 "Series" = "Série";
 "Downloads every episode of a series from the Series tab on profiles." = "Stáhne všechny díly série z panelu Série na profilech.";
-"Hold menu button" = "Podržet tlačítko nabídky";
+"Hold menu button" = "Podržení tlačítka nabídky";
 "Menu" = "Nabídka";
 "Menu + PiP" = "Nabídka + obraz v obraze";
 "Pause" = "Pozastavit";
@@ -691,13 +691,13 @@
 "Auto-scroll control" = "Ovládání automatického posunu";
 "RyukGram auto-scroll" = "Automatický posun RyukGramu";
 "Next reel" = "Další reel";
-"Seek" = "Posun";
+"Seek" = "Přetáčení";
 "Set what a tap on a reel does" = "Nastav, co udělá klepnutí na reel";
 "Custom speed" = "Vlastní rychlost";
 "0.25 to 3" = "0,25 až 3";
 "Always" = "Vždy";
-"Auto-advance" = "Automatický posun";
-"Auto-advance control" = "Ovládání automatického posunu";
+"Auto-advance" = "Automatický přechod";
+"Auto-advance control" = "Ovládání automatického přechodu";
 "Controls" = "Ovládací prvky";
 "Couldn't grab frame" = "Snímek se nepodařilo zachytit";
 "Custom skip step" = "Vlastní krok přeskočení";
@@ -724,7 +724,7 @@
 "PiP" = "Obraz v obraze";
 "Picture in Picture unavailable" = "Obraz v obraze není dostupný";
 "Sound" = "Zvuk";
-"This session" = "Tentokrát";
+"This session" = "Do zavření Instagramu";
 "This video" = "Toto video";
 "Disable auto-unmuting reels" = "Vypnout automatické zapínání zvuku reelů";
 "Disable scrolling reels" = "Vypnout posouvání reelů";
@@ -750,8 +750,8 @@
 "Only loads %@ %@" = "Načte jen %@ %@";
 "Playback speed" = "Rychlost přehrávání";
 "Prevent doom scrolling" = "Bránit nekonečnému scrollování";
-"Per session" = "Na jedno sledování";
-"Per session caps reels in a row. Daily tracks time and reels everywhere and blocks them once a limit is hit." = "Limit na jedno sledování omezuje reely za sebou. Denní měří čas i počet reelů všude a po dosažení limitu je zablokuje.";
+"Per session" = "Na jedno posezení";
+"Per session caps reels in a row. Daily tracks time and reels everywhere and blocks them once a limit is hit." = "Limit na jedno posezení omezuje reely za sebou. Denní měří čas i počet reelů všude a po dosažení limitu je zablokuje.";
 "Minutes before a limit" = "Minut před limitem";
 "Reels before a limit" = "Reelů před limitem";
 "Nudges you after watching nonstop. Leaving reels for 3 minutes resets it." = "Upozorní tě, když koukáš bez přestávky. Vynuluje se po 3 minutách mimo reely.";
@@ -894,7 +894,7 @@
 "Invalid number" = "Neplatné číslo";
 "Not your post" = "Příspěvek není tvůj";
 "Tap a number to change it. Type 5x to multiply the real count as it grows." = "Klepnutím na číslo ho změníš. Napiš 5x a skutečný počet se bude násobit, i když poroste.";
-"Turn on Spoofing to apply it" = "Aby se to použilo, zapni Falešné údaje";
+"Turn on Spoofing to apply it" = "Aby se to použilo, zapni „Falešné údaje“";
 "Clone a profile" = "Klonovat profil";
 "Copy someone's picture, bio, counts and more" = "Zkopíruj něčí profilovku, bio, počty a další údaje";
 "Clone %lu" = "Klonovat (%lu)";
@@ -909,7 +909,7 @@
 "Filter & sort lists" = "Filtrovat a řadit seznamy";
 "Follow indicator" = "Ukazatel sledování";
 "Like count" = "Počet lajků";
-"Master switch for all card stats. Fetch missing counts uses Instagram's API and may hit rate limits." = "Hlavní vypínač všech statistik na kartách. Načítání chybějících počtů používá API Instagramu a může narazit na limity.";
+"Master switch for all card stats. Fetch missing counts uses Instagram's API and may hit rate limits." = "Hlavní vypínač všech statistik na kartách. „Načíst chybějící počty“ používá API Instagramu a může narazit na limity.";
 "Repost count" = "Počet repostů";
 "Restores the default stats, order, and options for profile card details." = "Vrátí výchozí statistiky, pořadí a možnosti údajů na kartách v profilu.";
 "Restores the default stats, order, and options for search & explore card details." = "Vrátí výchozí statistiky, pořadí a možnosti údajů na kartách v hledání a v Prozkoumat.";
@@ -998,14 +998,14 @@
 "Retry automatically when a download drops on a network error" = "Automaticky opakovat, když stahování selže kvůli síti";
 "Route saves into a custom album in Photos instead of the camera roll root" = "Ukládat do vlastního alba ve Fotkách místo hlavní knihovny";
 "Run up to %@ %@ at once" = "Najednou poběží nejvýš: %@ %@";
-"Save action" = "Akce po uložení";
+"Save action" = "Akce po stažení";
 "Save to dedicated album" = "Ukládat do vlastního alba";
 "Every picker turns back on." = "Všechny výběry se zase zapnou.";
 "Use in Instagram pickers" = "Použít ve výběrech Instagramu";
 "Pick gallery media in DMs, stories, posts, reels and comments" = "Vybírej média z galerie do zpráv, příběhů, příspěvků, reelů a komentářů";
 "Hold the camera or photo button in the comment bar to attach a photo from your gallery." = "Podržením tlačítka fotoaparátu nebo fotky v poli pro komentář připojíš fotku ze své galerie.";
 "Hold the Recents bar at the top of Instagram's gallery to pick from your RyukGram gallery instead.\n\nStories open your pick directly. Posts and reels only accept files from Photos, so your pick is copied into your RyukGram album first." = "Podržením lišty Nedávné nahoře v galerii Instagramu vybereš místo ní ze své galerie RyukGramu.\n\nDo příběhů se výběr otevře rovnou. Příspěvky a reely berou jen soubory z Fotek, takže se výběr nejdřív zkopíruje do tvého alba RyukGram.";
-"Apply is only needed when a whole group turns on or off. Switching one gallery while another stays on works right away." = "Použít je potřeba, jen když se zapíná nebo vypíná celá skupina. Přepnutí jedné galerie, když jiná zůstane zapnutá, platí hned.";
+"Apply is only needed when a whole group turns on or off. Switching one gallery while another stays on works right away." = "„Použít“ je potřeba, jen když se zapíná nebo vypíná celá skupina. Přepnutí jedné galerie, když jiná zůstane zapnutá, platí hned.";
 "Try %@ more %@ before giving up" = "Než to vzdá, zkusí to ještě: %@ %@";
 "What happens after the gesture downloads" = "Co se stane po stažení gestem";
 "When \"Save to dedicated album\" is on, downloads and share-sheet \"Save to Photos\" picks are routed into a named album in your Photos library. Tap \"Album name\" to change it." = "Když je zapnuté „Ukládat do vlastního alba“, stažená média a „Uložit do Fotek“ z nabídky sdílení půjdou do pojmenovaného alba ve Fotkách. Změníš ho klepnutím na „Název alba“.";
@@ -1019,7 +1019,7 @@
 "A still image, no sound" = "Nehybný obrázek bez zvuku";
 "The photo with its song" = "Fotka i se skladbou";
 "Photos with music" = "Fotky s hudbou";
-"Adds Send from gallery to the + menu in chats, or hold the Gallery button. Photos, videos and voice notes send directly. GIFs send as short videos." = "Do nabídky + v chatech přidá Poslat z galerie, nebo podrž tlačítko Galerie. Fotky, videa a hlasovky se pošlou přímo. GIFy se pošlou jako krátká videa.";
+"Adds Send from gallery to the + menu in chats, or hold the Gallery button. Photos, videos and voice notes send directly. GIFs send as short videos." = "Do nabídky + v chatech přidá „Poslat z galerie“, nebo podrž tlačítko Galerie. Fotky, videa a hlasovky se pošlou přímo. GIFy se pošlou jako krátká videa.";
 "Prefix" = "Předpona";
 "feed, story, reel, dm and so on" = "feed, story, reel, dm a podobně";
 "File names" = "Názvy souborů";
@@ -1102,7 +1102,7 @@
 // Settings → Stories tab                                                   //
 //////////////////////////////////////////////////////////////////////////////
 
-"Arrange overlay buttons" = "Uspořádat tlačítka na příběhu";
+"Arrange overlay buttons" = "Uspořádat tlačítka";
 "Overlay layout" = "Rozvržení tlačítek";
 "Drag to position the buttons" = "Umísti tlačítka přetažením";
 "Media actions" = "Akce s médii";
@@ -1122,7 +1122,7 @@
 "Quick actions" = "Rychlé akce";
 "Expandable" = "Rozbalovací";
 "One RyukGram row" = "Jeden řádek RyukGram";
-"Quick actions works like the buttons: tap runs the action, hold for more options. Expandable folds related options into one row you tap to open. One RyukGram row puts every option under a single row." = "Rychlé akce fungují jako tlačítka: klepnutí akci provede, podržení ukáže další možnosti. Rozbalovací sloučí související možnosti do jednoho řádku, který otevřeš klepnutím. Jeden řádek RyukGram dá všechno pod jedinou položku.";
+"Quick actions works like the buttons: tap runs the action, hold for more options. Expandable folds related options into one row you tap to open. One RyukGram row puts every option under a single row." = "„Rychlé akce“ fungují jako tlačítka: klepnutí akci provede, podržení ukáže další možnosti. „Rozbalovací“ sloučí související možnosti do jednoho řádku, který otevřeš klepnutím. „Jeden řádek RyukGram“ dá všechno pod jedinou položku.";
 "Story menu" = "Nabídka příběhu";
 "Reel menu" = "Nabídka reelu";
 "Action button menu" = "Nabídka tlačítka akcí";
@@ -1237,10 +1237,10 @@
 "%@ saved to Photos" = "%@ uloženo do Fotek";
 "Whose stories get saved" = "Čí příběhy se ukládají";
 "Videos only" = "Jen videa";
-"Stories saved" = "Příběhy uložené";
+"Stories saved" = "Příběhy uloženy";
 "Looks for new stories while Instagram is open, within your background request budget." = "Hledá nové příběhy, dokud je Instagram otevřený, v rámci limitu požadavků na pozadí.";
 "Keep stories from people you pick" = "Ukládá příběhy lidí, které vybereš";
-"Each story they post is kept once, even after it expires. Watching a story saves it without loading anything extra." = "Každý jejich příběh se uloží jednou, a to i po vypršení. Když příběh sleduješ, uloží se bez dalšího načítání.";
+"Each story they post is kept once, even after it expires. Watching a story saves it without loading anything extra." = "Každý jejich příběh se uloží jednou, a to i po vypršení. Když se na příběh podíváš, uloží se bez dalšího načítání.";
 "Each story they post is kept once, even after it expires. The Gallery is off, so they go to Photos." = "Každý jejich příběh se uloží jednou, a to i po vypršení. Galerie je vypnutá, takže se uloží do Fotek.";
 "Each person gets a folder under Auto-saved stories." = "Každý člověk má složku v Automaticky uložených příbězích.";
 "Catches stories you never open" = "Zachytí i příběhy, které vůbec neotevřeš";
@@ -1249,7 +1249,7 @@
 "3 hours" = "3 hodiny";
 "Disable swipe up to reply" = "Vypnout odpověď přejetím nahoru";
 "Swiping up won't open the reply box or reactions" = "Přejetí nahoru neotevře pole pro odpověď ani reakce";
-"Turned on so Hide watched stories knows what you watched. No seen receipt is sent." = "Zapnulo se, aby funkce Skrýt zhlédnuté příběhy věděla, co už máš za sebou. Žádné potvrzení o zhlédnutí se neposílá.";
+"Turned on so Hide watched stories knows what you watched. No seen receipt is sent." = "Zapnulo se, aby funkce „Skrýt zhlédnuté příběhy“ věděla, co už máš za sebou. Žádné potvrzení o zhlédnutí se neposílá.";
 "Hide reply box" = "Skrýt pole pro odpověď";
 "Removes Send message from other people's stories" = "Odstraní u cizích příběhů pole Poslat zprávu";
 "Text tool fonts turned off" = "Písma nástroje Text vypnuta";
@@ -1284,7 +1284,7 @@
 "Active %ldm ago" = "Aktivní před %ld min";
 "Activity notifications" = "Oznámení o aktivitě";
 "Also track reads in group chats. Groups can be noisy" = "Sledovat přečtení i ve skupinových chatech. U skupin toho může být hodně";
-"Came online" = "Přihlášení online";
+"Came online" = "Příchod online";
 "Customise notifications" = "Přizpůsobit oznámení";
 "Everyone" = "Všichni";
 "Muted" = "Ztlumeno";
@@ -1292,8 +1292,8 @@
 "Only my list" = "Jen můj seznam";
 "My list" = "Můj seznam";
 "Custom settings per person" = "Vlastní nastavení pro každého člověka";
-"Only my list ignores everyone not in it. People in your list always use their own settings." = "Jen můj seznam ignoruje všechny, kdo v něm nejsou. Lidé na seznamu mají vždy vlastní nastavení.";
-"Used for anyone not in your list. In Only my list mode, new people start with these." = "Platí pro všechny mimo tvůj seznam. V režimu Jen můj seznam s nimi začínají nově přidaní lidé.";
+"Only my list ignores everyone not in it. People in your list always use their own settings." = "„Jen můj seznam“ ignoruje všechny, kdo v něm nejsou. Lidé na seznamu mají vždy vlastní nastavení.";
+"Used for anyone not in your list. In Only my list mode, new people start with these." = "Platí pro všechny mimo tvůj seznam. V režimu „Jen můj seznam“ s nimi začínají nově přidaní lidé.";
 "Enable activity" = "Zapnout aktivitu";
 "Track who reads your messages, comes online, goes offline or types" = "Sleduj, kdo čte tvoje zprávy, je online, odejde nebo píše";
 "For everyone" = "Pro všechny";
@@ -1301,7 +1301,7 @@
 "Log only" = "Jen zaznamenat";
 "Notify only" = "Jen upozornit";
 "Notify + log" = "Upozornit a zaznamenat";
-"Log only records silently. Notify only pings you without keeping it. Notify + log does both." = "Jen zaznamenat ukládá potichu. Jen upozornit dá vědět, ale nic neuloží. Upozornit a zaznamenat dělá obojí.";
+"Log only records silently. Notify only pings you without keeping it. Notify + log does both." = "„Jen zaznamenat“ ukládá potichu. „Jen upozornit“ dá vědět, ale nic neuloží. „Upozornit a zaznamenat“ dělá obojí.";
 "Presence" = "Stav online";
 "Read your message" = "Přečtení tvé zprávy";
 "Started typing" = "Začátek psaní";
@@ -1400,7 +1400,7 @@
 "Photos & videos" = "Fotky a videa";
 "People" = "Lidé";
 "People (%lu)" = "Lidé (%lu)";
-"Chat list" = "Seznam chatů";
+"Chat list" = "Vlastní seznam chatů";
 "Confirmation dialog before clearing preserved messages" = "Než se zachované zprávy vymažou, zeptá se";
 "Copies note text directly on long press without opening the menu" = "Podržením rovnou zkopíruje text poznámky, bez otevření nabídky";
 "Copy text on hold" = "Kopírovat text podržením";
@@ -1411,7 +1411,7 @@
 "Allow screenshots" = "Povolit snímky obrazovky";
 "Lets you screenshot and record disappearing media" = "U mizejících médií půjde pořídit snímek i záznam obrazovky";
 "Download voice messages" = "Stahovat hlasovky";
-"Enable chat list" = "Zapnout seznam chatů";
+"Enable chat list" = "Zapnout vlastní seznam chatů";
 "Enable note theming" = "Zapnout motivy poznámek";
 "Enables the notes theme picker" = "Zapne výběr motivu poznámek";
 "Files" = "Soubory";
@@ -1482,7 +1482,7 @@
 "Browse, filter and search recorded messages" = "Procházej, filtruj a hledej v zaznamenaných zprávách";
 "Captures unsent messages with their text or media" = "Zachytí zrušené zprávy včetně textu a médií";
 "Clear deleted-message log?" = "Vymazat záznam smazaných zpráv?";
-"Clear from this user" = "Vymazat od tohoto uživatele";
+"Clear from this user" = "Vymazat záznam tohoto uživatele";
 "Clear log" = "Vymazat záznam";
 "Clear log for this account" = "Vymazat záznam tohoto účtu";
 "Clear log for this user?" = "Vymazat záznam tohoto uživatele?";
@@ -1529,7 +1529,7 @@
 "Group chat" = "Skupinový chat";
 "%lu people · %lu deleted" = "Lidí: %lu · smazaných: %lu";
 "When someone unsends a message, it will appear here grouped by chat." = "Když někdo zruší odeslání zprávy, uvidíš ji tady podle chatů.";
-"Clear this chat" = "Vymazat tento chat";
+"Clear this chat" = "Vymazat záznam tohoto chatu";
 "Clear log for this chat?" = "Vymazat záznam tohoto chatu?";
 "Removes every preserved deleted message from this group chat." = "Odstraní všechny zachované smazané zprávy z tohoto skupinového chatu.";
 "Reaction removed" = "Reakce odebrána";
@@ -1610,7 +1610,7 @@
 "In the chat header, or in the + menu" = "V záhlaví chatu, nebo v nabídce +";
 "How the actions look inside the + menu" = "Jak vypadají akce v nabídce +";
 "Tap marks messages as seen, hold for every action" = "Klepnutím označí zprávy jako přečtené, podržením ukáže všechny akce";
-"Chat list button" = "Tlačítko seznamu chatů";
+"Chat list button" = "Tlačítko vlastního seznamu chatů";
 "Adds or removes the chat from your chat list in one tap" = "Jedním klepnutím přidá chat na tvůj seznam, nebo ho odebere";
 "Disappearing media views button" = "Tlačítko zhlédnutí mizejících médií";
 "Shown when the seen button is hidden" = "Zobrazí se, když je tlačítko přečtení skryté";
@@ -1646,7 +1646,7 @@
 "Threads" = "Konverzace";
 "Activity status toggle" = "Přepínač stavu aktivity";
 "Activity status" = "Stav aktivity";
-"Off for 1 hour" = "Vypnuto na 1 hodinu";
+"Off for 1 hour" = "Vypnout na 1 hodinu";
 "Adds a dot to the inbox header. Tap to turn your activity status on or off, hold to turn it off for a while" = "Do záhlaví seznamu chatů přidá tečku. Klepnutím stav aktivity zapneš nebo vypneš, podržením ho vypneš na nějakou dobu";
 "Activity status on" = "Stav aktivity zapnutý";
 "Activity status off" = "Stav aktivity vypnutý";
@@ -1679,7 +1679,7 @@
 "Keep deleted messages off for chats in the list" = "U chatů na seznamu nezachovávat smazané zprávy";
 "Keep deleted messages off for chats not in the list" = "U chatů mimo seznam nezachovávat smazané zprávy";
 "Forces Instagram to keep running in the background so it can capture disappearing media that someone unsends while you're not in the app.\n\nMainly useful for view-once media; normal photos and videos are usually still recoverable without it. ⚠️ May significantly drain your battery, and can't capture anything if you force-quit Instagram from the app switcher.\n\nEnable it?" = "Instagram poběží na pozadí, aby zachytil mizející média, u kterých někdo zruší odeslání, zatímco nejsi v aplikaci.\n\nHodí se hlavně pro jednorázová média, běžné fotky a videa jdou většinou obnovit i bez toho. ⚠️ Může výrazně vybíjet baterii a nic nezachytí, když Instagram ukončíš v přepínači aplikací.\n\nZapnout?";
-"Adds Send file to the plus menu in DMs. Instagram may limit which file types go through" = "Do nabídky plus ve zprávách přidá Poslat soubor. Instagram může některé typy souborů odmítnout";
+"Adds Send file to the plus menu in DMs. Instagram may limit which file types go through" = "Do nabídky plus ve zprávách přidá „Poslat soubor“. Instagram může některé typy souborů odmítnout";
 "Keep running to catch unsends" = "Běžet na pozadí kvůli zrušeným zprávám";
 "Copy text, expand and save note GIFs and music" = "Kopírování textu, zvětšení a ukládání GIFů a hudby z poznámek";
 "Wallpapers, bubble colors and message bar looks" = "Tapety, barvy bublin a vzhled pole pro zprávu";
@@ -1720,7 +1720,7 @@
 "Set Typing status in Messages" = "Ukazatel psaní nastavíš ve Zprávách";
 "Same as read receipts" = "Stejně jako potvrzení o přečtení";
 "Read receipts list" = "Seznam pro potvrzení o přečtení";
-"Hide typing in" = "Skrýt psaní v";
+"Hide typing in" = "Kde skrýt psaní";
 "Hide in selected chats" = "Skrýt ve vybraných chatech";
 "Hide from everyone" = "Skrýt přede všemi";
 "Chats here still see you typing" = "Tyto chaty dál uvidí, že píšeš";
@@ -1728,9 +1728,9 @@
 "Also changes read receipts" = "Změní i potvrzení o přečtení";
 "Add a chat to hide your typing there." = "Přidej chat, ve kterém nemá být vidět, že píšeš.";
 "Typing is hidden in every chat" = "Psaní je skryté ve všech chatech";
-"Turn on Manually mark messages as seen in Read receipts" = "V Potvrzení o přečtení zapni Označovat zprávy jako přečtené ručně";
-"Turn on Enable chat list in Read receipts" = "V Potvrzení o přečtení zapni Zapnout seznam chatů";
-"Show typing in" = "Zobrazovat psaní v";
+"Turn on Manually mark messages as seen in Read receipts" = "V Potvrzení o přečtení zapni „Označovat zprávy jako přečtené ručně“";
+"Turn on Enable chat list in Read receipts" = "V Potvrzení o přečtení zapni vlastní seznam chatů";
+"Show typing in" = "Kde zobrazovat psaní";
 "Messages, voice notes and media you send" = "Zprávy, hlasovky a média, která pošleš";
 "Hide typing" = "Skrýt psaní";
 "Auto mark seen on reply" = "Po odpovědi automaticky označit jako přečtené";
@@ -1757,7 +1757,7 @@
 "Preparing audio…" = "Zvuk se připravuje…";
 "Effect" = "Efekt";
 "Strength" = "Síla";
-"Keep pitch" = "Zachovat výšku hlasu";
+"Keep pitch" = "Zachovat výšku tónu";
 "Semitones. Lower sounds deeper, higher sounds younger." = "Půltóny. Nižší hodnota zní hlouběji, vyšší mladší.";
 "Above 100% boosts quiet audio. Peaks are kept from clipping." = "Nad 100 % zesílí tichý zvuk. Špičky se nepřebudí.";
 "Tap to record" = "Klepnutím nahraješ";
@@ -1783,7 +1783,7 @@
 "Links to photos, videos and voice. They expire after a while" = "Odkazy na fotky, videa a hlasovky. Po čase přestanou platit";
 "Media links" = "Odkazy na média";
 "No exported chats" = "Žádné exportované chaty";
-"No messages match" = "Žádné zprávy neodpovídají";
+"No messages match" = "Žádné odpovídající zprávy";
 "Replies" = "Odpovědi";
 "Search chats" = "Hledat v chatech";
 "Save a chat as text, HTML, PDF and more from the + button" = "Tlačítkem + ulož chat jako text, HTML, PDF a další";
@@ -1796,7 +1796,7 @@
 "Plain text that opens anywhere" = "Prostý text, který otevřeš kdekoli";
 "Ready to print or send" = "Připravené k tisku nebo odeslání";
 "The newest %@ messages" = "Nejnovějších %@ zpráv";
-"Turn it on to get Export chat in the + menu of every chat." = "Zapni ho a v nabídce + každého chatu bude Exportovat chat.";
+"Turn it on to get Export chat in the + menu of every chat." = "Zapni ho a v nabídce + každého chatu bude „Exportovat chat“.";
 "Turn someone off to leave out their messages. Replies to them still show what they said." = "Koho vypneš, toho zprávy se vynechají. Odpovědi na ně ale pořád ukážou, co říkal(a).";
 "You can leave the chat or Instagram while it runs. If you swipe Instagram away, it starts again the next time you open it." = "Zatímco export běží, můžeš chat i Instagram opustit. Když Instagram ukončíš, export začne znovu, až ho příště otevřeš.";
 "You can leave the chat while it runs. Turn this on to keep going outside Instagram. If you swipe Instagram away, it starts again the next time you open it." = "Zatímco export běží, můžeš chat opustit. Po zapnutí poběží i mimo Instagram. Když Instagram ukončíš, export začne znovu, až ho příště otevřeš.";
@@ -1834,7 +1834,7 @@
 
 "%@ (%lu)" = "%@ (%lu)";
 "Camera" = "Fotoaparát";
-"Viewer" = "Prohlížeč";
+"Viewer" = "Prohlížení";
 "Saving" = "Ukládání";
 "Adds a button next to the action button that turns the switching confirmation on or off on the spot" = "Vedle tlačítka akcí přidá tlačítko, kterým potvrzování přechodu hned zapneš nebo vypneš";
 "Switching confirmation on" = "Potvrzování přechodu zapnuto";
@@ -1878,15 +1878,15 @@
 "Instant sent" = "Instant odeslán";
 "Couldn't send instant" = "Instant se nepodařilo odeslat";
 "Gallery button" = "Tlačítko galerie";
-"Camera puts it in the viewfinder to take as usual. Full quality posts it right away, skipping the camera" = "Fotoaparát ji dá do hledáčku a vyfotíš ji jako obvykle. Plná kvalita ji pošle rovnou, bez fotoaparátu";
+"Camera puts it in the viewfinder to take as usual. Full quality posts it right away, skipping the camera" = "„Fotoaparát“ ji dá do hledáčku a vyfotíš ji jako obvykle. „Plná kvalita“ ji pošle rovnou, bez fotoaparátu";
 "Posts right away, skipping the camera" = "Pošle rovnou, bez fotoaparátu";
 "Pick a photo or video" = "Vyber fotku nebo video";
 "Full quality" = "Plná kvalita";
-"Pick from" = "Vybrat z";
+"Pick from" = "Odkud vybrat";
 "Take it with the shutter as usual" = "Vyfotíš spouští jako obvykle";
 "RyukGram gallery" = "Galerie RyukGramu";
 "Photos library" = "Knihovna Fotek";
-"Share with" = "Sdílet s";
+"Share with" = "S kým sdílet";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                NAVIGATION                                //
@@ -1919,8 +1919,8 @@
 "Shortcuts" = "Zkratky";
 "Shortcut links" = "Odkazy pro Zkratky";
 "Run RyukGram actions from the Shortcuts app" = "Spouštěj akce RyukGramu z aplikace Zkratky";
-"Turn on %@?" = "Zapnout %@?";
-"Turn off %@?" = "Vypnout %@?";
+"Turn on %@?" = "Zapnout „%@“?";
+"Turn off %@?" = "Vypnout „%@“?";
 "A shortcut link asked to change this setting." = "O změnu tohoto nastavení požádal odkaz ze Zkratek.";
 "Copy shortcut link" = "Kopírovat odkaz pro Zkratky";
 "Toggles this setting from Shortcuts" = "Přepíná toto nastavení ze Zkratek";
@@ -2030,9 +2030,9 @@
 "Shows an alert before tapping to switch to the next/previous Instant" = "Před přechodem na další nebo předchozí instant se zeptá";
 "Never followed you back" = "Nikdy tě nezačal(a) sledovat zpátky";
 "Follow again" = "Sledovat znovu";
-"You unfollowed them %lu times for not following back, last on %@. Follow again?" = "Kolikrát už skončilo sledování kvůli tomu, že tě nesleduje zpátky: %lu, naposledy %@. Sledovat znovu?";
+"You unfollowed them %lu times for not following back, last on %@. Follow again?" = "Už jsi je přestal(a) sledovat %lu×, protože tě nesledují zpátky, naposledy %@. Sledovat znovu?";
 "You unfollowed them on %@ because they didn't follow you back. Follow again?" = "Dne %@ jsi je přestal(a) sledovat, protože tě nesledují zpátky. Sledovat znovu?";
-"Switching button" = "Tlačítko přechodu";
+"Switching button" = "Tlačítko potvrzování přechodu";
 "Switching" = "Přechod";
 "Capture" = "Focení";
 "Liking post" = "Lajk u příspěvku";
@@ -2060,7 +2060,7 @@
 "Timer" = "Časovač";
 "If you scroll away" = "Když odscrolluješ";
 "Or leave the screen before the timer ends" = "Nebo když odejdeš z obrazovky, než časovač doběhne";
-"Send now" = "Odeslat hned";
+"Send now" = "Provést hned";
 "How to confirm" = "Způsob potvrzení";
 "Undo toast" = "Vyskakovací zpráva pro vrácení akce";
 "Feed refresh" = "Obnovení hlavní stránky";
@@ -2068,7 +2068,7 @@
 "Shows an alert before it goes through" = "Než se akce provede, zeptá se";
 "Goes through after a countdown you can undo" = "Provede se po odpočtu, během kterého ji můžeš vrátit";
 "Tap an action below to give it its own style or timer." = "Klepni na akci níže a nastav jí vlastní způsob nebo časovač.";
-"Tap toast to send" = "Odeslat klepnutím na vyskakovací zprávu";
+"Tap toast to send" = "Provést klepnutím na vyskakovací zprávu";
 "Hold the toast to pause it. Tap or swipe it away to send now. Likes and follows show on Instagram once they go through." = "Podržením vyskakovací zprávu pozastavíš. Klepnutím nebo odsunutím akci provedeš hned. Lajky a sledování se na Instagramu objeví, až se provedou.";
 "Undo · %ds" = "Vrátit · %d s";
 "Undo options" = "Možnosti vrácení";
@@ -2108,7 +2108,7 @@
 "Chat locked" = "Chat zamčen";
 "Chat unlocked" = "Chat odemčen";
 "Choose a code you'll remember." = "Zvol kód, který si zapamatuješ.";
-"Choose how long this section stays unlocked while idle. Never keeps it unlocked until Instagram closes or goes to background." = "Zvol, jak dlouho tahle část zůstane při nečinnosti odemčená. Nikdy ji nechá odemčenou, dokud se Instagram nezavře nebo nepřejde na pozadí.";
+"Choose how long this section stays unlocked while idle. Never keeps it unlocked until Instagram closes or goes to background." = "Zvol, jak dlouho tahle část zůstane při nečinnosti odemčená. „Nikdy“ ji nechá odemčenou, dokud se Instagram nezavře nebo nepřejde na pozadí.";
 "Confirm current passcode" = "Potvrď současný kód";
 "Confirm passcode" = "Potvrď kód";
 "Could not save passcode" = "Kód se nepodařilo uložit";
@@ -2137,7 +2137,7 @@
 "Hold name to reveal" = "Zobrazit podržením jména";
 "Manage chats" = "Spravovat chaty";
 "Reveal" = "Zobrazit";
-"Also hide from" = "Skrýt i v";
+"Also hide from" = "Kde ještě skrýt";
 "Unread badge" = "Počet nepřečtených";
 "DM search" = "Hledání ve zprávách";
 "When leaving the app" = "Při odchodu z aplikace";
@@ -2160,14 +2160,14 @@
 "Lock" = "Zamknout";
 "Lock chat" = "Zamknout chat";
 "Lock every time" = "Zamykat pokaždé";
-"Lock every time overrides idle timeout. Don't share unlock keeps this target separate." = "Zamykat pokaždé má přednost před limitem nečinnosti. Nesdílet odemčení nechá tuhle část samostatnou.";
+"Lock every time overrides idle timeout. Don't share unlock keeps this target separate." = "„Zamykat pokaždé“ má přednost před limitem nečinnosti. „Nesdílet odemčení“ nechá tuhle část samostatnou.";
 "Lock targets" = "Co zamykat";
-"Lock the tweak" = "Zamkni RyukGram";
+"Lock the tweak" = "Zamknout RyukGram";
 "Lock this chat" = "Zamknout tento chat";
 "Lock with passcode" = "Zamknout kódem";
 "Locked chats" = "Zamčené chaty";
 "Long-press a chat to lock it individually" = "Podržením chatu ho zamkneš samostatně";
-"Long-press a DM thread → Hide chat to add it here. Hidden chats are filtered out of the inbox until you remove them from this list." = "Podrž chat → Skrýt chat a přidáš ho sem. Skryté chaty se v seznamu chatů neukážou, dokud je odsud neodebereš.";
+"Long-press a DM thread → Hide chat to add it here. Hidden chats are filtered out of the inbox until you remove them from this list." = "Podrž chat → „Skrýt chat“ a přidáš ho sem. Skryté chaty se v seznamu chatů neukážou, dokud je odsud neodebereš.";
 "Long-press a DM to add" = "Přidáš podržením chatu";
 "Long-press the account name atop the DM inbox to show or hide your hidden chats" = "Podržením názvu účtu nahoře v seznamu chatů zobrazíš nebo schováš skryté chaty";
 "Longest idle window" = "Nejdelší doba nečinnosti";
@@ -2241,7 +2241,7 @@
 "Ends" = "Konec";
 "Ghost mode" = "Ghost mode";
 "Ghost mode is over" = "Ghost mode skončil";
-"Run ghost mode for" = "Zapnout Ghost mode na";
+"Run ghost mode for" = "Jak dlouho má Ghost mode běžet";
 "Ghost mode covers everyone, even your exceptions" = "Ghost mode platí pro všechny, i pro tvoje výjimky";
 "On, except people in your list" = "Zapnuto, kromě lidí na tvém seznamu";
 "While it's on" = "Když je zapnutý";
@@ -2264,7 +2264,7 @@
 "Show hidden in search" = "Zobrazení skrytých ve vyhledávání";
 "Prompt before holding the search icon shows hidden people" = "Zeptá se, než podržení ikony hledání ukáže skryté lidi";
 "Discreet" = "Diskrétní";
-"Discreet hides the name and text. Off mutes them until you unhide." = "Diskrétní skryje jméno a text. Vypnuto je ztlumí, dokud skrytí nezrušíš.";
+"Discreet hides the name and text. Off mutes them until you unhide." = "„Diskrétní“ skryje jméno a text. „Vypnuto“ je ztlumí, dokud skrytí nezrušíš.";
 "Prompt before hidden chats show, or open from a profile, link or notification" = "Zeptá se, než se skryté chaty zobrazí nebo otevřou z profilu, odkazu či oznámení";
 "RyukGram alerts" = "Upozornění RyukGramu";
 "No typing, online, read, view-once or unsend alerts about hidden chats" = "U skrytých chatů žádná upozornění na psaní, online stav, přečtení, jednorázová média ani zrušené zprávy";
@@ -2311,10 +2311,10 @@
 "Backup exported" = "Záloha exportována";
 "Feature lab changes" = "Změny v Laboratoři funkcí";
 "Backup failed" = "Zálohování se nezdařilo";
-"Turn on Apply my changes in Feature lab to use them" = "Aby se použily, zapni v Laboratoři funkcí Použít moje změny";
-"People in popup" = "Lidí v okně";
+"Turn on Apply my changes in Feature lab to use them" = "Aby se použily, zapni v Laboratoři funkcí „Použít moje změny“";
+"People in popup" = "Počet lidí v okně";
 "Hold the share button on a post to send it in one move. 4 uses Instagram's popup; 6 or 8 open a larger one that sends the same way." = "Podrž tlačítko sdílení u příspěvku a pošli ho jedním tahem. U 4 se použije okno Instagramu, u 6 nebo 8 se otevře větší, které posílá stejně.";
-"Always show fills the first spots, in order." = "Vždy zobrazit zaplní první místa v daném pořadí.";
+"Always show fills the first spots, in order." = "„Vždy zobrazit“ zaplní první místa v daném pořadí.";
 "Only the first %lu fit. Tap Select to reorder." = "Vejde se jen prvních %lu. Pořadí změníš klepnutím na Vybrat.";
 "Everything RyukGram saves will sit in plain files that any app or person with file access can read, including chats, logs and media. Only do this if you know why you need it. It applies on the next launch, and backups restore either way." = "Všechno, co RyukGram uloží, bude v obyčejných souborech, které si přečte každá aplikace nebo člověk s přístupem k souborům, včetně chatů, záznamů a médií. Udělej to, jen když víš, proč to potřebuješ. Projeví se při dalším spuštění a zálohy půjdou obnovit tak i tak.";
 "Repeat" = "Opakování";
@@ -2356,8 +2356,8 @@
 "Replace" = "Nahradit";
 "Add the backup's data to what's already here" = "Přidá data ze zálohy k tomu, co tu už je";
 "Clear existing data, then apply the backup" = "Vymaže dosavadní data a pak použije zálohu";
-"Merge keeps what's on this device and adds the backup's data. Duplicates are combined, including the gallery." = "Sloučit nechá, co je v zařízení, a přidá data ze zálohy. Duplicity se spojí, i v galerii.";
-"Replace clears existing data for each ticked item, then applies the backup." = "Nahradit u každé zaškrtnuté položky vymaže dosavadní data a pak použije zálohu.";
+"Merge keeps what's on this device and adds the backup's data. Duplicates are combined, including the gallery." = "„Sloučit“ nechá, co je v zařízení, a přidá data ze zálohy. Duplicity se spojí, i v galerii.";
+"Replace clears existing data for each ticked item, then applies the backup." = "„Nahradit“ u každé zaškrtnuté položky vymaže dosavadní data a pak použije zálohu.";
 "The backup will be merged into your existing data. Nothing is deleted and duplicates are combined. A restart may be needed for everything to take effect." = "Záloha se sloučí s tvými dosavadními daty. Nic se nesmaže a duplicity se spojí. Aby se všechno projevilo, může být potřeba restart.";
 "Hidden & locked chats" = "Skryté a zamčené chaty";
 "Import" = "Importovat";
@@ -2401,7 +2401,7 @@
 "Reset data" = "Resetovat data";
 "Tap a profile to edit it or switch to it. Changes save to the one in use." = "Klepnutím na profil ho upravíš nebo na něj přepneš. Změny se ukládají do toho, který se používá.";
 "Use this profile" = "Použít tento profil";
-"Show data from" = "Zobrazit data z";
+"Show data from" = "Čí data zobrazit";
 "The signed-in account couldn't be detected when this was saved" = "Při ukládání se nepodařilo zjistit přihlášený účet";
 "Show in each screen's menu" = "Zobrazit v nabídce každé obrazovky";
 "Viewing %@'s data" = "Zobrazují se data účtu %@";
@@ -2434,7 +2434,7 @@
 "Saved as %@" = "Uloženo jako %@";
 "Saved as a profile. Your current settings stay as they are." = "Uloženo jako profil. Tvoje současné nastavení zůstává, jak je.";
 "Saves your current settings and switches to it." = "Uloží současné nastavení a přepne na něj.";
-"Settings go to" = "Nastavení se ukládá do";
+"Settings go to" = "Kam se ukládá nastavení";
 "Show on settings home" = "Zobrazit na úvodní stránce nastavení";
 "Switch to %@?" = "Přepnout na %@?";
 "Switch to a linked account and this profile comes with it." = "Když přepneš na přiřazený účet, přepne se i tento profil.";
@@ -2489,11 +2489,11 @@
 "Runs when Instagram opens and a backup is due. Backups on this iPhone are in Files under On My iPhone › Instagram › RyukGram Backups." = "Spustí se, když Instagram otevřeš a je čas na zálohu. Zálohy v tomhle iPhonu najdeš v Souborech v části V mém iPhonu › Instagram › RyukGram Backups.";
 "Tap to cancel" = "Klepnutím zrušíš";
 "This iPhone" = "Tento iPhone";
-"To upload on a schedule, pick Google Drive under Automatic backups › Save to." = "Chceš-li nahrávat podle rozvrhu, vyber Disk Google v Automatické zálohy › Ukládat do.";
+"To upload on a schedule, pick Google Drive under Automatic backups › Save to." = "Chceš-li nahrávat podle rozvrhu, vyber Disk Google v „Automatické zálohy“ › „Ukládat do“.";
 "Version in file name" = "Verze v názvu souboru";
 "Preparing %d%%" = "Připravuje se: %d %%";
 "Uploading %d%%" = "Nahrává se: %d %%";
-"Cancel backup?" = "Zrušit zálohu?";
+"Cancel backup?" = "Zrušit zálohování?";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 ADVANCED                                 //
@@ -2502,7 +2502,7 @@
 
 "1000 a day" = "1000 denně";
 "2000 a day" = "2000 denně";
-"Keep replies for" = "Uchovávat odpovědi po dobu";
+"Keep replies for" = "Jak dlouho uchovávat odpovědi Instagramu";
 "Story viewers" = "Diváci příběhů";
 "15,000 accounts a day" = "15 000 účtů denně";
 "30,000 accounts a day" = "30 000 účtů denně";
@@ -2615,7 +2615,7 @@
 "Reuse recent replies instead of asking again" = "Použije nedávné odpovědi, místo aby se ptal znovu";
 "This hour. Resets on the hour." = "Tato hodina. Vynuluje se s novou hodinou.";
 "Today. Follows, unfollows, likes and removals." = "Dnes. Sledování, zrušená sledování, lajky a odebrání.";
-"Use cache for" = "Použít mezipaměť pro";
+"Use cache for" = "Kde použít mezipaměť";
 "%@ · paused %ld min" = "%@ · pauza %ld min";
 "%ld requests today" = "Požadavků dnes: %ld";
 "Action blocked" = "Akce zablokována";
@@ -2674,12 +2674,12 @@
 "Other changes" = "Ostatní změny";
 "Changes wait at the top of Settings" = "Změny čekají nahoře v Nastavení";
 "Don't ask again" = "Příště se neptat";
-"%@ applies after a restart." = "%@ se projeví po restartu.";
+"%@ applies after a restart." = "„%@“ se projeví po restartu.";
 "Off lists changes that need a restart at the top of Settings" = "Po vypnutí se změny, které potřebují restart, zobrazí nahoře v Nastavení";
 "Ask before restarting" = "Před restartem se zeptat";
 "%ld days left" = "Zbývá dní: %ld";
 "Background App Refresh" = "Aktualizace na pozadí";
-"Badges and sync wait until you open the app. Turn on Background App Refresh and turn off Low Power Mode." = "Odznaky a synchronizace počkají, až aplikaci otevřeš. Zapni Aktualizace na pozadí a vypni Režim nízké spotřeby.";
+"Badges and sync wait until you open the app. Turn on Background App Refresh and turn off Low Power Mode." = "Odznaky a synchronizace počkají, až aplikaci otevřeš. Zapni „Aktualizace na pozadí“ a vypni „Režim nízké spotřeby“.";
 "Can't save (%d)" = "Nejde uložit (%d)";
 "Expired" = "Vypršel";
 "Keychain" = "Klíčenka";
@@ -2840,7 +2840,7 @@
 "Import overrides" = "Importovat přepsané hodnoty";
 "Nothing to export" = "Není co exportovat";
 "%lu applied · %lu skipped" = "Použito: %lu · přeskočeno: %lu";
-"This file holds %lu entry(s). Merge keeps what you already changed, replace clears your current overrides first." = "Počet položek v souboru: %lu. Sloučit nechá tvoje dosavadní změny, nahradit je nejdřív vymaže.";
+"This file holds %lu entry(s). Merge keeps what you already changed, replace clears your current overrides first." = "Počet položek v souboru: %lu. „Sloučit“ nechá tvoje dosavadní změny, „Nahradit“ je nejdřív vymaže.";
 "Clear all notes" = "Vymazat všechny poznámky";
 "%lu note(s)" = "Poznámek: %lu";
 "%lu override(s) disabled after repeated launch crashes. Values kept." = "Přepsané hodnoty vypnuté po opakovaných pádech při spuštění: %lu. Hodnoty zůstaly uložené.";
@@ -2897,7 +2897,7 @@
 "Instagram's value" = "Hodnota Instagramu";
 "Forced off" = "Vynuceně vypnuto";
 "When turned off" = "Po vypnutí";
-"Add from the browser" = "Přidat z prohlížeče";
+"Add from the browser" = "Přidat ze seznamu přepínačů";
 "Export presets" = "Exportovat předvolby";
 "Import presets" = "Importovat předvolby";
 "Add to %@" = "Přidat do %@";
@@ -2905,7 +2905,7 @@
 "Tap a value to open it. Swipe to remove it." = "Klepnutím hodnotu otevřeš. Přejetím ji odebereš.";
 "Turning it off gives every value back to Instagram." = "Po vypnutí se všechny hodnoty vrátí Instagramu.";
 "Turning it off sets its switches to off. Other values go back to Instagram's." = "Po vypnutí se její přepínače nastaví na vypnuto. Ostatní hodnoty se vrátí Instagramu.";
-"You can also hold any changed value or config in the browser to add it to a preset." = "Do předvolby můžeš přidat i podržením kterékoli změněné hodnoty nebo konfigurace v prohlížeči.";
+"You can also hold any changed value or config in the browser to add it to a preset." = "Do předvolby můžeš přidat i podržením kterékoli změněné hodnoty nebo konfigurace v seznamu přepínačů.";
 "Search saves" = "Hledat v uložených";
 "Search bar in Saved and inside collections" = "Vyhledávací pole v Uložených a v kolekcích";
 "New Saved design" = "Nová podoba Uložených";
@@ -3115,13 +3115,13 @@
 "A message was unsent" = "Někdo zrušil odeslání zprávy";
 "A message in %@ was unsent" = "V chatu %@ někdo zrušil odeslání zprávy";
 "Add" = "Přidat";
-"Add to block list" = "Přidat na seznam blokovaných";
-"Added to block list" = "Přidáno na seznam blokovaných";
+"Add to block list" = "Blokovat potvrzení";
+"Added to block list" = "Potvrzení se blokují";
 "Added to exclude list" = "Přidáno na seznam výjimek";
 "Audio not loaded yet. Play the message first and try again." = "Zvuk ještě není načtený. Nejdřív zprávu přehraj a zkus to znovu.";
 "Audio sent" = "Zvuk odeslán";
 "Audio URL not available" = "URL zvuku není dostupná";
-"Blocked" = "Zablokováno";
+"Blocked" = "Potvrzení se blokují";
 "Cancel" = "Zrušit";
 "Clear preserved messages?" = "Vymazat zachované zprávy?";
 "Converting…" = "Převádí se…";
@@ -3137,8 +3137,8 @@
 "Enable read receipts" = "Zapnout potvrzení o přečtení";
 "Error: %@" = "Chyba: %@";
 "Exclude chat" = "Přidat chat do výjimek";
-"Exclude from seen" = "Přidat do výjimek z přečtení";
-"Exclude story seen" = "Přidat do výjimek ze zhlédnutí";
+"Exclude from seen" = "Přidat do výjimek";
+"Exclude story seen" = "Přidat do výjimek";
 "Excluded" = "Ve výjimkách";
 "Extracting audio…" = "Získává se zvuk…";
 "Follow" = "Sledovat";
@@ -3150,7 +3150,7 @@
 "Mark as viewed" = "Označit jako zhlédnuté";
 "Marking as viewed advances to the next stacked media instead of closing" = "Označení jako zhlédnuté přejde na další médium v pořadí, místo aby prohlížeč zavřelo";
 "Mark messages as seen" = "Označit zprávy jako přečtené";
-"Mark seen" = "Označit jako přečtené";
+"Mark seen" = "Označit jako zhlédnuté";
 "Mark all (%ld)" = "Označit vše (%ld)";
 "Mark up to here (%ld)" = "Označit až sem (%ld)";
 "Marked as viewed" = "Označeno jako zhlédnuté";
@@ -3175,7 +3175,7 @@
 "Refreshing the DMs tab will clear %lu preserved unsent message. This cannot be undone." = "Obnovením seznamu zpráv vymažeš zachované zrušené zprávy, celkem %lu. Nejde to vrátit.";
 "Refreshing the DMs tab will clear %lu preserved unsent messages. This cannot be undone." = "Obnovením seznamu zpráv vymažeš zachované zrušené zprávy, celkem %lu. Nejde to vrátit.";
 "Remove" = "Odebrat";
-"Remove from block list" = "Odebrat ze seznamu blokovaných";
+"Remove from block list" = "Přestat blokovat potvrzení";
 "Remove from exclude list" = "Odebrat ze seznamu výjimek";
 "Removed" = "Odebráno";
 "Removed from list" = "Odebráno ze seznamu";
@@ -3190,13 +3190,13 @@
 "This file" = "Tento soubor";
 "Total: %@" = "Celkem: %@";
 "Un-exclude chat" = "Odebrat chat z výjimek";
-"Un-exclude story seen" = "Odebrat z výjimek ze zhlédnutí";
+"Un-exclude story seen" = "Odebrat z výjimek";
 "Un-excluded" = "Odebráno z výjimek";
-"Unblocked" = "Odblokováno";
+"Unblocked" = "Potvrzení se už neblokují";
 "Views blocked" = "Zhlédnutí se blokují";
 "Unmute story audio" = "Zapnout zvuk příběhu";
 "Unsent" = "Odeslání zrušeno";
-"Upload audio" = "Nahrát zvuk";
+"Upload audio" = "Poslat vlastní zvuk";
 "VC not found" = "VC nenalezen";
 "Views will be reported" = "Zhlédnutí se budou hlásit";
 "The video took too long to load." = "Načítání videa trvalo příliš dlouho.";
@@ -3288,7 +3288,7 @@
 "Bubbles only" = "Jen bubliny";
 "Bubbles" = "Bubliny";
 "Blush" = "Ruměnec";
-"Auto keeps text readable on the bubble color." = "Automaticky udrží text na barvě bubliny čitelný.";
+"Auto keeps text readable on the bubble color." = "„Automaticky“ udrží text na barvě bubliny čitelný.";
 "At set times" = "V nastavených časech";
 "All chats" = "Všechny chaty";
 "Alex" = "Alex";
@@ -3376,7 +3376,7 @@
 "Copy bio" = "Kopírovat bio";
 "Copy name" = "Kopírovat jméno";
 "Could not find cover image" = "Obal se nepodařilo najít";
-"Current: %@" = "Současně: %@";
+"Current: %@" = "Aktuálně: %@";
 "Dark" = "Tmavý";
 "Disable" = "Vypnout";
 "Download GIF" = "Stáhnout GIF";
@@ -3404,7 +3404,7 @@
 "Custom fonts" = "Vlastní písma";
 "Everywhere" = "Všude";
 "Per surface" = "Podle místa";
-"Per surface gives Instagram and RyukGram their own font." = "Podle místa dá Instagramu a RyukGramu každému jeho písmo.";
+"Per surface gives Instagram and RyukGram their own font." = "„Podle místa“ dá Instagramu a RyukGramu každému jeho písmo.";
 "App, emoji and text tool fonts" = "Písma aplikace, emoji a nástroje Text";
 "My fonts" = "Moje písma";
 "Device fonts" = "Písma zařízení";
@@ -3439,7 +3439,7 @@
 "Per-tab colors need iOS 17 or later." = "Barvy pro jednotlivé panely vyžadují iOS 17 nebo novější.";
 "Whole app" = "Celá aplikace";
 "Profile colors" = "Barvy profilu";
-"Match page follows your colors and profile colors. Works on classic, liquid glass and native tab bars." = "Podle stránky se řídí tvými barvami a barvami profilu. Funguje u klasické, Liquid Glass i systémové lišty panelů.";
+"Match page follows your colors and profile colors. Works on classic, liquid glass and native tab bars." = "„Podle stránky“ se řídí tvými barvami a barvami profilu. Funguje u klasické, Liquid Glass i systémové lišty panelů.";
 "Tap to try the keyboard" = "Klepnutím vyzkoušíš klávesnici";
 "Applies instantly. OLED only shows in dark appearance." = "Projeví se hned. OLED je vidět jen v tmavém vzhledu.";
 "Black chats" = "Černé chaty";
@@ -3541,7 +3541,7 @@
 "Categories" = "Kategorie";
 "Checks" = "Kontroly";
 "Clear visited profiles" = "Vymazat navštívené profily";
-"Compare next scan against" = "Další sken porovnat s";
+"Compare next scan against" = "S čím porovnat další sken";
 "Comparing against %@" = "Porovnává se s: %@";
 "Your trend appears after the next scan" = "Vývoj uvidíš po dalším skenu";
 "Since saved snapshot" = "Od uloženého snímku";
@@ -3582,7 +3582,7 @@
 "Add accounts to track their changes" = "Přidej účty a hlídej jejich změny";
 "Add to watchlist" = "Přidat mezi hlídané";
 "Added to watchlist" = "Přidáno mezi hlídané";
-"Alert on" = "Upozornit na";
+"Alert on" = "Na co upozornit";
 "Already on your watchlist" = "Už je mezi hlídanými";
 "Available again" = "Znovu dostupný";
 "Changes are still recorded while muted." = "I se ztlumením se změny dál zaznamenávají.";
@@ -3596,7 +3596,7 @@
 "Checking watchlist…" = "Hlídané účty se kontrolují…";
 "Clear all tracking data" = "Vymazat všechna data hlídání";
 "Clear change history" = "Vymazat historii změn";
-"Count threshold" = "Práh počtu";
+"Count threshold" = "Práh změny počtu";
 "Deactivated, deleted or blocked you" = "Deaktivovaný, smazaný, nebo tě zablokoval";
 "Delete %lu profiles?" = "Smazat profily (%lu)?";
 "Every %@" = "Každých %@";
@@ -3635,7 +3635,7 @@
 "Now verified" = "Teď ověřený";
 "On watchlist" = "Mezi hlídanými";
 "Only watchlist accounts are checked for changes, up to %ld. Opening one checks it for free. Scheduled checks run a few at a time while Instagram is open. Follow-back costs one extra request each." = "Změny se kontrolují jen u hlídaných účtů, nejvýš u %ld. Když některý otevřeš, zkontroluje se zdarma. Pravidelné kontroly běží po několika, dokud je Instagram otevřený. Sledování zpátky stojí u každého jeden požadavek navíc.";
-"Pick what to remove. Snapshots clears the scan diffs and every recorded snapshot. Tracking clears visited profiles, the watchlist, notes and change history." = "Vyber, co odstranit. Snímky vymažou rozdíly mezi skeny a všechny zaznamenané snímky. Hlídání vymaže navštívené profily, hlídané účty, poznámky a historii změn.";
+"Pick what to remove. Snapshots clears the scan diffs and every recorded snapshot. Tracking clears visited profiles, the watchlist, notes and change history." = "Vyber, co odstranit. „Snímky“ vymažou rozdíly mezi skeny a všechny zaznamenané snímky. „Hlídání“ vymaže navštívené profily, hlídané účty, poznámky a historii změn.";
 "Profile tracking" = "Hlídání profilů";
 "Recently changed" = "Nedávno změněné";
 "Record profiles you open" = "Zaznamenávat otevřené profily";
@@ -3645,7 +3645,7 @@
 "Viewed your stories in %ld days" = "Viděli tvoje příběhy za posledních %ld dní";
 "Viewed %ld of %ld" = "Zhlédnuto %ld z %ld";
 "Turn on viewer saving in Stories archive" = "Zapni ukládání diváků v Archivu příběhů";
-"Story window" = "Sledované období příběhů";
+"Story window" = "Období příběhů";
 "Story audience" = "Publikum příběhů";
 "No story views in %ld days" = "Žádné zhlédnutí příběhů za %ld dní";
 "No stories in the last %ld days" = "Za posledních %ld dní žádné příběhy";
@@ -3719,7 +3719,7 @@
 "Remove @%@ as a follower?" = "Odebrat @%@ ze sledujících?";
 "Remove follower" = "Odebrat sledujícího";
 "Removing… %lu / %lu" = "Odebírá se… %lu / %lu";
-"Recording" = "Nahrává se";
+"Recording" = "Zaznamenávání";
 "Request failed" = "Požadavek se nezdařil";
 "Reset analyzer data" = "Resetovat data analýzy";
 "Reset complete" = "Reset dokončen";
@@ -3803,13 +3803,13 @@
 "Contact" = "Kontakt";
 "Saved media" = "Uložená média";
 "Add account" = "Přidat účet";
-"New media from watchlist accounts is saved to the Gallery, starting with the last 24 hours. Turn off Include videos to save photos only. Each account can override these from its page." = "Nová média hlídaných účtů se ukládají do Galerie, počínaje posledními 24 hodinami. Vypni Zahrnout videa a budou se ukládat jen fotky. Každý účet to může mít na své stránce jinak.";
+"New media from watchlist accounts is saved to the Gallery, starting with the last 24 hours. Turn off Include videos to save photos only. Each account can override these from its page." = "Nová média hlídaných účtů se ukládají do Galerie, počínaje posledními 24 hodinami. Vypni „Zahrnout videa“ a budou se ukládat jen fotky. Každý účet to může mít na své stránce jinak.";
 "Deleted media" = "Smazaná média";
 "Personal" = "Osobní";
 "Business" = "Firemní";
 "Creator" = "Tvůrce";
 "See who came and went between any two saved scans." = "Podívej se, kdo přibyl a ubyl mezi dvěma uloženými skeny.";
-"Turn on Record snapshots and scan at least twice to compare." = "K porovnání zapni Zaznamenávat snímky a proveď aspoň dva skeny.";
+"Turn on Record snapshots and scan at least twice to compare." = "K porovnání zapni „Zaznamenávat snímky“ a proveď aspoň dva skeny.";
 "Comparing…" = "Porovnává se…";
 "Pick two scans" = "Vyber dva skeny";
 "Compare two scans" = "Porovnat dva skeny";
@@ -3824,7 +3824,7 @@
 "A new picture shows up here when they change it" = "Až si fotku změní, nová se objeví tady";
 "Pick what each scan checks. Turned off checks are skipped." = "Vyber, co má každý sken kontrolovat. Vypnuté kontroly se vynechají.";
 "Cards" = "Karty";
-"Follow-back rate" = "Podíl sledujících zpátky";
+"Follow-back rate" = "Sledují tě zpátky";
 "Per week" = "Za týden";
 "What changed" = "Co se změnilo";
 "Up to %ld at a time" = "Najednou nejvýš %ld";
@@ -3855,7 +3855,7 @@
 "Add custom domain" = "Přidat vlastní doménu";
 "Add user" = "Přidat uživatele";
 "Apply" = "Použít";
-"Apply to" = "Použít na";
+"Apply to" = "Kde použít";
 "Chats" = "Chaty";
 "Colored" = "Barevné";
 "Could not read file." = "Soubor se nepodařilo přečíst.";
@@ -3874,8 +3874,8 @@
 "Placeholders" = "Zástupné značky";
 "Placeholders are replaced with date parts; anything else is shown as-is." = "Zástupné značky se nahradí částmi data, všechno ostatní se zobrazí tak, jak je.";
 "Tap a placeholder to insert it at the cursor." = "Klepnutím na značku ji vložíš ke kurzoru.";
-"Included chats" = "Zahrnuté chaty";
-"Included users" = "Zahrnutí uživatelé";
+"Included chats" = "Vybrané chaty";
+"Included users" = "Vybraní uživatelé";
 "KD: default" = "Smazané: výchozí";
 "KD: ON" = "Smazané: ZAP";
 "Keep-deleted" = "Zachování smazaných";
@@ -3906,7 +3906,7 @@
 "Within %ld days" = "Do %ld dní";
 "Within 1 day" = "Do 1 dne";
 "Privacy & control" = "Soukromí a ovládání";
-"Look & feel" = "Vzhled a dojem";
+"Look & feel" = "Vzhled";
 "%@ · GitHub, Telegram, Donate" = "%@ · GitHub, Telegram, podpora";
 "Links from a profile's share menu work too, so do instagr.am and ig.me links." = "Fungují i odkazy z nabídky sdílení profilu, stejně jako odkazy instagr.am a ig.me.";
 "Mention" = "Zmínka";
@@ -4077,7 +4077,7 @@
 "Hide posts older than this many days. 0.5 is 12 hours." = "Skryje příspěvky starší než tento počet dní. 0.5 je 12 hodin.";
 "Hide videos shorter than this many seconds." = "Skryje videa kratší než tento počet sekund.";
 "Hide videos longer than this many seconds." = "Skryje videa delší než tento počet sekund.";
-"Show seek buttons on videos longer than this many minutes." = "Tlačítka posunu ukáže u videí delších než tento počet minut.";
+"Show seek buttons on videos longer than this many minutes." = "Tlačítka přetáčení ukáže u videí delších než tento počet minut.";
 "Seconds between checks." = "Počet sekund mezi kontrolami.";
 "Minutes to keep a reply before asking Instagram again." = "Kolik minut se odpověď uchová, než se znovu zeptá Instagramu.";
 "Minutes between checks." = "Počet minut mezi kontrolami.";
@@ -4213,7 +4213,7 @@
 "Encoding in software" = "Kóduje se softwarově";
 "Encoding speed" = "Rychlost kódování";
 "Enhanced downloads" = "Vylepšené stahování";
-"Standard quality isn't available for this video. Turn on Enhanced downloads to save it." = "Pro tohle video není standardní kvalita dostupná. Uložíš ho, když zapneš Vylepšené stahování.";
+"Standard quality isn't available for this video. Turn on Enhanced downloads to save it." = "Pro tohle video není standardní kvalita dostupná. Uložíš ho, když zapneš „Vylepšené stahování“.";
 "Faster = lower quality" = "Rychlejší = nižší kvalita";
 "FFmpeg not available" = "FFmpeg není dostupný";
 "FFmpegKit is not available. Install the sideloaded IPA or the _ffmpeg .deb variant to enable." = "FFmpegKit není dostupný. Nainstaluj IPA pro sideload nebo variantu .deb s příponou _ffmpeg.";
@@ -4272,21 +4272,21 @@
 "Fast, fixed-bitrate, GPU-accelerated." = "Rychlé, pevný datový tok, zrychlené grafickým čipem.";
 "Fastest, worst compression." = "Nejrychlejší, nejhorší komprese.";
 "Faststart" = "Faststart";
-"Faststart moves the MP4 index to the start so playback begins before the file fully buffers. Strip metadata removes source tags (creation date, handler, encoder) from the file." = "Faststart přesune index MP4 na začátek, takže se přehrávání spustí dřív, než se soubor celý načte. Odstranit metadata smaže ze souboru údaje o původu (datum vytvoření, handler, kodér).";
+"Faststart moves the MP4 index to the start so playback begins before the file fully buffers. Strip metadata removes source tags (creation date, handler, encoder) from the file." = "„Faststart“ přesune index MP4 na začátek, takže se přehrávání spustí dřív, než se soubor celý načte. „Odstranit metadata“ smaže ze souboru údaje o původu (datum vytvoření, handler, kodér).";
 "FFmpeg documentation" = "Dokumentace FFmpeg";
 "FFmpeg mux failed" = "Sloučení stop ve FFmpeg se nezdařilo";
 "Frame rate" = "Snímková frekvence";
 "H.264 level" = "Úroveň H.264";
 "H.264 profile" = "Profil H.264";
 "Hardware (VideoToolbox)" = "Hardwarově (VideoToolbox)";
-"Hardware (VideoToolbox) only supports yuv420p — '%@' was ignored. Switch to Software (libx264) to use it." = "Hardwarové kódování (VideoToolbox) podporuje jen yuv420p, „%@“ se ignoroval. Chceš-li ho použít, přepni na Softwarově (libx264).";
+"Hardware (VideoToolbox) only supports yuv420p — '%@' was ignored. Switch to Software (libx264) to use it." = "Hardwarové kódování (VideoToolbox) podporuje jen yuv420p, „%@“ se ignoroval. Chceš-li ho použít, přepni na „Softwarově (libx264)“.";
 "Keep original audio. Fast." = "Nechá původní zvuk. Rychlé.";
 "Keep the source frame rate." = "Nechá snímkovou frekvenci zdroje.";
 "Let the encoder pick." = "Nechá výběr na kodéru.";
 "Live-action video." = "Hrané video.";
 "Lossless. Huge files." = "Bezztrátové. Obrovské soubory.";
 "Low-latency streaming." = "Streamování s nízkou odezvou.";
-"Manual ffmpeg controls in place of Encoding speed." = "Ruční ovládání ffmpeg místo volby Rychlost kódování.";
+"Manual ffmpeg controls in place of Encoding speed." = "Ruční ovládání ffmpeg místo volby „Rychlost kódování“.";
 "Marginal gain, huge time cost." = "Nepatrný přínos, obrovská časová cena.";
 "Max resolution" = "Nejvyšší rozlišení";
 "Mono" = "Mono";
@@ -4295,7 +4295,7 @@
 "Pixel format" = "Formát pixelů";
 "Pixel format ignored" = "Formát pixelů se ignoroval";
 "Preserve film grain." = "Zachová filmové zrno.";
-"Preset and Tune apply to Software (libx264) only. Pair profile with pixel format: high↔yuv420p, high10↔yuv420p10le, high422↔yuv422p, high444↔yuv444p. Mismatches downconvert silently. Hardware always uses yuv420p." = "Předvolba a Ladění platí jen pro Softwarově (libx264). Profil spáruj s formátem pixelů: high↔yuv420p, high10↔yuv420p10le, high422↔yuv422p, high444↔yuv444p. Když k sobě nejdou, kvalita se bez upozornění sníží. Hardwarově se vždy použije yuv420p.";
+"Preset and Tune apply to Software (libx264) only. Pair profile with pixel format: high↔yuv420p, high10↔yuv420p10le, high422↔yuv422p, high444↔yuv444p. Mismatches downconvert silently. Hardware always uses yuv420p." = "„Předvolba“ a „Ladění“ platí jen pro „Softwarově (libx264)“. Profil spáruj s formátem pixelů: high↔yuv420p, high10↔yuv420p10le, high422↔yuv422p, high444↔yuv444p. Když k sobě nejdou, kvalita se bez upozornění sníží. Hardwarově se vždy použije yuv420p.";
 "Re-encode. Use when source is opus or unsupported." = "Překóduje. Použij, když je zdroj opus nebo není podporovaný.";
 "Reset advanced encoding" = "Resetovat pokročilé kódování";
 "Setting a video bitrate switches Software to fixed-bitrate and ignores CRF. Leave empty for CRF. Hardware uses bitrate." = "Když nastavíš datový tok videa, softwarové kódování přejde na pevný datový tok a CRF ignoruje. Pro CRF nech pole prázdné. Hardwarové používá datový tok.";
@@ -4326,9 +4326,9 @@
 "Inserts a button in the profile navigation header" = "Přidá tlačítko do záhlaví profilu";
 "Configure menu" = "Upravit nabídku";
 "Tap a control to move or hide it, or drag it. Buttons stay together in the bottom row." = "Klepnutím na prvek ho přesuneš nebo skryješ, nebo ho přetáhni. Tlačítka zůstávají pohromadě v dolním řádku.";
-"Empty. Tap an action and pick Move to, or drag one here." = "Prázdné. Klepni na akci a zvol Přesunout do, nebo ji sem přetáhni.";
+"Empty. Tap an action and pick Move to, or drag one here." = "Prázdné. Klepni na akci a zvol „Přesunout do“, nebo ji sem přetáhni.";
 "Hidden actions stay out of the menu. Tap any action to move, hide, rename or change its icon." = "Skryté akce v nabídce nebudou. Klepnutím na akci ji přesuneš, skryješ, přejmenuješ nebo jí změníš ikonu.";
-"Show in" = "Zobrazit v";
+"Show in" = "Kde zobrazit";
 "Move to" = "Přesunout do";
 "Move down" = "Posunout dolů";
 "Move up" = "Posunout nahoru";
@@ -4351,10 +4351,10 @@
 "Show" = "Zobrazit";
 "Submenu" = "Podnabídka";
 "Tap" = "Klepnutí";
-"Tap runs an action, so Hold opens the menu. Set Tap to Open menu to free Hold." = "Klepnutí provede akci, takže Podržení otevírá nabídku. Chceš-li Podržení uvolnit, nastav Klepnutí na Otevřít nabídku.";
-"Turn on Audio button in Story buttons" = "V Tlačítkách v příbězích zapni Tlačítko zvuku";
-"Turn on Block view receipts in Disappearing media" = "V Mizejících médiích zapni Blokovat potvrzení o zhlédnutí";
-"Turn on Enable story user list in Story seen receipts" = "V Potvrzení o zhlédnutí příběhů zapni Zapnout seznam uživatelů pro příběhy";
+"Tap runs an action, so Hold opens the menu. Set Tap to Open menu to free Hold." = "Klepnutí provede akci, takže podržení otevírá nabídku. Chceš-li podržení uvolnit, nastav „Klepnutí“ na „Otevřít nabídku“.";
+"Turn on Audio button in Story buttons" = "V Tlačítkách v příbězích zapni „Tlačítko zvuku“";
+"Turn on Block view receipts in Disappearing media" = "V Mizejících médiích zapni „Blokovat potvrzení o zhlédnutí“";
+"Turn on Enable story user list in Story seen receipts" = "V Potvrzení o zhlédnutí příběhů zapni seznam uživatelů pro příběhy";
 "Turn on Gallery in Media saving" = "V Ukládání médií zapni Galerii";
 "Use on hold" = "Použít pro podržení";
 "Use on tap" = "Použít pro klepnutí";
@@ -4391,7 +4391,7 @@
 "Hide instant views" = "Skrýt zhlédnutí instantů";
 "They won't see you viewed their instants" = "Neuvidí, že si prohlížíš jejich instanty";
 "New stories and posts go to your Gallery" = "Nové příběhy a příspěvky půjdou do tvojí Galerie";
-"Record their calls" = "Nahrávat hovory s ním";
+"Record their calls" = "Nahrávat hovory s tímto člověkem";
 "Get told when their profile changes" = "Dozvíš se, když se jeho profil změní";
 "Online, typing and read alerts for them" = "Upozornění na online stav, psaní a přečtení";
 "Keep it out of your inbox" = "Nebude vidět v seznamu chatů";
@@ -4429,18 +4429,18 @@
 "Copied %@" = "Zkopírováno: %@";
 "Hide like this" = "Skrýt podobné";
 "Actions, tap, hold and look" = "Akce, klepnutí, podržení a vzhled";
-"Turn on Record profiles you open in Profile tracking" = "V Hlídání profilů zapni Zaznamenávat otevřené profily";
+"Turn on Record profiles you open in Profile tracking" = "V Hlídání profilů zapni „Zaznamenávat otevřené profily“";
 "First visit" = "První návštěva";
-"Give a button its own icon. Buttons on Shared use the icon above." = "Dej tlačítku vlastní ikonu. Tlačítka s volbou Společné používají ikonu nahoře.";
+"Give a button its own icon. Buttons on Shared use the icon above." = "Dej tlačítku vlastní ikonu. Tlačítka s volbou „Společné“ používají ikonu nahoře.";
 "Tagged people" = "Označení lidé";
 "Play audio" = "Přehrát zvuk";
 "Open in player" = "Otevřít v přehrávači";
-"Blurred and Glass sit best over photos and videos. Default keeps each button's own look." = "Rozostřené a Sklo se nejlíp hodí na fotky a videa. Výchozí nechá každému tlačítku jeho vzhled.";
+"Blurred and Glass sit best over photos and videos. Default keeps each button's own look." = "„Rozostřené“ a „Sklo“ se nejlíp hodí na fotky a videa. „Výchozí“ nechá každému tlačítku jeho vzhled.";
 "Same as all buttons" = "Stejné jako všechna tlačítka";
 "Same as %@" = "Stejné jako %@";
 "Every RyukGram button here follows this." = "Řídí se tím všechna tlačítka RyukGramu tady.";
 "Set the action button apart from the rest." = "Odliš tlačítko akcí od ostatních.";
-"Turn on Search posts in Profile" = "V Profilu zapni Hledat příspěvky";
+"Turn on Search posts in Profile" = "V Profilu zapni „Hledat příspěvky“";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 GALLERY                                  //
@@ -4550,7 +4550,7 @@
 "From RyukGram Gallery" = "Z galerie RyukGramu";
 "Gallery" = "Galerie";
 "Gallery only" = "Jen Galerie";
-"Gallery save mode" = "Kam ukládat s galerií";
+"Gallery save mode" = "Režim ukládání";
 "Gallery settings" = "Nastavení galerie";
 "Hidden sources stay out of the main Gallery list. They still show inside folders, in account views and when you filter by them." = "Skryté zdroje se v hlavním seznamu Galerie neukážou. Uvidíš je dál ve složkách, u jednotlivých účtů a když podle nich filtruješ.";
 "Hidden sources" = "Skryté zdroje";
@@ -4563,7 +4563,7 @@
 "Group by user" = "Seskupit podle uživatele";
 "Order by" = "Seřadit podle";
 "Z-A" = "Z až A";
-"Show first" = "Zobrazit první";
+"Show first" = "Nejdřív zobrazit";
 "Shortest first" = "Od nejkratších";
 "Any time" = "Kdykoli";
 "This year" = "Tento rok";
@@ -4589,7 +4589,7 @@
 "No files in Gallery" = "V Galerii nejsou žádné soubory";
 "No files to delete" = "Žádné soubory ke smazání";
 "No matching files" = "Žádné odpovídající soubory";
-"On-device library of media downloaded through RyukGram. Save mode picks where 'Download to Photos' actually writes." = "Knihovna médií stažených přes RyukGram, uložená v zařízení. Volba, kam ukládat, určuje, kam „Stáhnout do Fotek“ skutečně zapisuje.";
+"On-device library of media downloaded through RyukGram. Save mode picks where 'Download to Photos' actually writes." = "Knihovna médií stažených přes RyukGram, uložená v zařízení. Režim ukládání určuje, kam „Stáhnout do Fotek“ skutečně ukládá.";
 "Open" = "Otevřít";
 "Open Original Post" = "Otevřít původní příspěvek";
 "Open story" = "Otevřít příběh";
@@ -4714,8 +4714,8 @@
 "Finished" = "Dokončeno";
 "Clearing removes list entries only. Saved files stay in the Gallery." = "Vymazání odstraní jen položky ze seznamu. Uložené soubory zůstanou v Galerii.";
 "Nothing saved yet" = "Zatím nic uloženého";
-"Open a profile's menu and pick Save all media." = "Otevři nabídku profilu a vyber Uložit všechna média.";
-"Turn on Profile > Show action button, then pick Save all media from a profile's menu." = "Zapni Profil > Zobrazit tlačítko akcí a pak v nabídce profilu vyber Uložit všechna média.";
+"Open a profile's menu and pick Save all media." = "Otevři nabídku profilu a vyber „Uložit všechna média“.";
+"Turn on Profile > Show action button, then pick Save all media from a profile's menu." = "Zapni Profil > „Zobrazit tlačítko akcí“ a pak v nabídce profilu vyber „Uložit všechna média“.";
 "Continue automatically" = "Pokračovat automaticky";
 "Resumes paused jobs on launch and after a limit resets" = "Pozastavené úlohy pokračují při spuštění a po vynulování limitu";
 "Requests today" = "Požadavky dnes";
@@ -4782,7 +4782,7 @@
 "Discard" = "Zahodit";
 "Keep editing" = "Pokračovat v úpravách";
 "Straighten" = "Vyrovnat";
-"%@× scrubbing" = "Posouvání %@×";
+"%@× scrubbing" = "Přetáčení %@×";
 "Crop" = "Oříznout";
 "Adjust" = "Upravit";
 "Shadows" = "Stíny";
@@ -4829,7 +4829,7 @@
 "Tap Edit to add shortcuts and settings." = "Klepnutím na Upravit přidáš zkratky a nastavení.";
 "Add setting" = "Přidat nastavení";
 "Panel" = "Panel";
-"Panel opens a sheet with your shortcuts as tiles and your pinned settings below." = "Panel otevře okno se zkratkami jako dlaždicemi a pod nimi připnutá nastavení.";
+"Panel opens a sheet with your shortcuts as tiles and your pinned settings below." = "„Panel“ otevře okno se zkratkami jako dlaždicemi a pod nimi připnutá nastavení.";
 "Drag to reorder. Turn on the ones you want." = "Tažením změníš pořadí. Zapni ty, které chceš.";
 "Pinned settings change right from the shortcut." = "Připnutá nastavení změníš přímo ze zkratky.";
 "Show the extra button on the home top bar" = "Na horní liště hlavní stránky zobrazí tlačítko navíc";
@@ -4913,7 +4913,7 @@
 "Ring" = "Kroužek";
 "Pie" = "Koláč";
 "Solid" = "Plná";
-"Show messages" = "Zobrazit zprávy";
+"Show messages" = "Zobrazovat hlášení";
 "Done, saved and errors appear beside the bubble" = "Hotovo, uloženo a chyby se ukážou vedle bubliny";
 "Drag the bubble anywhere while a download runs. Hold it to cancel." = "Bublinu můžeš během stahování přetáhnout kamkoli. Podržením stahování zrušíš.";
 "Bubble downloads" = "Stahování v bublině";
@@ -4946,13 +4946,13 @@
 "Strong" = "Silné";
 "Stacking" = "Vrstvení";
 "Stacked" = "Na sobě";
-"Sounds you add in Notification sound under Interface show up here." = "Tady se objeví zvuky, které přidáš v Rozhraní pod Zvuk oznámení.";
+"Sounds you add in Notification sound under Interface show up here." = "Tady se objeví zvuky, které přidáš v Rozhraní pod „Zvuk oznámení“.";
 "Pulse icon" = "Pulzující ikona";
 "One at a time" = "Po jedné";
 "On screen at once" = "Najednou na obrazovce";
 "No limit" = "Bez omezení";
-"Match the message" = "Podle zprávy";
-"Grouped merges repeats of the same action into one toast with a count. One at a time swaps the old toast for the new one." = "Seskupené spojí opakování stejné akce do jedné vyskakovací zprávy s počtem. Po jedné vymění starou zprávu za novou.";
+"Match the message" = "Podle typu zprávy";
+"Grouped merges repeats of the same action into one toast with a count. One at a time swaps the old toast for the new one." = "„Seskupené“ spojí opakování stejné akce do jedné vyskakovací zprávy s počtem. „Po jedné“ vymění starou zprávu za novou.";
 "Grouped" = "Seskupené";
 "Flick a toast away" = "Vyskakovací zprávu odhodíš švihnutím";
 "Extras fold into one toast" = "Další se složí do jedné vyskakovací zprávy";
@@ -4960,7 +4960,7 @@
 "+%lu more" = "a další (%lu)";
 "%ld in a row" = "%ld za sebou";
 "When off, RyukGram shows no toasts" = "Po vypnutí RyukGram neukazuje žádné vyskakovací zprávy";
-"Uses Instagram's notification permission. Each action can opt out under Background mirror." = "Používá povolení oznámení Instagramu. Jednotlivé akce můžeš vyřadit v Posílání z pozadí.";
+"Uses Instagram's notification permission. Each action can opt out under Background mirror." = "Používá povolení oznámení Instagramu. Jednotlivé akce můžeš vyřadit v „Posílání z pozadí“.";
 "Timer bar" = "Ukazatel času";
 "Slide" = "Vysunutí";
 "Show icon" = "Zobrazit ikonu";
@@ -5016,7 +5016,7 @@
 "DM seen / read receipts" = "Přečtení zpráv / potvrzení o přečtení";
 "Story seen / read receipts" = "Zhlédnutí příběhů / potvrzení o zhlédnutí";
 "Someone read your message" = "Někdo přečetl tvou zprávu";
-"User blocked / unblocked" = "Uživatel zablokován / odblokován";
+"User blocked / unblocked" = "Blokování potvrzení zapnuto / vypnuto";
 "Chat added / removed from exclude" = "Chat přidán do výjimek / odebrán";
 "Story user added / removed from exclude" = "Uživatel u příběhů přidán do výjimek / odebrán";
 "Share-sheet recipient pinned" = "Příjemce v nabídce sdílení připnut";
@@ -5098,7 +5098,7 @@
 "Instagram's own" = "Podle Instagramu";
 "Leave this section as Instagram shows it" = "Nechat tuhle část tak, jak ji ukazuje Instagram";
 "Own format" = "Vlastní formát";
-"Dates newer than this show as time ago, like 2h. Combine shows both." = "Novější data se ukážou jako uplynulý čas, třeba 2 h. Kombinovat ukáže obojí.";
+"Dates newer than this show as time ago, like 2h. Combine shows both." = "Novější data se ukážou jako uplynulý čas, třeba 2 h. „Kombinovat s datem“ ukáže obojí.";
 "Swipe a custom format to edit or delete it." = "Přejetím vlastní formát upravíš nebo smažeš.";
 "Record" = "Nahrát";
 "Will auto-record" = "Bude se nahrávat automaticky";
@@ -5177,7 +5177,7 @@
 "Bar" = "Pruh";
 "Seconds" = "Sekundy";
 "Countdown" = "Odpočet";
-"Show when sent" = "Zobrazit po odeslání";
+"Show when sent" = "Zobrazit po provedení";
 "Shows Done once the action goes through" = "Jakmile akce projde, ukáže Hotovo";
 "Hidden in search" = "Skrytí ve vyhledávání";
 "Instagram toasts" = "Vyskakovací zprávy Instagramu";
@@ -5241,8 +5241,8 @@
 "%lu reads · %lu readers" = "Přečtení: %lu · čtenářů: %lu";
 "%lu reads · %lu reader" = "Přečtení: %lu · čtenářů: %lu";
 "%@ read your message" = "%@ přečetl(a) tvou zprávu";
-"Not seen yet" = "Zatím neviděno";
-"Last seen %@" = "Naposledy viděno %@";
+"Not seen yet" = "Zatím nebyl(a) online";
+"Last seen %@" = "Naposledy online %@";
 "View-once" = "Jednorázová";
 
 //////////////////////////////////////////////////////////////////////////////
@@ -5345,15 +5345,15 @@
 "No longer pending" = "Už nečeká na vyřízení";
 "New request received" = "Přišla nová žádost";
 "Someone asked to follow you" = "Někdo tě chce sledovat";
-"Request withdrawn" = "Žádost stažena";
+"Request withdrawn" = "Žádost zrušena";
 "Someone cancelled their request" = "Někdo svou žádost zrušil";
 "Sent by me" = "Ode mě";
-"Received" = "Přijaté";
+"Received" = "Příchozí";
 "Sent" = "Odeslané";
 "Accepted" = "Přijato";
 "Rejected" = "Odmítnuto";
 "Approved" = "Schváleno";
-"Withdrawn" = "Staženo";
+"Withdrawn" = "Zrušeno";
 "No follow requests tracked yet" = "Zatím žádné zaznamenané žádosti o sledování";
 "Cancel requests" = "Zrušit žádosti";
 "Delete %lu record(s) from history?" = "Smazat z historie záznamy (%lu)?";
@@ -5391,8 +5391,8 @@
 "%@ is no longer pending" = "%@: žádost už nečeká na vyřízení";
 "New follow request" = "Nová žádost o sledování";
 "%@ asked to follow you" = "%@ tě chce sledovat";
-"Follow request withdrawn" = "Žádost o sledování stažena";
-"%@ withdrew their request" = "%@ stáhl(a) svou žádost";
+"Follow request withdrawn" = "Žádost o sledování zrušena";
+"%@ withdrew their request" = "%@ zrušil(a) svou žádost";
 "Follow requests log" = "Záznam žádostí o sledování";
 "Asks first if you unfollowed them for not following back" = "Zeptá se, pokud už sledování jednou skončilo, protože tě nesledují zpátky";
 "Re-follow warning" = "Varování při opětovném sledování";
@@ -5666,30 +5666,30 @@
 "Unpin" = "Odepnout";
 "%@ to %@" = "%@ až %@";
 "Listed under Watched in the archive. Kept on this device only." = "V archivu v části Zhlédnuté. Uchovává se jen v tomhle zařízení.";
-"Stories you watch" = "Příběhy, které sleduješ";
+"Stories you watch" = "Zhlédnuté příběhy";
 "Stories you view and like, grouped by person and day" = "Příběhy, které zhlédneš a kterým dáš lajk, podle lidí a dní";
 "Keep a history" = "Vést historii";
 "%lu liked" = "S lajkem: %lu";
 "This removes the list for this account. Instagram is not affected." = "Tímto odstraníš seznam pro tento účet. Instagramu se to nedotkne.";
 "Clear watched stories?" = "Vymazat zhlédnuté příběhy?";
-"Turn on Keep a history to list the stories you watch and like." = "Zapni Vést historii a uvidíš tu příběhy, které zhlédneš a kterým dáš lajk.";
+"Turn on Keep a history to list the stories you watch and like." = "Zapni „Vést historii“ a uvidíš tu příběhy, které zhlédneš a kterým dáš lajk.";
 "Stories you watch and like show up here, kept on this device only." = "Tady uvidíš příběhy, které zhlédneš a kterým dáš lajk. Uchovávají se jen v tomhle zařízení.";
 "Nothing watched yet" = "Zatím nic zhlédnutého";
 "Watched" = "Zhlédnuté";
 "Fewer" = "Méně";
 "Week" = "Týden";
 "New viewers" = "Noví diváci";
-"Stopped watching" = "Přestali sledovat";
+"Stopped watching" = "Přestali se dívat";
 "Not enough stories yet" = "Zatím málo příběhů";
 "vs the previous %ld days" = "oproti předchozím %ld dnům";
 "%@ avg" = "průměr %@";
 "Likes per story" = "Lajky na příběh";
 "Reactions per story" = "Reakce na příběh";
 "Like rate" = "Podíl lajků";
-"Top viewers" = "Nejlepší diváci";
+"Top viewers" = "Nejčastější diváci";
 "Liked or reacted" = "S lajkem nebo reakcí";
-"First time watching" = "Sledují poprvé";
-"Watched before, not lately" = "Dřív sledovali, poslední dobou ne";
+"First time watching" = "Dívají se poprvé";
+"Watched before, not lately" = "Dřív se dívali, poslední dobou ne";
 "At least once" = "Aspoň jednou";
 "Saw most stories" = "Viděli nejvíc příběhů";
 "Stories seen" = "Viděných příběhů";
