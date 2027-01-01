@@ -4,7 +4,7 @@
 
 **The Instagram tweak for iOS power users.**
 
-`v2.2.0` · Instagram 460.0.0 | Instagram 410.1.0
+`v2.3.0` · Instagram 460.0.0 | Instagram 410.1.0
 
 <sub>The Instagram 410 build is for older iOS versions and trails the main build on newer features.</sub>
 
@@ -48,7 +48,7 @@ Open it on your phone, add it once and updates arrive on their own.
 
 You bring the Instagram IPA, the build adds RyukGram.
 
-**GitHub Actions, no Mac needed.** Fork this repo and run **Build sideloaded IPA from Release Assets** with your IPA. Turn on no-plugins for a free account.
+**GitHub Actions, no Mac needed.** Fork this repo and run **Build sideloaded IPA from Release Assets** with your IPA. Turn on no-plugins for a free account, and leave links to the official app if you keep both installed.
 
 **By hand** with a tool like cyan:
 - Regular build: inject `zxPluginsInject.dylib` into the app and its plugins.
@@ -89,7 +89,6 @@ Open settings by holding the button at the top of your profile or the home butto
 - Hide ads, Meta AI, Muse, Instagram Plus upsells and the TestFlight popup
 - Declutter: every hide switch for suggestions, trending, surveys and promos in one place
 - Max media quality in feed, reels and stories on any network, and for the photos you upload
-- Play songs Instagram mutes in your region on posts and reels
 - Reopen where you left off instead of Instagram jumping back to Home
 - Start videos with sound on, even on silent, or muted, and silence the camera shutter
 - Copy captions, comments, profile info and links, or select part of the text
@@ -97,7 +96,7 @@ Open settings by holding the button at the top of your profile or the home butto
 - Paste a Giphy link into any GIF search, pin favorite GIFs, save or hide image and GIF comments
 - Instagram Plus features, native color picker and liquid glass controls
 - Anonymous live viewing, accounts first in search and stat pills on Explore
-- Notes: hide the tray or friends map, custom note themes
+- Notes: hide the tray or friends map, custom note themes, songs that pause your music app
 - Add more accounts than Instagram allows
 - Safari extension that opens Instagram links in RyukGram
 - Open RyukGram from Instagram's settings or the shake menu
@@ -106,16 +105,16 @@ Open settings by holding the button at the top of your profile or the home butto
 - Filters for age, type, length, paid partnerships, ads, AI, words, accounts and engagement, per place or shared
 - Hide like this: an account, hashtag, word or AI posts in one tap, with undo
 - Mute a song everywhere it plays
-- Grid feed: your home feed as thumbnails with stats and quick actions
+- Grid feed: your home feed as thumbnails with stats, quick actions and optional scrolling between posts
 - Hide the stories tray, suggested posts, reels, threads or the whole feed
 - Story tray without watched stories or muted accounts, or close friends only
 - Hide people from search and suggestions
-- Turn off video autoplay and background refresh, confirm pull to refresh
+- Turn off autoplay in feed and Explore, stop background refresh, confirm pull to refresh
 - Reorder or hide post buttons and their counts
 
 ### Reels
 - Custom tap and hold controls, turn off hold to speed up, enhanced pause and play
-- Auto scroll that skips sponsored and photo reels
+- Auto scroll that skips sponsored and photo reels, and full screen that stays on as you scroll
 - Playback panel for speed, seek, volume, brightness and picture in picture
 - Download every episode of a series
 - Unlock password locked reels
@@ -127,9 +126,10 @@ Open settings by holding the button at the top of your profile or the home butto
 - Download, share, copy and expand menus on feed, reels, stories, DMs and profiles
 - Pick what tap and hold do, rename actions, change icons and add sections
 - One look per place for every button, the action button set apart, or invisible buttons that still work
+- Put each story and chat button on screen, in Instagram's menu, or hide it
 - Bulk download carousels and stories, save a photo post with its music
 - Save the audio of posts, reels, stories and DMs
-- Full screen viewer with zoom, speed, seek, Live Text, AirPlay, landscape and picture in picture
+- Full screen viewer with zoom, speed, reverse, frame steps, Live Text, AirPlay, landscape and picture in picture
 - Open, copy or share every link in a story
 
 ### Saving
@@ -138,7 +138,7 @@ Open settings by holding the button at the top of your profile or the home butto
 - Save everything from a profile, by count or date, or as a ZIP
 - Download manager with history and redownload
 - Open videos in VLC, Infuse and other players
-- Your own file names for every save
+- Your own file names for every save, with hidden metadata stripped if you want
 
 ### Gallery
 - Private library for every download: images, video, audio and GIFs
@@ -169,9 +169,12 @@ Open settings by holding the button at the top of your profile or the home butto
 - Read chats on your device only, hide typing from everyone or chosen chats
 - Chat filters: unread, waiting on you, groups and more
 - Auto-save photos and videos from people you pick
-- Send any audio or video as a voice note with trim, speed and effects, and download voice notes
+- Send any audio or video as a voice note with trim, speed, reverse and voice effects, and download voice notes
+- Voice messages keep playing outside Instagram
+- Private nicknames for people in your chats
 - Chat themes with wallpapers, bubble and text colors, schedules and a generator
-- Per-chat notifications, spam prevention and DM sender photos
+- Per-chat and per-account notifications, spam prevention and DM sender photos
+- Counter that steps through your unread mentions in group chats
 - Unsend several messages at once
 - Scroll chat previews from the inbox without marking them as seen
 - Export chats with their media as a page, PDF, text, JSON or CSV
@@ -194,14 +197,14 @@ Open settings by holding the button at the top of your profile or the home butto
 - Spoof your profile details, badges and stats on your device, save them as presets, or clone any profile
 - Follow request tracker with bulk confirm
 - Browse your watch history, likes, comments and more, and clear them in bulk
-- User hub for anyone: everything saved about them, hide their posts without unfollowing
+- User hub for anyone: private notes, everything saved about them, hide their posts without unfollowing
 
 ### Profile analyzer
 - Mutuals, non followbacks, new and lost followers and ghost followers, on demand or on a schedule
 - Compare any two scans
 - Follow, unfollow and remove in bulk
 - Change history for names, usernames, bios and profile pictures
-- Watchlist that saves new posts, stories and notes from accounts you pick
+- Watchlist that saves new posts, stories and notes from accounts you pick, with import and export
 - Log of profiles you visit
 
 ### Look & feel
@@ -223,14 +226,15 @@ Open settings by holding the button at the top of your profile or the home butto
 - Hide RyukGram's buttons in screenshots and recordings
 
 ### Backup & more
-- Export and restore settings and feature data, password-protected or as a plain ZIP
+- Export and restore the settings pages and data you pick, password-protected or as a plain ZIP
 - Automatic backups on your schedule, on the phone or in Google Drive
 - Setup profiles that switch with your accounts
 - Feature lab with Instagram's hidden flags and tested presets
 - Messages-only mode on a schedule
 - Installation check that explains signing and notification problems
+- Add the RyukGram source to your signing app right from settings
 - Shortcuts links that flip any setting
-- 16 languages, and Instagram itself in any supported language
+- 18 languages, and Instagram itself in any supported language
 
 ## Translating
 
@@ -253,7 +257,7 @@ RyukGram got its start from [SCInsta](https://github.com/SoCuul/SCInsta) by [@So
 - [**@n3d1117**](https://github.com/n3d1117) for the Following feed
 - [**BillyCurtis**](https://github.com/BillyCurtis/OpenInstagramSafariExtension) for the Safari extension base
 - [**@asdfzxcvbn**](https://github.com/asdfzxcvbn) for ipapatch and zxPluginsInject
-- Furamako, [@ZomkaDEV](https://github.com/ZomkaDEV), [@ch1tmdgus](https://github.com/ch1tmdgus), [@hooray804](https://github.com/hooray804), [@bruuhim](https://github.com/bruuhim), [@jaydenjcpy](https://github.com/jaydenjcpy), [@brunorainha](https://github.com/brunorainha), [@boss74x](https://github.com/boss74x), [@yesnt10](https://github.com/yesnt10), [@tranbinh02](https://github.com/tranbinh02), [@yannouuuu](https://github.com/yannouuuu), [@willybilly981](https://github.com/willybilly981), [@diemasmahendra](https://github.com/diemasmahendra), [@dddaaadddooo](https://github.com/dddaaadddooo), [@deleteBlack666](https://github.com/deleteBlack666), and [@Watel2](https://github.com/Watel2) for translations
+- Furamako, [@ZomkaDEV](https://github.com/ZomkaDEV), [@ch1tmdgus](https://github.com/ch1tmdgus), [@hooray804](https://github.com/hooray804), [@bruuhim](https://github.com/bruuhim), [@jaydenjcpy](https://github.com/jaydenjcpy), [@brunorainha](https://github.com/brunorainha), [@boss74x](https://github.com/boss74x), [@yesnt10](https://github.com/yesnt10), [@tranbinh02](https://github.com/tranbinh02), [@yannouuuu](https://github.com/yannouuuu), [@willybilly981](https://github.com/willybilly981), [@diemasmahendra](https://github.com/diemasmahendra), [@dddaaadddooo](https://github.com/dddaaadddooo), [@deleteBlack666](https://github.com/deleteBlack666), [@Watel2](https://github.com/Watel2), [@enachem681](https://github.com/enachem681), [@Berwiin](https://github.com/Berwiin), and [@Montathar0](https://github.com/Montathar0) for translations
 
 ## Support
 

@@ -283,7 +283,6 @@
 "%lu rules on" = "Zapnuté pravidlá: %lu";
 "Carousels" = "Karusely";
 "Paid partnerships" = "Platené spolupráce";
-"Post rules" = "Pravidlá príspevkov";
 "Posted" = "Zverejnené";
 "Posts labeled as a paid partnership" = "Príspevky označené ako platená spolupráca";
 "Too long" = "Príliš dlhé";
@@ -415,8 +414,6 @@
 "Leave DMs alone" = "Nechať správy tak";
 "Nothing gets filtered in messages, or in reels and stories you open from a chat" = "V správach ani v reels a príbehoch otvorených z chatu sa nič nefiltruje";
 "Your own posts, comments and story are never filtered." = "Tvoje vlastné príspevky, komentáre a príbeh sa nikdy nefiltrujú.";
-"Play unavailable audio" = "Prehrávať nedostupný zvuk";
-"Plays songs Instagram mutes in your region" = "Prehrá skladby, ktoré Instagram vo tvojom regióne stlmí";
 "Video sound" = "Zvuk videa";
 "How videos start until you tap a speaker" = "Ako sa videá spúšťajú, kým neťukneš na reproduktor";
 "Sound on" = "So zvukom";
@@ -436,6 +433,11 @@
 "Choose where they're removed" = "Vyberte, kde sa odstránia";
 "Suggestions under your chats and in new chat" = "Návrhy pod chatmi a v novom chate";
 "Suggested for you on profiles and follower lists" = "Návrhy na profiloch a v zoznamoch sledovateľov";
+"Post rules" = "Pravidlá príspevkov";
+"Songs pause other apps" = "Skladby pozastavia iné aplikácie";
+"Your music stops for songs in notes and the song picker, then continues" = "Vaša hudba sa zastaví pri skladbách v poznámkach a vo výbere skladieb, potom pokračuje";
+"Explore tab" = "Karta Preskúmať";
+"What tapping it does" = "Čo urobí klepnutie";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               DATE FORMAT                                //
@@ -565,7 +567,6 @@
 "Hide story highlights" = "Skryť výbery príbehov";
 "Story cards" = "Karty príbehov";
 "Choose which cards Instagram adds between stories" = "Vyber, ktoré karty Instagram pridáva medzi príbehy";
-"Blocks the Trending and Music cards from loading. Restart to apply." = "Zablokuje načítanie kariet Trendy a Hudba. Prejaví sa po reštarte.";
 "Hide all promo cards" = "Skryť všetky propagačné karty";
 "Hide by type" = "Skryť podľa typu";
 "Restyle" = "Restyle";
@@ -656,7 +657,6 @@
 "Open reels in" = "Otvárať reels v";
 "Recent stories" = "Nedávne príbehy";
 "Continue where Instagram was" = "Pokračovať tam, kde bol Instagram";
-"Reels and stories open at the same spot, in Expand and PiP" = "Reels a príbehy sa otvoria na rovnakom mieste, v Rozbaliť aj PiP";
 "GIF from link" = "GIF z odkazu";
 "Paste a Giphy link or ID into any GIF search to use that GIF" = "Vlož odkaz alebo ID Giphy do ľubovoľného vyhľadávania GIF a použi ten GIF";
 "Muted songs" = "Stlmené skladby";
@@ -666,6 +666,10 @@
 "Watch again in feed" = "Pozrieť znova vo feede";
 "Replays the reel in place instead of opening Reels" = "Prehrá reel znova na mieste namiesto otvorenia Reels";
 "No Instagram prompts" = "Bez výziev Instagramu";
+"Scroll between posts" = "Posúvanie medzi príspevkami";
+"A tapped post opens with the ones around it" = "Príspevok sa otvorí spolu s okolitými";
+"Turns on every type below, including new ones Instagram adds later." = "Zapne všetky typy nižšie vrátane nových, ktoré Instagram pridá neskôr.";
+"Videos keep their spot in Expand and PiP, and when you go back" = "Videá si v Rozbaliť, v PiP aj po návrate zachovajú miesto";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  REELS                                   //
@@ -743,7 +747,6 @@
 "Hides the floating overlay showing who reposted or commented on reels" = "Skryje plávajúce prekrytie s informáciou o tom, kto Reel opätovne zdieľal alebo okomentoval";
 "Drops the top bar while you watch reels" = "Počas sledovania Reels skryje horný panel";
 "Hide comment bar" = "Skryť panel komentárov";
-"Removes the stuck comment bar under reels opened from a profile" = "Odstráni zaseknutý panel komentárov pod Reels otvorenými z profilu";
 "Stop at end" = "Zastaviť na konci";
 "Limits" = "Limity";
 "Caps how many reels you can scroll in a row and blocks the refresh" = "Obmedzí počet Reelov, ktoré môžete posúvať za sebou, a zablokuje obnovenie";
@@ -796,7 +799,6 @@
 "Reels here have no limits and don't count toward All reels." = "Reels tu nemajú limity a nezapočítavajú sa do všetkých reels.";
 "%lu places" = "Miest: %lu";
 "Wait to open settings" = "Čakať pred otvorením nastavení";
-"Outside the Reels tab" = "Mimo karty Reels";
 "Always allowed" = "Vždy povolené";
 "New day starts at" = "Nový deň začína o";
 "Settings open soon" = "Nastavenia sa čoskoro otvoria";
@@ -870,6 +872,11 @@
 "Removes Liked by, Followed by and Reposted by under reels" = "Odstráni Páči sa, Sleduje a Zdieľal pod reels";
 "Disable hold to speed up" = "Vypnúť zrýchlenie podržaním";
 "Holding the edge of a reel won't play it at 2x" = "Podržanie okraja reelu ho neprehrá v 2x";
+"Removes Add comment from the bottom of opened reels" = "Odstráni Pridať komentár zo spodnej časti otvorených Reels";
+"Adds it to the reels menu. Stays on as you scroll until you exit" = "Pridá ju do ponuky reels. Pri posúvaní zostane zapnutá, kým ju neukončíš";
+"Turn on Full screen in Reels" = "Zapni Celú obrazovku v Reels";
+"Play in reverse" = "Prehrať odzadu";
+"Outside Reels tab" = "Mimo karty Reels";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 PROFILE                                  //
@@ -933,7 +940,6 @@
 "Full number instead of 1.2M" = "Celé číslo namiesto 1.2M";
 "Long press" = "Dlhé podržanie";
 "Zoom profile picture" = "Priblížiť profilovú fotku";
-"Opens it full screen to zoom, share or save" = "Otvorí ju na celú obrazovku na priblíženie, zdieľanie či uloženie";
 "Adds View cover to the highlight menu" = "Pridá Zobraziť obal do menu zvýraznení";
 "Copy note" = "Kopírovať poznámku";
 "Copies the text of a profile note" = "Skopíruje text poznámky profilu";
@@ -971,6 +977,9 @@
 "Not interested" = "Nemám záujem";
 "On screen" = "Na obrazovke";
 "Everything, up to %lu" = "Všetko, najviac %lu";
+"Hold one to open it full screen, in chats and groups too" = "Podržaním ju otvoríte na celú obrazovku, aj v chatoch a skupinách";
+"Private notes" = "Súkromné poznámky";
+"Write notes about people, only you see them" = "Píšte si poznámky o ľuďoch, vidíte ich iba vy";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            SAVING & DOWNLOADS                            //
@@ -1029,6 +1038,7 @@
 "Goes before every file name. Leave empty for none." = "Vloží sa pred každý názov súboru. Nechajte prázdne, ak ho nechcete.";
 "Replaces the options above" = "Nahrádza možnosti vyššie";
 "Date only" = "Iba dátum";
+"Hidden tags in what you save or share, like Instagram's tracking ID" = "Skryté značky v tom, čo ukladáte alebo zdieľate, napríklad sledovacie ID Instagramu";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         DOWNLOAD QUEUE & MANAGER                         //
@@ -1115,8 +1125,6 @@
 "Only on stories with mentions or shared posts" = "Len na príbehoch so zmienkami alebo zdieľanými príspevkami";
 "Download, share, copy and more" = "Stiahnuť, zdieľať, kopírovať a ďalšie";
 "Placement, layout and which buttons show" = "Umiestnenie, rozloženie a ktoré tlačidlá sa zobrazia";
-"Show buttons" = "Zobraziť tlačidlá";
-"On the story, or in the menu at the top right" = "Na príbehu alebo v ponuke vpravo hore";
 "Menu layout" = "Rozloženie ponuky";
 "How the buttons look inside the story menu" = "Ako vyzerajú tlačidlá v ponuke príbehu";
 "Quick actions" = "Rýchle akcie";
@@ -1171,8 +1179,6 @@
 "Audio" = "Zvuk";
 "Blocking mode" = "Režim blokovania";
 "Marked-seen indicator" = "Indikátor označenia ako videného";
-"Hide eye button" = "Skryť tlačidlo oka";
-"Fill eye button green" = "Vyplniť tlačidlo oka nazeleno";
 "Disable story seen receipt" = "Vypnúť potvrdenie o zobrazení príbehu";
 "Enable story user list" = "Povoliť zoznam používateľov príbehu";
 "Stops others from seeing that you viewed their story" = "Zabráni ostatným zistiť, že ste si pozreli ich príbeh";
@@ -1258,6 +1264,9 @@
 "Shows Add to story even when the owner turned resharing off" = "Zobrazí Pridať do príbehu, aj keď autor vypol zdieľanie";
 "Icon circle" = "Kruh okolo ikony";
 "Strike through" = "Prečiarknutie";
+"Only in the story menu" = "Iba v ponuke príbehu";
+"Nothing to fold yet, it needs two related rows in this menu" = "Zatiaľ nie je čo zbaliť, v tejto ponuke treba dva súvisiace riadky";
+"Green" = "Zelené";
 
 //////////////////////////////////////////////////////////////////////////////
 //                       MESSAGES — ACTIVITY NOTIFICATIONS                  //
@@ -1329,7 +1338,6 @@
 "Mark seen locally" = "Označiť ako videné iba v tomto zariadení";
 "Read receipt mode" = "Režim potvrdení o prečítaní";
 "Read receipts" = "Potvrdenia o prečítaní";
-"Show seen button" = "Zobraziť tlačidlo označenia ako videné";
 "This will send a read receipt for the latest messages." = "Týmto sa odošle potvrdenie o prečítaní najnovších správ.";
 "This will send a view receipt for the current message." = "Týmto sa odošle potvrdenie o zobrazení aktuálnej správy.";
 "Uses your defaults" = "Používa vaše predvolené nastavenia";
@@ -1365,7 +1373,6 @@
 "Left at %@%@ opacity" = "Nepriehľadnosť nastavená na %@ %@";
 "Makes the message see-through" = "Nastaví správu ako priehľadnú";
 "Marks messages someone unsent but you kept" = "Označuje správy, ktoré niekto odvolal, ale ty si ich uchoval";
-"No mark" = "Bez označenia";
 "Paints the bubble one color" = "Zafarbí bublinu jednou farbou";
 "Show tag" = "Zobraziť štítok";
 "Tag" = "Štítok";
@@ -1606,17 +1613,12 @@
 
 "Chat header" = "Hlavička chatu";
 "+ menu" = "Ponuka + ";
-"Placement" = "Umiestnenie";
-"In the chat header, or in the + menu" = "V hlavičke chatu alebo v ponuke +";
 "How the actions look inside the + menu" = "Ako vyzerajú akcie v ponuke +";
 "Tap marks messages as seen, hold for every action" = "Ťuknutím označíš správy ako videné, podržaním zobrazíš všetky akcie";
 "Chat list button" = "Tlačidlo zoznamu chatov";
-"Adds or removes the chat from your chat list in one tap" = "Pridá alebo odstráni chat z tvojho zoznamu jedným ťuknutím";
 "Disappearing media views button" = "Tlačidlo zobrazení miznúcich médií";
-"Shown when the seen button is hidden" = "Zobrazuje sa, keď je tlačidlo videné skryté";
 "Chat buttons" = "Tlačidlá chatu";
 "Header or + menu, and which buttons show" = "Hlavička alebo ponuka +  a ktoré tlačidlá sa zobrazia";
-"Only used with the chat header placement. The + menu always lists every action that applies to the chat." = "Používa sa iba pri umiestnení v hlavičke chatu. Ponuka +  vždy zobrazuje všetky akcie platné pre chat.";
 "Button marks seen once. Toggle sends receipts until you turn it off" = "Tlačidlo označí ako videné raz. Prepínač posiela potvrdenia, kým ho nevypneš";
 "Send read receipts" = "Posielať potvrdenia o prečítaní";
 "Send view receipts" = "Posielať potvrdenia o zobrazení";
@@ -1826,6 +1828,52 @@
 "Members" = "Členovia";
 "Needs the deleted messages log. Muted chats and Do Not Disturb still miss messages, \"Keep running in background\" covers those." = "Vyžaduje záznam vymazaných správ. Stlmené čety a režim Nerušiť správy stále vynechajú, pokryje ich \"Pokračovať na pozadí\".";
 "The whole chat. Long chats take a while." = "Celý chat. Dlhé chaty chvíľu trvajú.";
+"Private nicknames" = "Súkromné prezývky";
+"Only you see it" = "Vidíte ju iba vy";
+"In the header, only without the seen button" = "V hlavičke iba bez tlačidla videné";
+"Only in the + menu" = "Iba v ponuke +";
+"In the header, only in chats that send read receipts" = "V hlavičke iba v chatoch, ktoré odosielajú potvrdenia o prečítaní";
+"Hide profile picture" = "Skryť profilovú fotku";
+"Show profile picture" = "Zobraziť profilovú fotku";
+"Picture hidden" = "Fotka skrytá";
+"Rename people or hide their picture, only you see it" = "Premenujte ľudí alebo skryte ich fotku, vidíte to iba vy";
+"In-app banners" = "Bannery v aplikácii";
+"Instagram's banners while it's open" = "Bannery Instagramu, keď je otvorený";
+"Push notifications" = "Push oznámenia";
+"RyukGram notifications" = "Oznámenia RyukGramu";
+"Voice messages keep playing outside Instagram" = "Hlasové správy hrajú ďalej aj mimo Instagramu";
+"On in every chat" = "Zapnuté vo všetkých chatoch";
+"Off in every chat" = "Vypnuté vo všetkých chatoch";
+"Counts unread mentions in group chats. Tap for the next one, hold for the full list" = "Počíta neprečítané zmienky v skupinách. Ťuknutím prejdete na ďalšiu, podržaním zobrazíte celý zoznam";
+"Helium" = "Hélium";
+"Demonic" = "Démon";
+"Monster" = "Príšera";
+"Cupid" = "Amor";
+"Android" = "Android";
+"Machine" = "Stroj";
+"Supernatural" = "Nadprirodzený";
+"Double up" = "Dvojhlas";
+"Intercom" = "Interkom";
+"Microphone" = "Mikrofón";
+"Toy speaker" = "Hračkársky reproduktor";
+"Vinyl" = "Vinyl";
+"Pixel" = "Pixel";
+"Stadium" = "Štadión";
+"Fishbowl" = "Akvárium";
+"Dreamy" = "Zasnený";
+"Swirl" = "Vír";
+"Psychedelic" = "Psychedelický";
+"Wobble" = "Chvenie";
+"Crunchy" = "Chrumkavý";
+"Fuzz" = "Šum";
+"Bass boost" = "Zosilnenie basov";
+"Intermission" = "Prestávka";
+"Autotune" = "Autotune";
+"Woman" = "Žena";
+"Man" = "Muž";
+"Child" = "Dieťa";
+"Whisper" = "Šepot";
+"Choir" = "Zbor";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                INSTANTS                                  //
@@ -2075,6 +2123,8 @@
 "Emoji reactions on an Instant" = "Emoji reakcie na Instant";
 "Confirm highlight like" = "Potvrdiť označenie páči sa mi pri výbere";
 "Liking highlight" = "Označujem výber ako páči sa mi";
+"Explore refresh" = "Obnovenie Preskúmať";
+"Refresh Explore?" = "Obnoviť Preskúmať?";
 
 //////////////////////////////////////////////////////////////////////////////
 //                           SECURITY & PRIVACY                             //
@@ -2914,8 +2964,6 @@
 "Remove the sort button from profile reels" = "Odstráni tlačidlo triedenia z reels v profile";
 "Hold a highlight on your profile to move it" = "Podržte výber v profile a presuňte ho";
 "Move highlights" = "Presúvať výbery";
-"Story super likes" = "Super páči sa mi v príbehoch";
-"Hold the heart on a story to send a super like" = "Podrž srdce v príbehu a pošli super páči sa mi";
 "Friends row" = "Rad priateľov";
 "Notes, stories and Instants from friends in one row above your chats" = "Poznámky, príbehy a Instants priateľov v jednom rade nad chatmi";
 "Reels save button" = "Tlačidlo uložiť v reels";
@@ -2934,6 +2982,11 @@
 "Effect stickers in the note bubble editor" = "Nálepky efektov v editore bubliny poznámky";
 "Old tab bar, inbox and profile header" = "Starý panel kariet, schránka a hlavička profilu";
 "Turning one off removes only its own values." = "Vypnutím jednej sa odstránia len jej hodnoty.";
+"Instagram's new glass bar for typing in chats" = "Nový sklenený panel Instagramu na písanie v chatoch";
+"For you home" = "Domovská stránka Pre vás";
+"Full screen posts and reels first, with a button to switch back" = "Najprv príspevky a reels na celú obrazovku, s tlačidlom na návrat";
+"No home switch button" = "Bez tlačidla na prepnutie domovskej stránky";
+"Removes the arrows button from the top and keeps the classic home" = "Odstráni tlačidlo so šípkami hore a ponechá klasickú domovskú stránku";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  DEBUG                                   //
@@ -3210,6 +3263,7 @@
 "Typing hidden in this chat" = "Písanie skryté v tomto chate";
 "Not sent" = "Neodoslané";
 "Drop it next to a message that wasn't unsent" = "Pusť to vedľa správy, ktorá nebola zrušená";
+"Play in background" = "Prehrávať na pozadí";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               CHAT THEMES                                //
@@ -3691,7 +3745,6 @@
 "Watchlist is empty" = "Zoznam sledovaných je prázdny";
 "Watchlist is full" = "Zoznam sledovaných je plný";
 "What changed on your watchlist" = "Čo sa zmenilo na tvojom zozname sledovaných";
-"Your watchlist stays." = "Tvoj zoznam sledovaných zostane zachovaný.";
 "Lost followers" = "Stratení sledovatelia";
 "Most visited" = "Najnavštevovanejšie";
 "Mutual followers" = "Spoloční sledovatelia";
@@ -3845,6 +3898,7 @@
 "Instagram's count changed, your followers list didn't" = "Počet na Instagrame sa zmenil, zoznam sledovateľov nie";
 "Not verified" = "Neoverené";
 "Group by" = "Zoskupiť podľa";
+"Your watchlist and notes stay." = "Tvoj zoznam sledovaných a poznámky zostanú zachované.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         SETTINGS VIEWS & DIALOGS                         //
@@ -4188,6 +4242,17 @@
 "Just open Telegram" = "Len otvoriť Telegram";
 "Ukrainian translation" = "Ukrajinský preklad";
 "Thai translation" = "Thajský preklad";
+"Romanian translation" = "Rumunský preklad";
+"Czech translation" = "Český preklad";
+"Add source" = "Pridať zdroj";
+"RyukGram source" = "Zdroj RyukGramu";
+"Sideloaded builds" = "Verzie cez sideload";
+"Tap your app to add RyukGram. New versions then show up there." = "Klepnite na svoju aplikáciu a pridajte RyukGram. Nové verzie sa potom zobrazia tam.";
+"Every build and source in one place" = "Všetky verzie a zdroje na jednom mieste";
+"Jailbreak" = "Jailbreak";
+"Copy jailbreak repo" = "Kopírovať jailbreak repozitár";
+"Preferred app" = "Preferovaná aplikácia";
+"The button next to Add source when an update is out." = "Tlačidlo vedľa Pridať zdroj, keď vyjde aktualizácia.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             HD DOWNLOADS                                 //
@@ -4272,7 +4337,6 @@
 "Fast, fixed-bitrate, GPU-accelerated." = "Rýchle, s pevným bitovým tokom, akcelerované GPU.";
 "Fastest, worst compression." = "Najrýchlejšie, najslabšia kompresia.";
 "Faststart" = "Faststart";
-"Faststart moves the MP4 index to the start so playback begins before the file fully buffers. Strip metadata removes source tags (creation date, handler, encoder) from the file." = "Faststart presunie index MP4 na začiatok, takže prehrávanie sa začne ešte pred úplným načítaním súboru do cache. Odstránenie metadát vymaže zo súboru zdrojové značky (dátum vytvorenia, obslužný program, kodér).";
 "FFmpeg documentation" = "Dokumentácia FFmpeg";
 "FFmpeg mux failed" = "Zmiešanie streamov pomocou FFmpeg zlyhalo";
 "Frame rate" = "Snímková frekvencia";
@@ -4316,6 +4380,7 @@
 "Visually lossless. RyukGram default." = "Vizuálne bezstratové. Predvolené nastavenie RyukGram.";
 "Widest compatibility, no B-frames." = "Najširšia kompatibilita, bez B-snímok.";
 "Worst quality." = "Najhoršia kvalita.";
+"Faststart moves the MP4 index to the start so playback begins before the file fully buffers." = "Faststart presunie index MP4 na začiatok, takže prehrávanie sa začne ešte pred úplným načítaním súboru do cache.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                          ACTION MENU CONFIG                              //
@@ -4352,7 +4417,6 @@
 "Submenu" = "Podmenu";
 "Tap" = "Ťuknutie";
 "Tap runs an action, so Hold opens the menu. Set Tap to Open menu to free Hold." = "Ťuknutie spustí akciu, takže podržanie otvorí menu. Nastavte ťuknutie na Otvoriť menu a podržanie sa uvoľní.";
-"Turn on Audio button in Story buttons" = "Zapnite Tlačidlo zvuku v Tlačidlách príbehov";
 "Turn on Block view receipts in Disappearing media" = "Zapnite Blokovať potvrdenia zobrazenia v Miznúcich médiách";
 "Turn on Enable story user list in Story seen receipts" = "Zapnite zoznam používateľov v Potvrdeniach zobrazenia príbehov";
 "Turn on Gallery in Media saving" = "Zapnite Galériu v Ukladaní médií";
@@ -4385,7 +4449,6 @@
 "Hide empty" = "Skryť prázdne";
 "Paste link" = "Vložiť odkaz";
 "User hub" = "Centrum používateľa";
-"Open it from the + button in a chat" = "Otvorte ho tlačidlom + v chate";
 "Hide story views" = "Skryť zobrazenia príbehov";
 "They won't see you viewed their stories" = "Nebude vedieť, že si videl jeho príbehy";
 "Hide instant views" = "Skryť zobrazenia okamihov";
@@ -4649,7 +4712,6 @@
 "The original content may no longer exist." = "Pôvodný obsah už nemusí existovať.";
 "This folder contains %ld file(s). They will be moved to the parent folder." = "Tento priečinok obsahuje %ld súborov. Presunú sa do nadradeného priečinka.";
 "This folder is empty." = "Tento priečinok je prázdny.";
-"This will permanently remove %ld file%@ from the gallery." = "Týmto sa natrvalo odstráni %ld súborov (%@) z galérie.";
 "This will permanently remove %ld file(s)." = "Týmto sa natrvalo odstráni %ld súborov.";
 "This will permanently remove this file from the gallery." = "Týmto sa tento súbor natrvalo odstráni z galérie.";
 "Thumb" = "Miniatúra";
@@ -5204,6 +5266,14 @@
 "Spam prevention" = "Prevencia spamu";
 "Voice and view-once messages take longer to send, so they always count within a minute." = "Hlasové a jednorazové správy sa posielajú dlhšie, preto sa vždy počítajú v rámci minúty.";
 "Only downloads use the bubble. Other tasks always show as a toast." = "Bublinu používajú iba sťahovania. Ostatné úlohy sa vždy zobrazia ako upozornenie.";
+"No sound" = "Bez zvuku";
+"Banner without sound" = "Banner bez zvuku";
+"Missed calls" = "Zmeškané hovory";
+"Login and security alerts always come through." = "Upozornenia na prihlásenie a zabezpečenie prídu vždy.";
+"Covers every account you're not using right now." = "Platí pre každý účet, ktorý práve nepoužívate.";
+"An account's own choice always applies, even while you're using it." = "Vlastná voľba účtu platí vždy, aj keď ho práve používate.";
+"Choose what each account can send you" = "Vyberte, čo vám môže každý účet posielať";
+"Silent, cleared by the next one or when you open Instagram" = "Ticho, zmizne s ďalším upozornením alebo po otvorení Instagramu";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              READ RECEIPTS                               //
@@ -5426,7 +5496,7 @@
 "App icons" = "Ikony aplikácie";
 "Hold any story ring to preview it without opening it." = "Podržte ľubovoľný kruh príbehu a zobrazte náhľad bez otvorenia.";
 "Scroll in preview" = "Posúvanie v náhľade";
-"Also loads older messages" = "Načíta aj staršie správy";
+"Loads older messages. Tap it to open the chat right there" = "Načíta staršie správy. Klepnutím otvoríte čet na tom istom mieste";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  CALLS                                   //

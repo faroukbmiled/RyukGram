@@ -283,7 +283,6 @@
 "%lu rules on" = "Увімкнено правил: %lu";
 "Carousels" = "Каруселі";
 "Paid partnerships" = "Платне партнерство";
-"Post rules" = "Правила дописів";
 "Posted" = "Опубліковано";
 "Posts labeled as a paid partnership" = "Дописи з позначкою платного партнерства";
 "Too long" = "Задовгі";
@@ -415,8 +414,6 @@
 "Leave DMs alone" = "Не чіпати повідомлення";
 "Nothing gets filtered in messages, or in reels and stories you open from a chat" = "У повідомленнях і в reels та історіях, відкритих із чату, нічого не фільтрується";
 "Your own posts, comments and story are never filtered." = "Ваші дописи, коментарі та історія ніколи не фільтруються.";
-"Play unavailable audio" = "Відтворювати недоступний звук";
-"Plays songs Instagram mutes in your region" = "Відтворює пісні, які Instagram вимикає у вашому регіоні";
 "Video sound" = "Звук відео";
 "How videos start until you tap a speaker" = "Як починаються відео, доки не натиснете динамік";
 "Sound on" = "Зі звуком";
@@ -436,6 +433,11 @@
 "Choose where they're removed" = "Виберіть, де їх прибирати";
 "Suggestions under your chats and in new chat" = "Рекомендації під чатами та в новому чаті";
 "Suggested for you on profiles and follower lists" = "Рекомендації у профілях і списках підписників";
+"Post rules" = "Правила дописів";
+"Songs pause other apps" = "Пісні ставлять інші застосунки на паузу";
+"Your music stops for songs in notes and the song picker, then continues" = "Ваша музика зупиняється на час пісень у нотатках і під час вибору пісні, а потім продовжується";
+"Explore tab" = "Вкладка «Цікаве»";
+"What tapping it does" = "Що робить дотик";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               DATE FORMAT                                //
@@ -565,7 +567,6 @@
 "Hide story highlights" = "Приховати актуальне з історій";
 "Story cards" = "Картки історій";
 "Choose which cards Instagram adds between stories" = "Виберіть, які картки Instagram додає між історіями";
-"Blocks the Trending and Music cards from loading. Restart to apply." = "Блокує завантаження карток \"Тренди\" та \"Музика\". Перезапустіть, щоб застосувати.";
 "Hide all promo cards" = "Приховати всі промокартки";
 "Hide by type" = "Приховати за типом";
 "Restyle" = "Змінити стиль";
@@ -656,7 +657,6 @@
 "Open reels in" = "Відкривати Reels у";
 "Recent stories" = "Недавні історії";
 "Continue where Instagram was" = "Продовжувати з місця в Instagram";
-"Reels and stories open at the same spot, in Expand and PiP" = "Reels та історії відкриваються з того самого місця в розгорнутому вигляді та PiP";
 "GIF from link" = "GIF за посиланням";
 "Paste a Giphy link or ID into any GIF search to use that GIF" = "Вставте посилання або ID Giphy у будь-який пошук GIF, щоб використати цей GIF";
 "Muted songs" = "Вимкнені пісні";
@@ -666,6 +666,10 @@
 "Watch again in feed" = "Повтор у стрічці";
 "Replays the reel in place instead of opening Reels" = "Повторює рілс на місці, не відкриваючи Reels";
 "No Instagram prompts" = "Без підказок Instagram";
+"Scroll between posts" = "Прокручування між дописами";
+"A tapped post opens with the ones around it" = "Допис відкривається разом із сусідніми";
+"Turns on every type below, including new ones Instagram adds later." = "Вмикає всі типи нижче, зокрема нові, які Instagram додасть пізніше.";
+"Videos keep their spot in Expand and PiP, and when you go back" = "Відео тривають з того самого місця в розгорнутому вигляді, у PiP і після повернення";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  REELS                                   //
@@ -743,7 +747,6 @@
 "Hides the floating overlay showing who reposted or commented on reels" = "Приховує плаваючу накладку, що показує, хто зробив репост або прокоментував Reels";
 "Drops the top bar while you watch reels" = "Прибирає верхню панель під час перегляду Reels";
 "Hide comment bar" = "Приховати панель коментарів";
-"Removes the stuck comment bar under reels opened from a profile" = "Прибирає закріплену панель коментарів під Reels, відкритими з профілю";
 "Stop at end" = "Зупиняти в кінці";
 "Limits" = "Ліміти";
 "Caps how many reels you can scroll in a row and blocks the refresh" = "Обмежує, скільки Reels можна прогорнути поспіль, і блокує оновлення";
@@ -796,7 +799,6 @@
 "Reels here have no limits and don't count toward All reels." = "Reels тут не мають лімітів і не враховуються в \"Усіх Reels\".";
 "%lu places" = "Місць: %lu";
 "Wait to open settings" = "Очікування перед відкриттям налаштувань";
-"Outside the Reels tab" = "Поза вкладкою Reels";
 "Always allowed" = "Завжди дозволено";
 "New day starts at" = "Новий день починається о";
 "Settings open soon" = "Налаштування скоро відкриються";
@@ -870,6 +872,11 @@
 "Removes Liked by, Followed by and Reposted by under reels" = "Прибирає «Подобається», «Стежить» і «Репостнув» під рілсами";
 "Disable hold to speed up" = "Вимкнути прискорення утриманням";
 "Holding the edge of a reel won't play it at 2x" = "Утримання краю рілса не вмикатиме 2x";
+"Removes Add comment from the bottom of opened reels" = "Прибирає «Додати коментар» унизу відкритих Reels";
+"Adds it to the reels menu. Stays on as you scroll until you exit" = "Додає пункт у меню Reels. Лишається під час гортання, доки ви не вийдете";
+"Turn on Full screen in Reels" = "Увімкніть «На весь екран» у розділі Reels";
+"Play in reverse" = "Відтворити задом наперед";
+"Outside Reels tab" = "Поза вкладкою Reels";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 PROFILE                                  //
@@ -933,7 +940,6 @@
 "Full number instead of 1.2M" = "Повне число замість 1.2M";
 "Long press" = "Довге натискання";
 "Zoom profile picture" = "Збільшити фото профілю";
-"Opens it full screen to zoom, share or save" = "Відкриває на весь екран, щоб збільшити, поділитися чи зберегти";
 "Adds View cover to the highlight menu" = "Додає «Переглянути обкладинку» в меню актуального";
 "Copy note" = "Копіювати нотатку";
 "Copies the text of a profile note" = "Копіює текст нотатки профілю";
@@ -971,6 +977,9 @@
 "Not interested" = "Не цікавить";
 "On screen" = "На екрані";
 "Everything, up to %lu" = "Усе, до %lu";
+"Hold one to open it full screen, in chats and groups too" = "Утримуйте, щоб відкрити на весь екран, у чатах і групах теж";
+"Private notes" = "Приватні нотатки";
+"Write notes about people, only you see them" = "Пишіть нотатки про людей, бачите їх лише ви";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            SAVING & DOWNLOADS                            //
@@ -1029,6 +1038,7 @@
 "Goes before every file name. Leave empty for none." = "Ставиться перед кожною назвою файлу. Залиште порожнім, якщо не потрібно.";
 "Replaces the options above" = "Замінює параметри вище";
 "Date only" = "Лише дата";
+"Hidden tags in what you save or share, like Instagram's tracking ID" = "Приховані мітки в тому, що ви зберігаєте або поширюєте, наприклад ID відстеження Instagram";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         DOWNLOAD QUEUE & MANAGER                         //
@@ -1115,8 +1125,6 @@
 "Only on stories with mentions or shared posts" = "Лише на історіях зі згадками або поширеними дописами";
 "Download, share, copy and more" = "Завантаження, поширення, копіювання та інше";
 "Placement, layout and which buttons show" = "Розміщення, розташування та які кнопки показувати";
-"Show buttons" = "Показувати кнопки";
-"On the story, or in the menu at the top right" = "На історії або в меню у верхньому правому куті";
 "Menu layout" = "Розташування меню";
 "How the buttons look inside the story menu" = "Як кнопки виглядають у меню історії";
 "Quick actions" = "Швидкі дії";
@@ -1171,8 +1179,6 @@
 "Audio" = "Аудіо";
 "Blocking mode" = "Режим блокування";
 "Marked-seen indicator" = "Індикатор позначення переглянутим";
-"Hide eye button" = "Приховати кнопку-око";
-"Fill eye button green" = "Заповнити кнопку-око зеленим";
 "Disable story seen receipt" = "Вимкнути сповіщення про перегляд історії";
 "Enable story user list" = "Увімкнути список користувачів історій";
 "Stops others from seeing that you viewed their story" = "Не дає іншим бачити, що ви переглянули їхню історію";
@@ -1258,6 +1264,9 @@
 "Shows Add to story even when the owner turned resharing off" = "Показує «Додати в історію», навіть якщо автор вимкнув репости";
 "Icon circle" = "Коло навколо значка";
 "Strike through" = "Закреслення";
+"Only in the story menu" = "Лише в меню історії";
+"Nothing to fold yet, it needs two related rows in this menu" = "Поки нема що згортати, потрібні два пов’язані рядки в цьому меню";
+"Green" = "Зелений";
 
 //////////////////////////////////////////////////////////////////////////////
 //                       MESSAGES — ACTIVITY NOTIFICATIONS                  //
@@ -1329,7 +1338,6 @@
 "Mark seen locally" = "Позначати переглянутим локально";
 "Read receipt mode" = "Режим сповіщень про прочитання";
 "Read receipts" = "Сповіщення про прочитання";
-"Show seen button" = "Показувати кнопку \"Переглянуто\"";
 "This will send a read receipt for the latest messages." = "Це надішле сповіщення про прочитання для останніх повідомлень.";
 "This will send a view receipt for the current message." = "Це надішле сповіщення про перегляд для поточного повідомлення.";
 "Uses your defaults" = "Використовує ваші налаштування за замовчуванням";
@@ -1365,7 +1373,6 @@
 "Left at %@%@ opacity" = "Залишено з прозорістю %@%@";
 "Makes the message see-through" = "Робить повідомлення напівпрозорим";
 "Marks messages someone unsent but you kept" = "Позначає повідомлення, надсилання яких хтось скасував, а ви зберегли";
-"No mark" = "Без позначки";
 "Paints the bubble one color" = "Фарбує бульбашку в один колір";
 "Show tag" = "Показувати мітку";
 "Tag" = "Мітка";
@@ -1606,17 +1613,12 @@
 
 "Chat header" = "Заголовок чату";
 "+ menu" = "Меню +";
-"Placement" = "Розміщення";
-"In the chat header, or in the + menu" = "У заголовку чату або в меню +";
 "How the actions look inside the + menu" = "Як дії виглядають у меню +";
 "Tap marks messages as seen, hold for every action" = "Дотик позначає повідомлення переглянутими, утримання — усі дії";
 "Chat list button" = "Кнопка списку чатів";
-"Adds or removes the chat from your chat list in one tap" = "Додає або видаляє чат із вашого списку чатів одним дотиком";
 "Disappearing media views button" = "Кнопка переглядів зникаючих медіа";
-"Shown when the seen button is hidden" = "Показується, коли кнопку \"Переглянуто\" приховано";
 "Chat buttons" = "Кнопки чату";
 "Header or + menu, and which buttons show" = "Заголовок або меню +, і які кнопки показувати";
-"Only used with the chat header placement. The + menu always lists every action that applies to the chat." = "Використовується лише з розміщенням у заголовку чату. Меню + завжди перелічує всі дії, що стосуються чату.";
 "Button marks seen once. Toggle sends receipts until you turn it off" = "Кнопка позначає переглянутим один раз. Перемикач надсилає сповіщення, доки ви його не вимкнете";
 "Send read receipts" = "Надсилати сповіщення про прочитання";
 "Send view receipts" = "Надсилати сповіщення про перегляд";
@@ -1826,6 +1828,52 @@
 "Members" = "Учасники";
 "Needs the deleted messages log. Muted chats and Do Not Disturb still miss messages, \"Keep running in background\" covers those." = "Потрібен журнал видалених повідомлень. Чати без звуку та «Не турбувати» пропускають повідомлення, їх покриває \"Продовжувати роботу у фоні\".";
 "The whole chat. Long chats take a while." = "Увесь чат. Довгі чати займають час.";
+"Private nicknames" = "Приватні прізвиська";
+"Only you see it" = "Бачите лише ви";
+"In the header, only without the seen button" = "У шапці лише без кнопки перегляду";
+"Only in the + menu" = "Лише в меню +";
+"In the header, only in chats that send read receipts" = "У шапці лише в чатах, де надсилаються звіти про прочитання";
+"Hide profile picture" = "Приховати фото профілю";
+"Show profile picture" = "Показати фото профілю";
+"Picture hidden" = "Фото приховано";
+"Rename people or hide their picture, only you see it" = "Перейменуйте людей або приховайте їхнє фото, бачите лише ви";
+"In-app banners" = "Банери в застосунку";
+"Instagram's banners while it's open" = "Банери Instagram, поки він відкритий";
+"Push notifications" = "Push-сповіщення";
+"RyukGram notifications" = "Сповіщення RyukGram";
+"Voice messages keep playing outside Instagram" = "Голосові повідомлення грають далі поза Instagram";
+"On in every chat" = "Увімкнено в усіх чатах";
+"Off in every chat" = "Вимкнено в усіх чатах";
+"Counts unread mentions in group chats. Tap for the next one, hold for the full list" = "Рахує непрочитані згадки в групах. Торкніться для переходу до наступної, утримуйте для повного списку";
+"Helium" = "Гелій";
+"Demonic" = "Демон";
+"Monster" = "Монстр";
+"Cupid" = "Купідон";
+"Android" = "Андроїд";
+"Machine" = "Машина";
+"Supernatural" = "Надприродний";
+"Double up" = "Подвійний голос";
+"Intercom" = "Домофон";
+"Microphone" = "Мікрофон";
+"Toy speaker" = "Іграшковий динамік";
+"Vinyl" = "Вініл";
+"Pixel" = "Піксель";
+"Stadium" = "Стадіон";
+"Fishbowl" = "Акваріум";
+"Dreamy" = "Мрійливий";
+"Swirl" = "Вихор";
+"Psychedelic" = "Психоделіка";
+"Wobble" = "Тремтіння";
+"Crunchy" = "Хрускіт";
+"Fuzz" = "Фуз";
+"Bass boost" = "Підсилення басів";
+"Intermission" = "Антракт";
+"Autotune" = "Автотюн";
+"Woman" = "Жінка";
+"Man" = "Чоловік";
+"Child" = "Дитина";
+"Whisper" = "Шепіт";
+"Choir" = "Хор";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                INSTANTS                                  //
@@ -2075,6 +2123,8 @@
 "Emoji reactions on an Instant" = "Емодзі-реакції на Instant";
 "Confirm highlight like" = "Підтвердження вподобання актуального";
 "Liking highlight" = "Вподобання актуального";
+"Explore refresh" = "Оновлення «Цікавого»";
+"Refresh Explore?" = "Оновити «Цікаве»?";
 
 //////////////////////////////////////////////////////////////////////////////
 //                           SECURITY & PRIVACY                             //
@@ -2914,8 +2964,6 @@
 "Remove the sort button from profile reels" = "Прибирає кнопку сортування з Reels у профілі";
 "Hold a highlight on your profile to move it" = "Утримуйте актуальне у своєму профілі, щоб перемістити його";
 "Move highlights" = "Переміщувати актуальне";
-"Story super likes" = "Суперлайки в історіях";
-"Hold the heart on a story to send a super like" = "Утримуйте серце в історії, щоб надіслати суперлайк";
 "Friends row" = "Ряд друзів";
 "Notes, stories and Instants from friends in one row above your chats" = "Нотатки, історії та Instants друзів в одному ряду над чатами";
 "Reels save button" = "Кнопка збереження в Reels";
@@ -2934,6 +2982,11 @@
 "Effect stickers in the note bubble editor" = "Стікери ефектів у редакторі бульбашки нотатки";
 "Old tab bar, inbox and profile header" = "Старі панель вкладок, вхідні та шапка профілю";
 "Turning one off removes only its own values." = "Вимкнення одного прибирає лише його власні значення.";
+"Instagram's new glass bar for typing in chats" = "Нова скляна панель Instagram для введення в чатах";
+"For you home" = "Головна «Для вас»";
+"Full screen posts and reels first, with a button to switch back" = "Спочатку дописи й Reels на весь екран, з кнопкою повернення";
+"No home switch button" = "Без кнопки зміни головної";
+"Removes the arrows button from the top and keeps the classic home" = "Прибирає кнопку зі стрілками вгорі й залишає класичну головну";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  DEBUG                                   //
@@ -3210,6 +3263,7 @@
 "Typing hidden in this chat" = "Набір тексту приховано в цьому чаті";
 "Not sent" = "Не надіслано";
 "Drop it next to a message that wasn't unsent" = "Поклади поруч із повідомленням, яке не скасували";
+"Play in background" = "Відтворювати у фоні";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               CHAT THEMES                                //
@@ -3691,7 +3745,6 @@
 "Watchlist is empty" = "Список спостереження порожній";
 "Watchlist is full" = "Список спостереження заповнений";
 "What changed on your watchlist" = "Що змінилося у вашому списку спостереження";
-"Your watchlist stays." = "Ваш список спостереження залишається.";
 "Lost followers" = "Втрачені підписники";
 "Most visited" = "Найбільше відвідувань";
 "Mutual followers" = "Взаємні підписники";
@@ -3845,6 +3898,7 @@
 "Instagram's count changed, your followers list didn't" = "Лічильник Instagram змінився, а список підписників ні";
 "Not verified" = "Не підтверджено";
 "Group by" = "Групувати";
+"Your watchlist and notes stay." = "Ваш список спостереження та нотатки залишаються.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         SETTINGS VIEWS & DIALOGS                         //
@@ -4188,6 +4242,17 @@
 "Just open Telegram" = "Просто відкрити Telegram";
 "Ukrainian translation" = "Український переклад";
 "Thai translation" = "Тайський переклад";
+"Romanian translation" = "Румунський переклад";
+"Czech translation" = "Чеський переклад";
+"Add source" = "Додати джерело";
+"RyukGram source" = "Джерело RyukGram";
+"Sideloaded builds" = "Збірки для сайдлоаду";
+"Tap your app to add RyukGram. New versions then show up there." = "Торкніться свого застосунку, щоб додати RyukGram. Нові версії з'являться там.";
+"Every build and source in one place" = "Усі збірки та джерела в одному місці";
+"Jailbreak" = "Джейлбрейк";
+"Copy jailbreak repo" = "Копіювати репозиторій для джейлбрейку";
+"Preferred app" = "Бажаний застосунок";
+"The button next to Add source when an update is out." = "Кнопка поруч із «Додати джерело», коли вийшло оновлення.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             HD DOWNLOADS                                 //
@@ -4272,7 +4337,6 @@
 "Fast, fixed-bitrate, GPU-accelerated." = "Швидко, фіксований бітрейт, з прискоренням GPU.";
 "Fastest, worst compression." = "Найшвидше, найгірше стиснення.";
 "Faststart" = "Faststart";
-"Faststart moves the MP4 index to the start so playback begins before the file fully buffers. Strip metadata removes source tags (creation date, handler, encoder) from the file." = "Faststart переносить індекс MP4 на початок, тож відтворення починається до повного буферизування файлу. \"Прибрати метадані\" видаляє з файлу вихідні теги (дата створення, обробник, кодувальник).";
 "FFmpeg documentation" = "Документація FFmpeg";
 "FFmpeg mux failed" = "Мультиплексування FFmpeg не вдалося";
 "Frame rate" = "Частота кадрів";
@@ -4316,6 +4380,7 @@
 "Visually lossless. RyukGram default." = "Візуально без втрат. Типово для RyukGram.";
 "Widest compatibility, no B-frames." = "Найширша сумісність, без B-кадрів.";
 "Worst quality." = "Найгірша якість.";
+"Faststart moves the MP4 index to the start so playback begins before the file fully buffers." = "Faststart переносить індекс MP4 на початок, тож відтворення починається до повного буферизування файлу.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                          ACTION MENU CONFIG                              //
@@ -4352,7 +4417,6 @@
 "Submenu" = "Підменю";
 "Tap" = "Дотик";
 "Tap runs an action, so Hold opens the menu. Set Tap to Open menu to free Hold." = "Дотик запускає дію, тому утримання відкриває меню. Призначте дотику «Відкрити меню», щоб звільнити утримання.";
-"Turn on Audio button in Story buttons" = "Увімкніть «Кнопка аудіо» в «Кнопках історії»";
 "Turn on Block view receipts in Disappearing media" = "Увімкніть «Блокувати сповіщення про перегляд» у «Зникаючих медіа»";
 "Turn on Enable story user list in Story seen receipts" = "Увімкніть «Увімкнути список користувачів історій» у «Сповіщеннях про перегляд історій»";
 "Turn on Gallery in Media saving" = "Увімкніть «Галерею» у «Збереженні медіа»";
@@ -4385,7 +4449,6 @@
 "Hide empty" = "Приховати порожні";
 "Paste link" = "Вставити посилання";
 "User hub" = "Центр користувача";
-"Open it from the + button in a chat" = "Відкрийте через кнопку + у чаті";
 "Hide story views" = "Приховати перегляд історій";
 "They won't see you viewed their stories" = "Не дізнається, що ви переглянули його історії";
 "Hide instant views" = "Приховати перегляд Instants";
@@ -4649,7 +4712,6 @@
 "The original content may no longer exist." = "Оригінальний контент міг уже не існувати.";
 "This folder contains %ld file(s). They will be moved to the parent folder." = "Ця папка містить файлів: %ld. Їх буде переміщено в батьківську папку.";
 "This folder is empty." = "Ця папка порожня.";
-"This will permanently remove %ld file%@ from the gallery." = "Це назавжди видалить %ld файл%@ із галереї.";
 "This will permanently remove %ld file(s)." = "Це назавжди видалить файлів: %ld.";
 "This will permanently remove this file from the gallery." = "Це назавжди видалить цей файл із галереї.";
 "Thumb" = "Мініатюра";
@@ -5204,6 +5266,14 @@
 "Spam prevention" = "Запобігання спаму";
 "Voice and view-once messages take longer to send, so they always count within a minute." = "Голосові й одноразові повідомлення надсилаються довше, тож завжди рахуються в межах хвилини.";
 "Only downloads use the bubble. Other tasks always show as a toast." = "Бульбашку використовують лише завантаження. Інші завдання завжди показуються як сповіщення.";
+"No sound" = "Без звуку";
+"Banner without sound" = "Банер без звуку";
+"Missed calls" = "Пропущені дзвінки";
+"Login and security alerts always come through." = "Сповіщення про вхід і безпеку надходять завжди.";
+"Covers every account you're not using right now." = "Діє для всіх акаунтів, якими ви зараз не користуєтеся.";
+"An account's own choice always applies, even while you're using it." = "Власне налаштування акаунта діє завжди, навіть коли ви ним користуєтеся.";
+"Choose what each account can send you" = "Виберіть, що може надсилати кожен акаунт";
+"Silent, cleared by the next one or when you open Instagram" = "Без звуку, зникає з наступним або після відкриття Instagram";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              READ RECEIPTS                               //
@@ -5426,7 +5496,7 @@
 "App icons" = "Іконки застосунку";
 "Hold any story ring to preview it without opening it." = "Утримуйте будь-яке кільце історії, щоб переглянути її, не відкриваючи.";
 "Scroll in preview" = "Прокрутка в попередньому перегляді";
-"Also loads older messages" = "Також завантажує старіші повідомлення";
+"Loads older messages. Tap it to open the chat right there" = "Завантажує старіші повідомлення. Торкніться, щоб відкрити чат на цьому місці";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  CALLS                                   //

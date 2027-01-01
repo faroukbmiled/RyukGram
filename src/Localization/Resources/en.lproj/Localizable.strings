@@ -283,7 +283,6 @@
 "%lu rules on" = "%lu rules on";
 "Carousels" = "Carousels";
 "Paid partnerships" = "Paid partnerships";
-"Post rules" = "Post rules";
 "Posted" = "Posted";
 "Posts labeled as a paid partnership" = "Posts labeled as a paid partnership";
 "Too long" = "Too long";
@@ -415,8 +414,6 @@
 "Leave DMs alone" = "Leave DMs alone";
 "Nothing gets filtered in messages, or in reels and stories you open from a chat" = "Nothing gets filtered in messages, or in reels and stories you open from a chat";
 "Your own posts, comments and story are never filtered." = "Your own posts, comments and story are never filtered.";
-"Play unavailable audio" = "Play unavailable audio";
-"Plays songs Instagram mutes in your region" = "Plays songs Instagram mutes in your region";
 "Video sound" = "Video sound";
 "How videos start until you tap a speaker" = "How videos start until you tap a speaker";
 "Sound on" = "Sound on";
@@ -436,6 +433,11 @@
 "Choose where they're removed" = "Choose where they're removed";
 "Suggestions under your chats and in new chat" = "Suggestions under your chats and in new chat";
 "Suggested for you on profiles and follower lists" = "Suggested for you on profiles and follower lists";
+"Post rules" = "Post rules";
+"Songs pause other apps" = "Songs pause other apps";
+"Your music stops for songs in notes and the song picker, then continues" = "Your music stops for songs in notes and the song picker, then continues";
+"Explore tab" = "Explore tab";
+"What tapping it does" = "What tapping it does";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               DATE FORMAT                                //
@@ -565,7 +567,6 @@
 "Hide story highlights" = "Hide story highlights";
 "Story cards" = "Story cards";
 "Choose which cards Instagram adds between stories" = "Choose which cards Instagram adds between stories";
-"Blocks the Trending and Music cards from loading. Restart to apply." = "Blocks the Trending and Music cards from loading. Restart to apply.";
 "Hide all promo cards" = "Hide all promo cards";
 "Hide by type" = "Hide by type";
 "Restyle" = "Restyle";
@@ -656,7 +657,6 @@
 "Open reels in" = "Open reels in";
 "Recent stories" = "Recent stories";
 "Continue where Instagram was" = "Continue where Instagram was";
-"Reels and stories open at the same spot, in Expand and PiP" = "Reels and stories open at the same spot, in Expand and PiP";
 "GIF from link" = "GIF from link";
 "Paste a Giphy link or ID into any GIF search to use that GIF" = "Paste a Giphy link or ID into any GIF search to use that GIF";
 "Muted songs" = "Muted songs";
@@ -666,6 +666,10 @@
 "Watch again in feed" = "Watch again in feed";
 "Replays the reel in place instead of opening Reels" = "Replays the reel in place instead of opening Reels";
 "No Instagram prompts" = "No Instagram prompts";
+"Scroll between posts" = "Scroll between posts";
+"A tapped post opens with the ones around it" = "A tapped post opens with the ones around it";
+"Turns on every type below, including new ones Instagram adds later." = "Turns on every type below, including new ones Instagram adds later.";
+"Videos keep their spot in Expand and PiP, and when you go back" = "Videos keep their spot in Expand and PiP, and when you go back";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  REELS                                   //
@@ -743,7 +747,6 @@
 "Hides the floating overlay showing who reposted or commented on reels" = "Hides the floating overlay showing who reposted or commented on reels";
 "Drops the top bar while you watch reels" = "Drops the top bar while you watch reels";
 "Hide comment bar" = "Hide comment bar";
-"Removes the stuck comment bar under reels opened from a profile" = "Removes the stuck comment bar under reels opened from a profile";
 "Stop at end" = "Stop at end";
 "Limits" = "Limits";
 "Caps how many reels you can scroll in a row and blocks the refresh" = "Caps how many reels you can scroll in a row and blocks the refresh";
@@ -796,7 +799,6 @@
 "Reels here have no limits and don't count toward All reels." = "Reels here have no limits and don't count toward All reels.";
 "%lu places" = "%lu places";
 "Wait to open settings" = "Wait to open settings";
-"Outside the Reels tab" = "Outside the Reels tab";
 "Always allowed" = "Always allowed";
 "New day starts at" = "New day starts at";
 "Settings open soon" = "Settings open soon";
@@ -870,6 +872,11 @@
 "Removes Liked by, Followed by and Reposted by under reels" = "Removes Liked by, Followed by and Reposted by under reels";
 "Disable hold to speed up" = "Disable hold to speed up";
 "Holding the edge of a reel won't play it at 2x" = "Holding the edge of a reel won't play it at 2x";
+"Removes Add comment from the bottom of opened reels" = "Removes Add comment from the bottom of opened reels";
+"Adds it to the reels menu. Stays on as you scroll until you exit" = "Adds it to the reels menu. Stays on as you scroll until you exit";
+"Turn on Full screen in Reels" = "Turn on Full screen in Reels";
+"Play in reverse" = "Play in reverse";
+"Outside Reels tab" = "Outside Reels tab";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 PROFILE                                  //
@@ -933,7 +940,6 @@
 "Full number instead of 1.2M" = "Full number instead of 1.2M";
 "Long press" = "Long press";
 "Zoom profile picture" = "Zoom profile picture";
-"Opens it full screen to zoom, share or save" = "Opens it full screen to zoom, share or save";
 "Adds View cover to the highlight menu" = "Adds View cover to the highlight menu";
 "Copy note" = "Copy note";
 "Copies the text of a profile note" = "Copies the text of a profile note";
@@ -971,6 +977,9 @@
 "Not interested" = "Not interested";
 "On screen" = "On screen";
 "Everything, up to %lu" = "Everything, up to %lu";
+"Hold one to open it full screen, in chats and groups too" = "Hold one to open it full screen, in chats and groups too";
+"Private notes" = "Private notes";
+"Write notes about people, only you see them" = "Write notes about people, only you see them";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            SAVING & DOWNLOADS                            //
@@ -1029,6 +1038,7 @@
 "Goes before every file name. Leave empty for none." = "Goes before every file name. Leave empty for none.";
 "Replaces the options above" = "Replaces the options above";
 "Date only" = "Date only";
+"Hidden tags in what you save or share, like Instagram's tracking ID" = "Hidden tags in what you save or share, like Instagram's tracking ID";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         DOWNLOAD QUEUE & MANAGER                         //
@@ -1115,8 +1125,6 @@
 "Only on stories with mentions or shared posts" = "Only on stories with mentions or shared posts";
 "Download, share, copy and more" = "Download, share, copy and more";
 "Placement, layout and which buttons show" = "Placement, layout and which buttons show";
-"Show buttons" = "Show buttons";
-"On the story, or in the menu at the top right" = "On the story, or in the menu at the top right";
 "Menu layout" = "Menu layout";
 "How the buttons look inside the story menu" = "How the buttons look inside the story menu";
 "Quick actions" = "Quick actions";
@@ -1171,8 +1179,6 @@
 "Audio" = "Audio";
 "Blocking mode" = "Blocking mode";
 "Marked-seen indicator" = "Marked-seen indicator";
-"Hide eye button" = "Hide eye button";
-"Fill eye button green" = "Fill eye button green";
 "Disable story seen receipt" = "Disable story seen receipt";
 "Enable story user list" = "Enable story user list";
 "Stops others from seeing that you viewed their story" = "Stops others from seeing that you viewed their story";
@@ -1258,6 +1264,9 @@
 "Shows Add to story even when the owner turned resharing off" = "Shows Add to story even when the owner turned resharing off";
 "Icon circle" = "Icon circle";
 "Strike through" = "Strike through";
+"Only in the story menu" = "Only in the story menu";
+"Nothing to fold yet, it needs two related rows in this menu" = "Nothing to fold yet, it needs two related rows in this menu";
+"Green" = "Green";
 
 //////////////////////////////////////////////////////////////////////////////
 //                       MESSAGES — ACTIVITY NOTIFICATIONS                  //
@@ -1329,7 +1338,6 @@
 "Mark seen locally" = "Mark seen locally";
 "Read receipt mode" = "Read receipt mode";
 "Read receipts" = "Read receipts";
-"Show seen button" = "Show seen button";
 "This will send a read receipt for the latest messages." = "This will send a read receipt for the latest messages.";
 "This will send a view receipt for the current message." = "This will send a view receipt for the current message.";
 "Uses your defaults" = "Uses your defaults";
@@ -1365,7 +1373,6 @@
 "Left at %@%@ opacity" = "Left at %@%@ opacity";
 "Makes the message see-through" = "Makes the message see-through";
 "Marks messages someone unsent but you kept" = "Marks messages someone unsent but you kept";
-"No mark" = "No mark";
 "Paints the bubble one color" = "Paints the bubble one color";
 "Show tag" = "Show tag";
 "Tag" = "Tag";
@@ -1606,17 +1613,12 @@
 
 "Chat header" = "Chat header";
 "+ menu" = "+ menu";
-"Placement" = "Placement";
-"In the chat header, or in the + menu" = "In the chat header, or in the + menu";
 "How the actions look inside the + menu" = "How the actions look inside the + menu";
 "Tap marks messages as seen, hold for every action" = "Tap marks messages as seen, hold for every action";
 "Chat list button" = "Chat list button";
-"Adds or removes the chat from your chat list in one tap" = "Adds or removes the chat from your chat list in one tap";
 "Disappearing media views button" = "Disappearing media views button";
-"Shown when the seen button is hidden" = "Shown when the seen button is hidden";
 "Chat buttons" = "Chat buttons";
 "Header or + menu, and which buttons show" = "Header or + menu, and which buttons show";
-"Only used with the chat header placement. The + menu always lists every action that applies to the chat." = "Only used with the chat header placement. The + menu always lists every action that applies to the chat.";
 "Button marks seen once. Toggle sends receipts until you turn it off" = "Button marks seen once. Toggle sends receipts until you turn it off";
 "Send read receipts" = "Send read receipts";
 "Send view receipts" = "Send view receipts";
@@ -1826,6 +1828,52 @@
 "Members" = "Members";
 "Needs the deleted messages log. Muted chats and Do Not Disturb still miss messages, \"Keep running in background\" covers those." = "Needs the deleted messages log. Muted chats and Do Not Disturb still miss messages, \"Keep running in background\" covers those.";
 "The whole chat. Long chats take a while." = "The whole chat. Long chats take a while.";
+"Private nicknames" = "Private nicknames";
+"Only you see it" = "Only you see it";
+"In the header, only without the seen button" = "In the header, only without the seen button";
+"Only in the + menu" = "Only in the + menu";
+"In the header, only in chats that send read receipts" = "In the header, only in chats that send read receipts";
+"Hide profile picture" = "Hide profile picture";
+"Show profile picture" = "Show profile picture";
+"Picture hidden" = "Picture hidden";
+"Rename people or hide their picture, only you see it" = "Rename people or hide their picture, only you see it";
+"In-app banners" = "In-app banners";
+"Instagram's banners while it's open" = "Instagram's banners while it's open";
+"Push notifications" = "Push notifications";
+"RyukGram notifications" = "RyukGram notifications";
+"Voice messages keep playing outside Instagram" = "Voice messages keep playing outside Instagram";
+"On in every chat" = "On in every chat";
+"Off in every chat" = "Off in every chat";
+"Counts unread mentions in group chats. Tap for the next one, hold for the full list" = "Counts unread mentions in group chats. Tap for the next one, hold for the full list";
+"Helium" = "Helium";
+"Demonic" = "Demonic";
+"Monster" = "Monster";
+"Cupid" = "Cupid";
+"Android" = "Android";
+"Machine" = "Machine";
+"Supernatural" = "Supernatural";
+"Double up" = "Double up";
+"Intercom" = "Intercom";
+"Microphone" = "Microphone";
+"Toy speaker" = "Toy speaker";
+"Vinyl" = "Vinyl";
+"Pixel" = "Pixel";
+"Stadium" = "Stadium";
+"Fishbowl" = "Fishbowl";
+"Dreamy" = "Dreamy";
+"Swirl" = "Swirl";
+"Psychedelic" = "Psychedelic";
+"Wobble" = "Wobble";
+"Crunchy" = "Crunchy";
+"Fuzz" = "Fuzz";
+"Bass boost" = "Bass boost";
+"Intermission" = "Intermission";
+"Autotune" = "Autotune";
+"Woman" = "Woman";
+"Man" = "Man";
+"Child" = "Child";
+"Whisper" = "Whisper";
+"Choir" = "Choir";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                INSTANTS                                  //
@@ -2075,6 +2123,8 @@
 "Emoji reactions on an Instant" = "Emoji reactions on an Instant";
 "Confirm highlight like" = "Confirm highlight like";
 "Liking highlight" = "Liking highlight";
+"Explore refresh" = "Explore refresh";
+"Refresh Explore?" = "Refresh Explore?";
 
 //////////////////////////////////////////////////////////////////////////////
 //                           SECURITY & PRIVACY                             //
@@ -2914,8 +2964,6 @@
 "Remove the sort button from profile reels" = "Remove the sort button from profile reels";
 "Hold a highlight on your profile to move it" = "Hold a highlight on your profile to move it";
 "Move highlights" = "Move highlights";
-"Story super likes" = "Story super likes";
-"Hold the heart on a story to send a super like" = "Hold the heart on a story to send a super like";
 "Friends row" = "Friends row";
 "Notes, stories and Instants from friends in one row above your chats" = "Notes, stories and Instants from friends in one row above your chats";
 "Reels save button" = "Reels save button";
@@ -2934,6 +2982,11 @@
 "Effect stickers in the note bubble editor" = "Effect stickers in the note bubble editor";
 "Old tab bar, inbox and profile header" = "Old tab bar, inbox and profile header";
 "Turning one off removes only its own values." = "Turning one off removes only its own values.";
+"Instagram's new glass bar for typing in chats" = "Instagram's new glass bar for typing in chats";
+"For you home" = "For you home";
+"Full screen posts and reels first, with a button to switch back" = "Full screen posts and reels first, with a button to switch back";
+"No home switch button" = "No home switch button";
+"Removes the arrows button from the top and keeps the classic home" = "Removes the arrows button from the top and keeps the classic home";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  DEBUG                                   //
@@ -3210,6 +3263,7 @@
 "Typing hidden in this chat" = "Typing hidden in this chat";
 "Not sent" = "Not sent";
 "Drop it next to a message that wasn't unsent" = "Drop it next to a message that wasn't unsent";
+"Play in background" = "Play in background";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               CHAT THEMES                                //
@@ -3691,7 +3745,6 @@
 "Watchlist is empty" = "Watchlist is empty";
 "Watchlist is full" = "Watchlist is full";
 "What changed on your watchlist" = "What changed on your watchlist";
-"Your watchlist stays." = "Your watchlist stays.";
 "Lost followers" = "Lost followers";
 "Most visited" = "Most visited";
 "Mutual followers" = "Mutual followers";
@@ -3845,6 +3898,7 @@
 "Instagram's count changed, your followers list didn't" = "Instagram's count changed, your followers list didn't";
 "Not verified" = "Not verified";
 "Group by" = "Group by";
+"Your watchlist and notes stay." = "Your watchlist and notes stay.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         SETTINGS VIEWS & DIALOGS                         //
@@ -4188,6 +4242,17 @@
 "Just open Telegram" = "Just open Telegram";
 "Ukrainian translation" = "Ukrainian translation";
 "Thai translation" = "Thai translation";
+"Romanian translation" = "Romanian translation";
+"Czech translation" = "Czech translation";
+"Add source" = "Add source";
+"RyukGram source" = "RyukGram source";
+"Sideloaded builds" = "Sideloaded builds";
+"Tap your app to add RyukGram. New versions then show up there." = "Tap your app to add RyukGram. New versions then show up there.";
+"Every build and source in one place" = "Every build and source in one place";
+"Jailbreak" = "Jailbreak";
+"Copy jailbreak repo" = "Copy jailbreak repo";
+"Preferred app" = "Preferred app";
+"The button next to Add source when an update is out." = "The button next to Add source when an update is out.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             HD DOWNLOADS                                 //
@@ -4272,7 +4337,6 @@
 "Fast, fixed-bitrate, GPU-accelerated." = "Fast, fixed-bitrate, GPU-accelerated.";
 "Fastest, worst compression." = "Fastest, worst compression.";
 "Faststart" = "Faststart";
-"Faststart moves the MP4 index to the start so playback begins before the file fully buffers. Strip metadata removes source tags (creation date, handler, encoder) from the file." = "Faststart moves the MP4 index to the start so playback begins before the file fully buffers. Strip metadata removes source tags (creation date, handler, encoder) from the file.";
 "FFmpeg documentation" = "FFmpeg documentation";
 "FFmpeg mux failed" = "FFmpeg mux failed";
 "Frame rate" = "Frame rate";
@@ -4316,6 +4380,7 @@
 "Visually lossless. RyukGram default." = "Visually lossless. RyukGram default.";
 "Widest compatibility, no B-frames." = "Widest compatibility, no B-frames.";
 "Worst quality." = "Worst quality.";
+"Faststart moves the MP4 index to the start so playback begins before the file fully buffers." = "Faststart moves the MP4 index to the start so playback begins before the file fully buffers.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                          ACTION MENU CONFIG                              //
@@ -4352,7 +4417,6 @@
 "Submenu" = "Submenu";
 "Tap" = "Tap";
 "Tap runs an action, so Hold opens the menu. Set Tap to Open menu to free Hold." = "Tap runs an action, so Hold opens the menu. Set Tap to Open menu to free Hold.";
-"Turn on Audio button in Story buttons" = "Turn on Audio button in Story buttons";
 "Turn on Block view receipts in Disappearing media" = "Turn on Block view receipts in Disappearing media";
 "Turn on Enable story user list in Story seen receipts" = "Turn on Enable story user list in Story seen receipts";
 "Turn on Gallery in Media saving" = "Turn on Gallery in Media saving";
@@ -4385,7 +4449,6 @@
 "Hide empty" = "Hide empty";
 "Paste link" = "Paste link";
 "User hub" = "User hub";
-"Open it from the + button in a chat" = "Open it from the + button in a chat";
 "Hide story views" = "Hide story views";
 "They won't see you viewed their stories" = "They won't see you viewed their stories";
 "Hide instant views" = "Hide instant views";
@@ -4649,7 +4712,6 @@
 "The original content may no longer exist." = "The original content may no longer exist.";
 "This folder contains %ld file(s). They will be moved to the parent folder." = "This folder contains %ld file(s). They will be moved to the parent folder.";
 "This folder is empty." = "This folder is empty.";
-"This will permanently remove %ld file%@ from the gallery." = "This will permanently remove %ld file%@ from the gallery.";
 "This will permanently remove %ld file(s)." = "This will permanently remove %ld file(s).";
 "This will permanently remove this file from the gallery." = "This will permanently remove this file from the gallery.";
 "Thumb" = "Thumb";
@@ -5204,6 +5266,14 @@
 "Spam prevention" = "Spam prevention";
 "Voice and view-once messages take longer to send, so they always count within a minute." = "Voice and view-once messages take longer to send, so they always count within a minute.";
 "Only downloads use the bubble. Other tasks always show as a toast." = "Only downloads use the bubble. Other tasks always show as a toast.";
+"No sound" = "No sound";
+"Banner without sound" = "Banner without sound";
+"Missed calls" = "Missed calls";
+"Login and security alerts always come through." = "Login and security alerts always come through.";
+"Covers every account you're not using right now." = "Covers every account you're not using right now.";
+"An account's own choice always applies, even while you're using it." = "An account's own choice always applies, even while you're using it.";
+"Choose what each account can send you" = "Choose what each account can send you";
+"Silent, cleared by the next one or when you open Instagram" = "Silent, cleared by the next one or when you open Instagram";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              READ RECEIPTS                               //
@@ -5426,7 +5496,7 @@
 "App icons" = "App icons";
 "Hold any story ring to preview it without opening it." = "Hold any story ring to preview it without opening it.";
 "Scroll in preview" = "Scroll in preview";
-"Also loads older messages" = "Also loads older messages";
+"Loads older messages. Tap it to open the chat right there" = "Loads older messages. Tap it to open the chat right there";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  CALLS                                   //

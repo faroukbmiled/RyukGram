@@ -283,7 +283,6 @@
 "%lu rules on" = "已开启 %lu 条规则";
 "Carousels" = "多图帖子";
 "Paid partnerships" = "付费合作";
-"Post rules" = "帖子规则";
 "Posted" = "发布时间";
 "Posts labeled as a paid partnership" = "标有付费合作的帖子";
 "Too long" = "太长";
@@ -415,8 +414,6 @@
 "Leave DMs alone" = "不处理私信";
 "Nothing gets filtered in messages, or in reels and stories you open from a chat" = "私信以及从聊天中打开的 Reels 和快拍都不过滤";
 "Your own posts, comments and story are never filtered." = "你自己的帖子、评论和快拍永远不会被过滤。";
-"Play unavailable audio" = "播放不可用的音频";
-"Plays songs Instagram mutes in your region" = "播放 Instagram 在你所在地区静音的歌曲";
 "Video sound" = "视频声音";
 "How videos start until you tap a speaker" = "点按扬声器前视频的开始方式";
 "Sound on" = "开启声音";
@@ -436,6 +433,11 @@
 "Choose where they're removed" = "选择在哪些位置移除";
 "Suggestions under your chats and in new chat" = "聊天下方和新聊天中的推荐";
 "Suggested for you on profiles and follower lists" = "主页和粉丝列表中的推荐";
+"Post rules" = "帖子规则";
+"Songs pause other apps" = "播放歌曲时暂停其他应用";
+"Your music stops for songs in notes and the song picker, then continues" = "播放笔记和选歌界面中的歌曲时，你的音乐会暂停，之后继续";
+"Explore tab" = "探索标签";
+"What tapping it does" = "点按时的操作";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               DATE FORMAT                                //
@@ -565,7 +567,6 @@
 "Hide story highlights" = "隐藏快拍精选";
 "Story cards" = "快拍卡片";
 "Choose which cards Instagram adds between stories" = "选择 Instagram 在快拍之间插入哪些卡片";
-"Blocks the Trending and Music cards from loading. Restart to apply." = "阻止热门和音乐卡片加载。重启后生效。";
 "Hide all promo cards" = "隐藏所有推广卡片";
 "Hide by type" = "按类型隐藏";
 "Restyle" = "重新风格化";
@@ -656,7 +657,6 @@
 "Open reels in" = "Reels 打开方式";
 "Recent stories" = "最近的快拍";
 "Continue where Instagram was" = "从 Instagram 播放位置继续";
-"Reels and stories open at the same spot, in Expand and PiP" = "在展开和画中画中，Reels 和快拍从同一位置打开";
 "GIF from link" = "通过链接发送 GIF";
 "Paste a Giphy link or ID into any GIF search to use that GIF" = "在任意 GIF 搜索中粘贴 Giphy 链接或 ID 即可使用该 GIF";
 "Muted songs" = "已静音的歌曲";
@@ -666,6 +666,10 @@
 "Watch again in feed" = "在动态中重看";
 "Replays the reel in place instead of opening Reels" = "在原处重播，不打开 Reels";
 "No Instagram prompts" = "隐藏 Instagram 提示";
+"Scroll between posts" = "在帖子间滚动";
+"A tapped post opens with the ones around it" = "打开帖子时一并显示前后的帖子";
+"Turns on every type below, including new ones Instagram adds later." = "开启以下所有类型，包括 Instagram 以后新增的类型。";
+"Videos keep their spot in Expand and PiP, and when you go back" = "展开、画中画以及返回时，视频都从原位置继续";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  REELS                                   //
@@ -743,7 +747,6 @@
 "Hides the floating overlay showing who reposted or commented on reels" = "隐藏 Reels 上显示谁转发或评论的浮动覆盖层";
 "Drops the top bar while you watch reels" = "观看 reels 时隐藏顶部栏";
 "Hide comment bar" = "隐藏留言栏";
-"Removes the stuck comment bar under reels opened from a profile" = "移除从主页打开的 reels 下方卡住的留言栏";
 "Stop at end" = "播完即停";
 "Limits" = "限制";
 "Caps how many reels you can scroll in a row and blocks the refresh" = "限制连续滑动的 reels 数量并阻止刷新";
@@ -796,7 +799,6 @@
 "Reels here have no limits and don't count toward All reels." = "这里的 Reels 不受限制，也不计入全部 Reels。";
 "%lu places" = "%lu 个位置";
 "Wait to open settings" = "等待后打开设置";
-"Outside the Reels tab" = "Reels 标签页以外";
 "Always allowed" = "始终允许";
 "New day starts at" = "新的一天开始于";
 "Settings open soon" = "设置即将打开";
@@ -870,6 +872,11 @@
 "Removes Liked by, Followed by and Reposted by under reels" = "移除 Reels 下方的赞过、关注了和转发了";
 "Disable hold to speed up" = "禁用长按加速";
 "Holding the edge of a reel won't play it at 2x" = "按住 Reels 边缘不会以 2 倍速播放";
+"Removes Add comment from the bottom of opened reels" = "移除打开的 reels 底部的“添加评论”";
+"Adds it to the reels menu. Stays on as you scroll until you exit" = "添加到 Reels 菜单。滑动时保持开启，直到你退出";
+"Turn on Full screen in Reels" = "在 Reels 中开启全屏";
+"Play in reverse" = "倒放";
+"Outside Reels tab" = "Reels 标签页以外";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 PROFILE                                  //
@@ -933,7 +940,6 @@
 "Full number instead of 1.2M" = "显示完整数字而不是 1.2M";
 "Long press" = "长按";
 "Zoom profile picture" = "放大头像";
-"Opens it full screen to zoom, share or save" = "全屏打开,可放大、分享或保存";
 "Adds View cover to the highlight menu" = "在精选快拍菜单中添加查看封面";
 "Copy note" = "复制便签";
 "Copies the text of a profile note" = "复制主页便签的文字";
@@ -971,6 +977,9 @@
 "Not interested" = "不感兴趣";
 "On screen" = "屏幕上的";
 "Everything, up to %lu" = "全部，最多 %lu 个";
+"Hold one to open it full screen, in chats and groups too" = "长按即可全屏打开,聊天和群组中也可用";
+"Private notes" = "私人备注";
+"Write notes about people, only you see them" = "给别人写备注，只有你能看到";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            SAVING & DOWNLOADS                            //
@@ -1029,6 +1038,7 @@
 "Goes before every file name. Leave empty for none." = "加在每个文件名前。留空则不加。";
 "Replaces the options above" = "替代上方选项";
 "Date only" = "仅日期";
+"Hidden tags in what you save or share, like Instagram's tracking ID" = "保存或分享的文件中的隐藏标签，例如 Instagram 的追踪 ID";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         DOWNLOAD QUEUE & MANAGER                         //
@@ -1115,8 +1125,6 @@
 "Only on stories with mentions or shared posts" = "仅在有提及或分享帖子的快拍上显示";
 "Download, share, copy and more" = "下载、分享、复制等";
 "Placement, layout and which buttons show" = "位置、布局和显示哪些按钮";
-"Show buttons" = "按钮位置";
-"On the story, or in the menu at the top right" = "在快拍上，或在右上角菜单中";
 "Menu layout" = "菜单布局";
 "How the buttons look inside the story menu" = "按钮在快拍菜单中的样式";
 "Quick actions" = "快捷操作";
@@ -1171,8 +1179,6 @@
 "Audio" = "音讯";
 "Blocking mode" = "封锁模式";
 "Marked-seen indicator" = "标记已看指示";
-"Hide eye button" = "隐藏眼睛按钮";
-"Fill eye button green" = "眼睛按钮填充为绿色";
 "Disable story seen receipt" = "停用故事已读回条";
 "Enable story user list" = "启用故事用户列表";
 "Stops others from seeing that you viewed their story" = "让别人看不到你看过他们的快拍";
@@ -1258,6 +1264,9 @@
 "Shows Add to story even when the owner turned resharing off" = "即使作者关闭了转发，也显示“添加到快拍”";
 "Icon circle" = "图标圆圈";
 "Strike through" = "删除线";
+"Only in the story menu" = "仅在快拍菜单中";
+"Nothing to fold yet, it needs two related rows in this menu" = "暂无可折叠的内容，此菜单中需要两个相关的行";
+"Green" = "绿色";
 
 //////////////////////////////////////////////////////////////////////////////
 //                       MESSAGES — ACTIVITY NOTIFICATIONS                  //
@@ -1329,7 +1338,6 @@
 "Mark seen locally" = "本地标记为已读";
 "Read receipt mode" = "已读回条模式";
 "Read receipts" = "已读回条";
-"Show seen button" = "显示已查看按钮";
 "This will send a read receipt for the latest messages." = "将会送出最新讯息的已读回条。";
 "This will send a view receipt for the current message." = "将会送出目前讯息的已观看回条。";
 "Uses your defaults" = "使用你的默认设置";
@@ -1365,7 +1373,6 @@
 "Left at %@%@ opacity" = "保持 %@%@ 不透明度";
 "Makes the message see-through" = "让消息半透明";
 "Marks messages someone unsent but you kept" = "标记别人撤回但被你保留的消息";
-"No mark" = "不标记";
 "Paints the bubble one color" = "把气泡涂成一种颜色";
 "Show tag" = "显示标签";
 "Tag" = "标签";
@@ -1606,17 +1613,12 @@
 
 "Chat header" = "聊天顶部";
 "+ menu" = "+ 菜单";
-"Placement" = "位置";
-"In the chat header, or in the + menu" = "在聊天顶部，或在 + 菜单中";
 "How the actions look inside the + menu" = "操作在 + 菜单中的样式";
 "Tap marks messages as seen, hold for every action" = "点按标记为已读，长按显示所有操作";
 "Chat list button" = "聊天列表按钮";
-"Adds or removes the chat from your chat list in one tap" = "一键将聊天加入或移出你的列表";
 "Disappearing media views button" = "消失媒体查看按钮";
-"Shown when the seen button is hidden" = "已读按钮隐藏时显示";
 "Chat buttons" = "聊天按钮";
 "Header or + menu, and which buttons show" = "顶部或 + 菜单，以及显示哪些按钮";
-"Only used with the chat header placement. The + menu always lists every action that applies to the chat." = "仅在聊天顶部位置时使用。+ 菜单始终列出适用于该聊天的所有操作。";
 "Button marks seen once. Toggle sends receipts until you turn it off" = "按钮只标记一次已读。开关会持续发送回执，直到你关闭";
 "Send read receipts" = "发送已读回执";
 "Send view receipts" = "发送查看回执";
@@ -1826,6 +1828,52 @@
 "Members" = "成员";
 "Needs the deleted messages log. Muted chats and Do Not Disturb still miss messages, \"Keep running in background\" covers those." = "需要已删除消息记录。静音聊天和勿扰模式仍会漏掉消息，可用“在后台保持运行”补上。";
 "The whole chat. Long chats take a while." = "整个聊天。长聊天需要一些时间。";
+"Private nicknames" = "私人昵称";
+"Only you see it" = "仅你可见";
+"In the header, only without the seen button" = "在顶栏中,仅当没有已读按钮时";
+"Only in the + menu" = "仅在 + 菜单中";
+"In the header, only in chats that send read receipts" = "在顶栏中,仅限会发送已读回执的聊天";
+"Hide profile picture" = "隐藏头像";
+"Show profile picture" = "显示头像";
+"Picture hidden" = "头像已隐藏";
+"Rename people or hide their picture, only you see it" = "给别人改名或隐藏头像,只有你能看到";
+"In-app banners" = "应用内横幅";
+"Instagram's banners while it's open" = "Instagram 打开时显示的横幅";
+"Push notifications" = "推送通知";
+"RyukGram notifications" = "RyukGram 通知";
+"Voice messages keep playing outside Instagram" = "离开 Instagram 后继续播放语音讯息";
+"On in every chat" = "在所有聊天中开启";
+"Off in every chat" = "在所有聊天中关闭";
+"Counts unread mentions in group chats. Tap for the next one, hold for the full list" = "统计群聊中的未读提及。轻点跳到下一条，长按查看完整列表";
+"Helium" = "氦气";
+"Demonic" = "恶魔";
+"Monster" = "怪兽";
+"Cupid" = "丘比特";
+"Android" = "仿生人";
+"Machine" = "机器";
+"Supernatural" = "超自然";
+"Double up" = "双重声音";
+"Intercom" = "对讲机";
+"Microphone" = "麦克风";
+"Toy speaker" = "玩具喇叭";
+"Vinyl" = "黑胶唱片";
+"Pixel" = "像素";
+"Stadium" = "体育场";
+"Fishbowl" = "鱼缸";
+"Dreamy" = "梦幻";
+"Swirl" = "漩涡";
+"Psychedelic" = "迷幻";
+"Wobble" = "颤动";
+"Crunchy" = "嘎吱";
+"Fuzz" = "破音";
+"Bass boost" = "低音增强";
+"Intermission" = "幕间";
+"Autotune" = "自动调音";
+"Woman" = "女声";
+"Man" = "男声";
+"Child" = "童声";
+"Whisper" = "耳语";
+"Choir" = "合唱";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                INSTANTS                                  //
@@ -2075,6 +2123,8 @@
 "Emoji reactions on an Instant" = "对 Instant 的表情回应";
 "Confirm highlight like" = "确认快拍精选点赞";
 "Liking highlight" = "正在赞快拍精选";
+"Explore refresh" = "刷新探索";
+"Refresh Explore?" = "刷新探索？";
 
 //////////////////////////////////////////////////////////////////////////////
 //                           SECURITY & PRIVACY                             //
@@ -2914,8 +2964,6 @@
 "Remove the sort button from profile reels" = "移除主页 Reels 的排序按钮";
 "Hold a highlight on your profile to move it" = "在主页长按精选快拍即可移动";
 "Move highlights" = "移动精选快拍";
-"Story super likes" = "快拍超级赞";
-"Hold the heart on a story to send a super like" = "长按快拍上的爱心发送超级赞";
 "Friends row" = "好友栏";
 "Notes, stories and Instants from friends in one row above your chats" = "好友的便签、快拍和 Instants 在聊天上方排成一行";
 "Reels save button" = "Reels 收藏按钮";
@@ -2934,6 +2982,11 @@
 "Effect stickers in the note bubble editor" = "便签气泡编辑器中的特效贴纸";
 "Old tab bar, inbox and profile header" = "旧版标签栏、收件箱和主页顶部";
 "Turning one off removes only its own values." = "关闭其中一项只会移除它自己的值。";
+"Instagram's new glass bar for typing in chats" = "Instagram 聊天中新的玻璃输入栏";
+"For you home" = "“为你推荐”首页";
+"Full screen posts and reels first, with a button to switch back" = "优先全屏显示帖子和 Reels，并有按钮可切换回来";
+"No home switch button" = "隐藏首页切换按钮";
+"Removes the arrows button from the top and keeps the classic home" = "移除顶部的箭头按钮并保留经典首页";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  DEBUG                                   //
@@ -3210,6 +3263,7 @@
 "Typing hidden in this chat" = "此聊天已隐藏输入状态";
 "Not sent" = "未发送";
 "Drop it next to a message that wasn't unsent" = "请放在未撤回的消息旁边";
+"Play in background" = "后台播放";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               CHAT THEMES                                //
@@ -3691,7 +3745,6 @@
 "Watchlist is empty" = "观察列表为空";
 "Watchlist is full" = "观察列表已满";
 "What changed on your watchlist" = "观察列表中的变更";
-"Your watchlist stays." = "观察列表将保留。";
 "Lost followers" = "失去的粉丝";
 "Most visited" = "最常浏览";
 "Mutual followers" = "互相追踪";
@@ -3845,6 +3898,7 @@
 "Instagram's count changed, your followers list didn't" = "Instagram 的计数变了，你的粉丝列表没有变";
 "Not verified" = "未验证";
 "Group by" = "分组方式";
+"Your watchlist and notes stay." = "观察列表和备注将保留。";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         SETTINGS VIEWS & DIALOGS                         //
@@ -4188,6 +4242,17 @@
 "Just open Telegram" = "仅打开 Telegram";
 "Ukrainian translation" = "乌克兰语翻译";
 "Thai translation" = "泰语翻译";
+"Romanian translation" = "罗马尼亚语翻译";
+"Czech translation" = "捷克语翻译";
+"Add source" = "添加源";
+"RyukGram source" = "RyukGram 源";
+"Sideloaded builds" = "侧载版本";
+"Tap your app to add RyukGram. New versions then show up there." = "点按你使用的应用来添加 RyukGram，新版本会显示在那里。";
+"Every build and source in one place" = "所有版本和源集中在一处";
+"Jailbreak" = "越狱";
+"Copy jailbreak repo" = "复制越狱软件源";
+"Preferred app" = "首选应用";
+"The button next to Add source when an update is out." = "有更新时“添加源”旁边的按钮。";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             HD DOWNLOADS                                 //
@@ -4272,7 +4337,6 @@
 "Fast, fixed-bitrate, GPU-accelerated." = "快速、固定比特率、GPU 加速。";
 "Fastest, worst compression." = "最快，压缩率最差。";
 "Faststart" = "快速启动";
-"Faststart moves the MP4 index to the start so playback begins before the file fully buffers. Strip metadata removes source tags (creation date, handler, encoder) from the file." = "“快速启动”会将 MP4 索引移到文件开头，使文件未完全缓冲即可开始播放。“清除元数据”会从文件中移除源标签（创建日期、处理器、编码器）。";
 "FFmpeg documentation" = "FFmpeg 文档";
 "FFmpeg mux failed" = "FFmpeg 混流失败";
 "Frame rate" = "帧率";
@@ -4316,6 +4380,7 @@
 "Visually lossless. RyukGram default." = "视觉无损。RyukGram 默认。";
 "Widest compatibility, no B-frames." = "兼容性最广，无 B 帧。";
 "Worst quality." = "最差画质。";
+"Faststart moves the MP4 index to the start so playback begins before the file fully buffers." = "“快速启动”会将 MP4 索引移到文件开头，使文件未完全缓冲即可开始播放。";
 
 //////////////////////////////////////////////////////////////////////////////
 //                          ACTION MENU CONFIG                              //
@@ -4352,7 +4417,6 @@
 "Submenu" = "子菜单";
 "Tap" = "点按";
 "Tap runs an action, so Hold opens the menu. Set Tap to Open menu to free Hold." = "轻点会执行操作，所以长按打开菜单。将轻点设为打开菜单即可释放长按。";
-"Turn on Audio button in Story buttons" = "请在快拍按钮中打开声音按钮";
 "Turn on Block view receipts in Disappearing media" = "请在限时消息中打开屏蔽已读回执";
 "Turn on Enable story user list in Story seen receipts" = "请在快拍已读回执中打开快拍用户列表";
 "Turn on Gallery in Media saving" = "请在媒体保存中打开图库";
@@ -4385,7 +4449,6 @@
 "Hide empty" = "隐藏空项";
 "Paste link" = "粘贴链接";
 "User hub" = "用户中心";
-"Open it from the + button in a chat" = "在聊天的 + 按钮中打开";
 "Hide story views" = "隐藏快拍浏览";
 "They won't see you viewed their stories" = "对方不会知道你看过其快拍";
 "Hide instant views" = "隐藏瞬间浏览";
@@ -4649,7 +4712,6 @@
 "The original content may no longer exist." = "原始内容可能已不存在。";
 "This folder contains %ld file(s). They will be moved to the parent folder." = "此文件夹包含 %ld 个文件。它们将被移动到上级文件夹。";
 "This folder is empty." = "此文件夹为空。";
-"This will permanently remove %ld file%@ from the gallery." = "这将从图库中永久删除 %ld 个文件%@。";
 "This will permanently remove %ld file(s)." = "这将永久删除 %ld 个文件。";
 "This will permanently remove this file from the gallery." = "这将从图库中永久删除此文件。";
 "Thumb" = "缩略图";
@@ -5204,6 +5266,14 @@
 "Spam prevention" = "防止刷屏";
 "Voice and view-once messages take longer to send, so they always count within a minute." = "语音和阅后即焚消息发送更慢,因此始终按一分钟计算。";
 "Only downloads use the bubble. Other tasks always show as a toast." = "只有下载使用气泡。其他任务始终显示为提示。";
+"No sound" = "无声音";
+"Banner without sound" = "横幅但无声音";
+"Missed calls" = "未接来电";
+"Login and security alerts always come through." = "登录和安全提醒始终会显示。";
+"Covers every account you're not using right now." = "适用于你当前未使用的所有账号。";
+"An account's own choice always applies, even while you're using it." = "账号自己的设置始终生效，即使你正在使用它。";
+"Choose what each account can send you" = "选择每个账号可以向你发送什么";
+"Silent, cleared by the next one or when you open Instagram" = "静默送达，下一条到来或打开 Instagram 时清除";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              READ RECEIPTS                               //
@@ -5426,7 +5496,7 @@
 "App icons" = "应用图标";
 "Hold any story ring to preview it without opening it." = "长按任意快拍光圈即可预览而不打开。";
 "Scroll in preview" = "在预览中滚动";
-"Also loads older messages" = "也会加载较早的消息";
+"Loads older messages. Tap it to open the chat right there" = "加载较早的消息。点按即可在该位置打开聊天";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  CALLS                                   //

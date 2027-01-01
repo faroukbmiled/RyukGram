@@ -283,7 +283,6 @@
 "%lu rules on" = "Правил включено: %lu";
 "Carousels" = "Карусели";
 "Paid partnerships" = "Платное партнёрство";
-"Post rules" = "Правила публикаций";
 "Posted" = "Опубликовано";
 "Posts labeled as a paid partnership" = "Публикации с пометкой о платном партнёрстве";
 "Too long" = "Слишком длинные";
@@ -415,8 +414,6 @@
 "Leave DMs alone" = "Не трогать сообщения";
 "Nothing gets filtered in messages, or in reels and stories you open from a chat" = "Ничего не фильтруется в сообщениях и в reels и историях, открытых из чата";
 "Your own posts, comments and story are never filtered." = "Ваши посты, комментарии и история никогда не фильтруются.";
-"Play unavailable audio" = "Воспроизводить недоступный звук";
-"Plays songs Instagram mutes in your region" = "Воспроизводит песни, которые Instagram глушит в вашем регионе";
 "Video sound" = "Звук видео";
 "How videos start until you tap a speaker" = "Как начинаются видео, пока не нажмёте на динамик";
 "Sound on" = "Со звуком";
@@ -436,6 +433,11 @@
 "Choose where they're removed" = "Выберите, где их убирать";
 "Suggestions under your chats and in new chat" = "Рекомендации под чатами и в новом чате";
 "Suggested for you on profiles and follower lists" = "Рекомендации в профилях и списках подписчиков";
+"Post rules" = "Правила публикаций";
+"Songs pause other apps" = "Песни ставят другие приложения на паузу";
+"Your music stops for songs in notes and the song picker, then continues" = "Ваша музыка останавливается на время песен в заметках и при выборе песни, затем продолжается";
+"Explore tab" = "Вкладка «Интересное»";
+"What tapping it does" = "Что делает нажатие";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               DATE FORMAT                                //
@@ -565,7 +567,6 @@
 "Hide story highlights" = "Скрыть актуальное из историй";
 "Story cards" = "Карточки историй";
 "Choose which cards Instagram adds between stories" = "Выберите, какие карточки Instagram добавляет между историями";
-"Blocks the Trending and Music cards from loading. Restart to apply." = "Блокирует загрузку карточек «В тренде» и «Музыка». Перезапустите для применения.";
 "Hide all promo cards" = "Скрыть все промо-карточки";
 "Hide by type" = "Скрыть по типу";
 "Restyle" = "Restyle";
@@ -656,7 +657,6 @@
 "Open reels in" = "Открывать рилсы в";
 "Recent stories" = "Недавние истории";
 "Continue where Instagram was" = "Продолжать с места в Instagram";
-"Reels and stories open at the same spot, in Expand and PiP" = "Reels и истории открываются с того же места в развёрнутом виде и PiP";
 "GIF from link" = "GIF по ссылке";
 "Paste a Giphy link or ID into any GIF search to use that GIF" = "Вставьте ссылку или ID Giphy в любой поиск GIF, чтобы использовать этот GIF";
 "Muted songs" = "Заглушённые песни";
@@ -666,6 +666,10 @@
 "Watch again in feed" = "Повтор в ленте";
 "Replays the reel in place instead of opening Reels" = "Повторяет рилс на месте, не открывая Reels";
 "No Instagram prompts" = "Без подсказок Instagram";
+"Scroll between posts" = "Прокрутка между публикациями";
+"A tapped post opens with the ones around it" = "Публикация открывается вместе с соседними";
+"Turns on every type below, including new ones Instagram adds later." = "Включает все типы ниже, в том числе новые, которые Instagram добавит позже.";
+"Videos keep their spot in Expand and PiP, and when you go back" = "Видео продолжаются с того же места в развёрнутом виде, в PiP и при возврате";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  REELS                                   //
@@ -743,7 +747,6 @@
 "Hides the floating overlay showing who reposted or commented on reels" = "Скрывает плавающую панель с информацией о том, кто репостнул или прокомментировал рилс";
 "Drops the top bar while you watch reels" = "Скрывает верхнюю панель при просмотре reels";
 "Hide comment bar" = "Скрыть панель комментариев";
-"Removes the stuck comment bar under reels opened from a profile" = "Убирает зависшую панель комментариев под reels, открытыми из профиля";
 "Stop at end" = "Остановиться в конце";
 "Limits" = "Ограничения";
 "Caps how many reels you can scroll in a row and blocks the refresh" = "Ограничивает число reels подряд и блокирует обновление";
@@ -796,7 +799,6 @@
 "Reels here have no limits and don't count toward All reels." = "Здесь у Reels нет лимитов, и они не учитываются во всех Reels.";
 "%lu places" = "Мест: %lu";
 "Wait to open settings" = "Ожидание перед настройками";
-"Outside the Reels tab" = "Вне вкладки Reels";
 "Always allowed" = "Всегда разрешено";
 "New day starts at" = "Новый день начинается в";
 "Settings open soon" = "Настройки скоро откроются";
@@ -870,6 +872,11 @@
 "Removes Liked by, Followed by and Reposted by under reels" = "Убирает «Нравится», «Подписан» и «Репостнул» под рилсами";
 "Disable hold to speed up" = "Отключить ускорение при удержании";
 "Holding the edge of a reel won't play it at 2x" = "Удержание края рилса не включит скорость 2x";
+"Removes Add comment from the bottom of opened reels" = "Убирает «Добавить комментарий» внизу открытых reels";
+"Adds it to the reels menu. Stays on as you scroll until you exit" = "Добавляет пункт в меню Reels. Остаётся при прокрутке, пока вы не выйдете";
+"Turn on Full screen in Reels" = "Включите «На весь экран» в разделе Reels";
+"Play in reverse" = "Воспроизвести задом наперёд";
+"Outside Reels tab" = "Вне вкладки Reels";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 PROFILE                                  //
@@ -933,7 +940,6 @@
 "Full number instead of 1.2M" = "Полное число вместо 1.2M";
 "Long press" = "Долгое нажатие";
 "Zoom profile picture" = "Увеличить фото профиля";
-"Opens it full screen to zoom, share or save" = "Открывает на весь экран: увеличить, поделиться, сохранить";
 "Adds View cover to the highlight menu" = "Добавляет «Показать обложку» в меню актуального";
 "Copy note" = "Копировать заметку";
 "Copies the text of a profile note" = "Копирует текст заметки профиля";
@@ -971,6 +977,9 @@
 "Not interested" = "Не интересует";
 "On screen" = "На экране";
 "Everything, up to %lu" = "Всё, до %lu";
+"Hold one to open it full screen, in chats and groups too" = "Удерживайте, чтобы открыть на весь экран, в чатах и группах тоже";
+"Private notes" = "Личные заметки";
+"Write notes about people, only you see them" = "Пишите заметки о людях, видите их только вы";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            SAVING & DOWNLOADS                            //
@@ -1029,6 +1038,7 @@
 "Goes before every file name. Leave empty for none." = "Ставится перед каждым именем файла. Оставьте пустым, если не нужно.";
 "Replaces the options above" = "Заменяет параметры выше";
 "Date only" = "Только дата";
+"Hidden tags in what you save or share, like Instagram's tracking ID" = "Скрытые метки в том, что вы сохраняете или отправляете, например ID отслеживания Instagram";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         DOWNLOAD QUEUE & MANAGER                         //
@@ -1115,8 +1125,6 @@
 "Only on stories with mentions or shared posts" = "Только в историях с упоминаниями или репостами";
 "Download, share, copy and more" = "Скачать, поделиться, скопировать и другое";
 "Placement, layout and which buttons show" = "Расположение, вид и какие кнопки показывать";
-"Show buttons" = "Где показывать кнопки";
-"On the story, or in the menu at the top right" = "На истории или в меню справа вверху";
 "Menu layout" = "Вид меню";
 "How the buttons look inside the story menu" = "Как кнопки выглядят в меню истории";
 "Quick actions" = "Быстрые действия";
@@ -1171,8 +1179,6 @@
 "Audio" = "Аудио";
 "Blocking mode" = "Режим блокировки";
 "Marked-seen indicator" = "Индикатор отмеченных просмотренными";
-"Hide eye button" = "Скрыть кнопку глаза";
-"Fill eye button green" = "Закрасить кнопку глаза зелёным";
 "Disable story seen receipt" = "Отключить уведомления о просмотре историй";
 "Enable story user list" = "Включить список пользователей историй";
 "Stops others from seeing that you viewed their story" = "Скрывает от других, что вы посмотрели их историю";
@@ -1258,6 +1264,9 @@
 "Shows Add to story even when the owner turned resharing off" = "Показывает «Добавить в историю», даже если автор запретил репосты";
 "Icon circle" = "Круг вокруг значка";
 "Strike through" = "Зачёркивание";
+"Only in the story menu" = "Только в меню истории";
+"Nothing to fold yet, it needs two related rows in this menu" = "Пока нечего сворачивать, нужны две связанные строки в этом меню";
+"Green" = "Зелёный";
 
 //////////////////////////////////////////////////////////////////////////////
 //                       MESSAGES — ACTIVITY NOTIFICATIONS                  //
@@ -1329,7 +1338,6 @@
 "Mark seen locally" = "Отмечать прочитанным локально";
 "Read receipt mode" = "Режим уведомлений о прочтении";
 "Read receipts" = "Уведомления о прочтении";
-"Show seen button" = "Показывать кнопку просмотра";
 "This will send a read receipt for the latest messages." = "Будет отправлено уведомление о прочтении для последних сообщений.";
 "This will send a view receipt for the current message." = "Будет отправлено уведомление о просмотре для текущего сообщения.";
 "Uses your defaults" = "Использует ваши настройки по умолчанию";
@@ -1365,7 +1373,6 @@
 "Left at %@%@ opacity" = "Остаётся с непрозрачностью %@%@";
 "Makes the message see-through" = "Делает сообщение полупрозрачным";
 "Marks messages someone unsent but you kept" = "Отмечает сообщения, которые удалили, а вы сохранили";
-"No mark" = "Без отметки";
 "Paints the bubble one color" = "Красит пузырь в один цвет";
 "Show tag" = "Показывать метку";
 "Tag" = "Метка";
@@ -1606,17 +1613,12 @@
 
 "Chat header" = "Шапка чата";
 "+ menu" = "Меню + ";
-"Placement" = "Расположение";
-"In the chat header, or in the + menu" = "В заголовке чата или в меню +";
 "How the actions look inside the + menu" = "Как действия выглядят в меню +";
 "Tap marks messages as seen, hold for every action" = "Нажатие отмечает сообщения просмотренными, удержание открывает все действия";
 "Chat list button" = "Кнопка списка чатов";
-"Adds or removes the chat from your chat list in one tap" = "Добавляет или убирает чат из вашего списка одним нажатием";
 "Disappearing media views button" = "Кнопка просмотров исчезающих медиа";
-"Shown when the seen button is hidden" = "Показывается, когда кнопка просмотра скрыта";
 "Chat buttons" = "Кнопки чата";
 "Header or + menu, and which buttons show" = "Шапка или меню +  и какие кнопки показывать";
-"Only used with the chat header placement. The + menu always lists every action that applies to the chat." = "Используется только при расположении в шапке чата. Меню +  всегда показывает все действия, доступные для чата.";
 "Button marks seen once. Toggle sends receipts until you turn it off" = "Кнопка отмечает прочтение один раз. Переключатель отправляет отметки, пока вы его не выключите";
 "Send read receipts" = "Отправлять отметки о прочтении";
 "Send view receipts" = "Отправлять отметки о просмотре";
@@ -1826,6 +1828,52 @@
 "Members" = "Участники";
 "Needs the deleted messages log. Muted chats and Do Not Disturb still miss messages, \"Keep running in background\" covers those." = "Нужен журнал удалённых сообщений. Чаты без звука и режим «Не беспокоить» пропускают сообщения, их покрывает \"Продолжать работу в фоне\".";
 "The whole chat. Long chats take a while." = "Весь чат. Длинные чаты занимают время.";
+"Private nicknames" = "Личные прозвища";
+"Only you see it" = "Видите только вы";
+"In the header, only without the seen button" = "В шапке только без кнопки просмотра";
+"Only in the + menu" = "Только в меню +";
+"In the header, only in chats that send read receipts" = "В шапке только в чатах, где отправляются отчёты о прочтении";
+"Hide profile picture" = "Скрыть фото профиля";
+"Show profile picture" = "Показать фото профиля";
+"Picture hidden" = "Фото скрыто";
+"Rename people or hide their picture, only you see it" = "Переименуйте людей или скройте их фото, видите только вы";
+"In-app banners" = "Баннеры в приложении";
+"Instagram's banners while it's open" = "Баннеры Instagram, пока он открыт";
+"Push notifications" = "Push-уведомления";
+"RyukGram notifications" = "Уведомления RyukGram";
+"Voice messages keep playing outside Instagram" = "Голосовые сообщения продолжают играть вне Instagram";
+"On in every chat" = "Включено во всех чатах";
+"Off in every chat" = "Выключено во всех чатах";
+"Counts unread mentions in group chats. Tap for the next one, hold for the full list" = "Считает непрочитанные упоминания в группах. Нажмите для перехода к следующему, удерживайте для полного списка";
+"Helium" = "Гелий";
+"Demonic" = "Демон";
+"Monster" = "Монстр";
+"Cupid" = "Купидон";
+"Android" = "Андроид";
+"Machine" = "Машина";
+"Supernatural" = "Сверхъестественный";
+"Double up" = "Двойной голос";
+"Intercom" = "Домофон";
+"Microphone" = "Микрофон";
+"Toy speaker" = "Игрушечный динамик";
+"Vinyl" = "Винил";
+"Pixel" = "Пиксель";
+"Stadium" = "Стадион";
+"Fishbowl" = "Аквариум";
+"Dreamy" = "Мечтательный";
+"Swirl" = "Вихрь";
+"Psychedelic" = "Психоделика";
+"Wobble" = "Дрожание";
+"Crunchy" = "Хруст";
+"Fuzz" = "Фузз";
+"Bass boost" = "Усиление баса";
+"Intermission" = "Антракт";
+"Autotune" = "Автотюн";
+"Woman" = "Женщина";
+"Man" = "Мужчина";
+"Child" = "Ребёнок";
+"Whisper" = "Шёпот";
+"Choir" = "Хор";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                INSTANTS                                  //
@@ -2075,6 +2123,8 @@
 "Emoji reactions on an Instant" = "Реакции эмодзи на Instant";
 "Confirm highlight like" = "Подтверждать лайк актуального";
 "Liking highlight" = "Лайк актуального";
+"Explore refresh" = "Обновление «Интересного»";
+"Refresh Explore?" = "Обновить «Интересное»?";
 
 //////////////////////////////////////////////////////////////////////////////
 //                           SECURITY & PRIVACY                             //
@@ -2914,8 +2964,6 @@
 "Remove the sort button from profile reels" = "Убирает кнопку сортировки у Reels в профиле";
 "Hold a highlight on your profile to move it" = "Удерживайте актуальное в профиле, чтобы переместить";
 "Move highlights" = "Перемещать актуальное";
-"Story super likes" = "Суперлайки в историях";
-"Hold the heart on a story to send a super like" = "Удерживайте сердце в истории, чтобы отправить суперлайк";
 "Friends row" = "Ряд друзей";
 "Notes, stories and Instants from friends in one row above your chats" = "Заметки, истории и Instants друзей в одном ряду над чатами";
 "Reels save button" = "Кнопка сохранения в Reels";
@@ -2934,6 +2982,11 @@
 "Effect stickers in the note bubble editor" = "Стикеры эффектов в редакторе пузыря заметки";
 "Old tab bar, inbox and profile header" = "Старые панель вкладок, входящие и шапка профиля";
 "Turning one off removes only its own values." = "Отключение одного удаляет только его значения.";
+"Instagram's new glass bar for typing in chats" = "Новая стеклянная панель Instagram для ввода в чатах";
+"For you home" = "Главная «Для вас»";
+"Full screen posts and reels first, with a button to switch back" = "Сначала публикации и Reels на весь экран, с кнопкой возврата";
+"No home switch button" = "Без кнопки смены главной";
+"Removes the arrows button from the top and keeps the classic home" = "Убирает кнопку со стрелками сверху и оставляет классическую главную";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  DEBUG                                   //
@@ -3210,6 +3263,7 @@
 "Typing hidden in this chat" = "Набор скрыт в этом чате";
 "Not sent" = "Не отправлено";
 "Drop it next to a message that wasn't unsent" = "Поместите рядом с неотменённым сообщением";
+"Play in background" = "Воспроизводить в фоне";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               CHAT THEMES                                //
@@ -3691,7 +3745,6 @@
 "Watchlist is empty" = "Список наблюдения пуст";
 "Watchlist is full" = "Список наблюдения заполнен";
 "What changed on your watchlist" = "Что изменилось в списке наблюдения";
-"Your watchlist stays." = "Список наблюдения сохранится.";
 "Lost followers" = "Потерянные подписчики";
 "Most visited" = "Самые посещаемые";
 "Mutual followers" = "Взаимные подписчики";
@@ -3845,6 +3898,7 @@
 "Instagram's count changed, your followers list didn't" = "Счётчик Instagram изменился, а список подписчиков нет";
 "Not verified" = "Не подтверждён";
 "Group by" = "Группировать";
+"Your watchlist and notes stay." = "Список наблюдения и заметки сохранятся.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         SETTINGS VIEWS & DIALOGS                         //
@@ -4188,6 +4242,17 @@
 "Just open Telegram" = "Просто открыть Telegram";
 "Ukrainian translation" = "Украинский перевод";
 "Thai translation" = "Тайский перевод";
+"Romanian translation" = "Румынский перевод";
+"Czech translation" = "Чешский перевод";
+"Add source" = "Добавить источник";
+"RyukGram source" = "Источник RyukGram";
+"Sideloaded builds" = "Сборки для сайдлоада";
+"Tap your app to add RyukGram. New versions then show up there." = "Нажмите на своё приложение, чтобы добавить RyukGram. Новые версии появятся там.";
+"Every build and source in one place" = "Все сборки и источники в одном месте";
+"Jailbreak" = "Джейлбрейк";
+"Copy jailbreak repo" = "Скопировать репозиторий для джейлбрейка";
+"Preferred app" = "Предпочитаемое приложение";
+"The button next to Add source when an update is out." = "Кнопка рядом с «Добавить источник», когда вышло обновление.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             HD DOWNLOADS                                 //
@@ -4272,7 +4337,6 @@
 "Fast, fixed-bitrate, GPU-accelerated." = "Быстро, фиксированный битрейт, ускорение GPU.";
 "Fastest, worst compression." = "Быстрее всего, худшее сжатие.";
 "Faststart" = "Faststart";
-"Faststart moves the MP4 index to the start so playback begins before the file fully buffers. Strip metadata removes source tags (creation date, handler, encoder) from the file." = "Faststart перемещает индекс MP4 в начало, чтобы воспроизведение начиналось до полной буферизации файла. «Удалить метаданные» убирает из файла исходные теги (дата создания, обработчик, кодировщик).";
 "FFmpeg documentation" = "Документация FFmpeg";
 "FFmpeg mux failed" = "Не удалось выполнить мультиплексирование FFmpeg";
 "Frame rate" = "Частота кадров";
@@ -4316,6 +4380,7 @@
 "Visually lossless. RyukGram default." = "Визуально без потерь. По умолчанию для RyukGram.";
 "Widest compatibility, no B-frames." = "Самая широкая совместимость, без B-кадров.";
 "Worst quality." = "Худшее качество.";
+"Faststart moves the MP4 index to the start so playback begins before the file fully buffers." = "Faststart перемещает индекс MP4 в начало, чтобы воспроизведение начиналось до полной буферизации файла.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                          ACTION MENU CONFIG                              //
@@ -4352,7 +4417,6 @@
 "Submenu" = "Подменю";
 "Tap" = "Нажатие";
 "Tap runs an action, so Hold opens the menu. Set Tap to Open menu to free Hold." = "Нажатие запускает действие, поэтому удержание открывает меню. Назначьте нажатию «Открыть меню», чтобы освободить удержание.";
-"Turn on Audio button in Story buttons" = "Включите «Кнопка звука» в «Кнопках историй»";
 "Turn on Block view receipts in Disappearing media" = "Включите «Блокировать отметки просмотра» в «Исчезающих медиа»";
 "Turn on Enable story user list in Story seen receipts" = "Включите список пользователей в «Отметках просмотра историй»";
 "Turn on Gallery in Media saving" = "Включите «Галерею» в «Сохранении медиа»";
@@ -4385,7 +4449,6 @@
 "Hide empty" = "Скрыть пустые";
 "Paste link" = "Вставить ссылку";
 "User hub" = "Центр пользователя";
-"Open it from the + button in a chat" = "Откройте через кнопку + в чате";
 "Hide story views" = "Скрыть просмотр историй";
 "They won't see you viewed their stories" = "Не узнает, что вы смотрели его истории";
 "Hide instant views" = "Скрыть просмотр моментов";
@@ -4649,7 +4712,6 @@
 "The original content may no longer exist." = "Исходный контент может больше не существовать.";
 "This folder contains %ld file(s). They will be moved to the parent folder." = "В этой папке файлов: %ld. Они будут перемещены в родительскую папку.";
 "This folder is empty." = "Эта папка пуста.";
-"This will permanently remove %ld file%@ from the gallery." = "Это безвозвратно удалит из галереи файлов: %ld%@.";
 "This will permanently remove %ld file(s)." = "Это безвозвратно удалит файлов: %ld.";
 "This will permanently remove this file from the gallery." = "Это безвозвратно удалит этот файл из галереи.";
 "Thumb" = "Миниатюра";
@@ -5204,6 +5266,14 @@
 "Spam prevention" = "Предотвращение спама";
 "Voice and view-once messages take longer to send, so they always count within a minute." = "Голосовые и одноразовые сообщения отправляются дольше, поэтому всегда считаются в пределах минуты.";
 "Only downloads use the bubble. Other tasks always show as a toast." = "Пузырёк используется только для загрузок. Остальные задачи всегда показываются как уведомление.";
+"No sound" = "Без звука";
+"Banner without sound" = "Баннер без звука";
+"Missed calls" = "Пропущенные звонки";
+"Login and security alerts always come through." = "Уведомления о входе и безопасности приходят всегда.";
+"Covers every account you're not using right now." = "Действует для всех аккаунтов, которыми вы сейчас не пользуетесь.";
+"An account's own choice always applies, even while you're using it." = "Собственная настройка аккаунта действует всегда, даже когда вы им пользуетесь.";
+"Choose what each account can send you" = "Выберите, что может присылать каждый аккаунт";
+"Silent, cleared by the next one or when you open Instagram" = "Без звука, исчезает со следующим или при открытии Instagram";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              READ RECEIPTS                               //
@@ -5426,7 +5496,7 @@
 "App icons" = "Значки приложения";
 "Hold any story ring to preview it without opening it." = "Удерживайте любое кольцо истории, чтобы посмотреть её, не открывая.";
 "Scroll in preview" = "Прокрутка в предпросмотре";
-"Also loads older messages" = "Также загружает старые сообщения";
+"Loads older messages. Tap it to open the chat right there" = "Загружает старые сообщения. Нажмите, чтобы открыть чат на этом месте";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  CALLS                                   //

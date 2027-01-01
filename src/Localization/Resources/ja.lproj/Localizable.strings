@@ -283,7 +283,6 @@
 "%lu rules on" = "%lu件のルールがオン";
 "Carousels" = "カルーセル";
 "Paid partnerships" = "タイアップ投稿";
-"Post rules" = "投稿ルール";
 "Posted" = "投稿日";
 "Posts labeled as a paid partnership" = "タイアップのラベルがある投稿";
 "Too long" = "長すぎる";
@@ -415,8 +414,6 @@
 "Leave DMs alone" = "DMには適用しない";
 "Nothing gets filtered in messages, or in reels and stories you open from a chat" = "メッセージや、チャットから開いたリールとストーリーズには何も適用しません";
 "Your own posts, comments and story are never filtered." = "自分の投稿・コメント・ストーリーズは絶対に非表示になりません。";
-"Play unavailable audio" = "利用できない音声を再生";
-"Plays songs Instagram mutes in your region" = "お住まいの地域でInstagramがミュートする曲を再生";
 "Video sound" = "動画のサウンド";
 "How videos start until you tap a speaker" = "スピーカーをタップするまでの動画の開始状態";
 "Sound on" = "サウンドオン";
@@ -436,6 +433,11 @@
 "Choose where they're removed" = "非表示にする場所を選択";
 "Suggestions under your chats and in new chat" = "チャットの下と新規チャットのおすすめ";
 "Suggested for you on profiles and follower lists" = "プロフィールとフォロワーリストのおすすめ";
+"Post rules" = "投稿ルール";
+"Songs pause other apps" = "曲の再生中は他のアプリを一時停止";
+"Your music stops for songs in notes and the song picker, then continues" = "ノートや曲の選択画面で曲が流れる間は音楽が止まり、その後再開します";
+"Explore tab" = "発見タブ";
+"What tapping it does" = "タップしたときの動作";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               DATE FORMAT                                //
@@ -565,7 +567,6 @@
 "Hide story highlights" = "ストーリーズハイライトを非表示";
 "Story cards" = "ストーリーカード";
 "Choose which cards Instagram adds between stories" = "Instagramがストーリーズの間に追加するカードを選択";
-"Blocks the Trending and Music cards from loading. Restart to apply." = "トレンドと音楽のカードを読み込まないようにします。再起動で適用されます。";
 "Hide all promo cards" = "プロモカードをすべて非表示";
 "Hide by type" = "種類で非表示";
 "Restyle" = "スタイル変更";
@@ -656,7 +657,6 @@
 "Open reels in" = "リールを開く場所";
 "Recent stories" = "最近のストーリー";
 "Continue where Instagram was" = "Instagramの再生位置から続ける";
-"Reels and stories open at the same spot, in Expand and PiP" = "リールとストーリーズを同じ位置から開きます(拡大表示とPiP)";
 "GIF from link" = "リンクからGIF";
 "Paste a Giphy link or ID into any GIF search to use that GIF" = "GIF検索にGiphyのリンクかIDを貼り付けると、そのGIFを使えます";
 "Muted songs" = "ミュートした曲";
@@ -666,6 +666,10 @@
 "Watch again in feed" = "フィードでもう一度見る";
 "Replays the reel in place instead of opening Reels" = "リールを開かずにその場で再生し直します";
 "No Instagram prompts" = "Instagramの案内を非表示";
+"Scroll between posts" = "投稿間をスクロール";
+"A tapped post opens with the ones around it" = "タップした投稿を前後の投稿と一緒に開きます";
+"Turns on every type below, including new ones Instagram adds later." = "以下のすべての種類をオンにします。Instagramが今後追加するものも含みます。";
+"Videos keep their spot in Expand and PiP, and when you go back" = "拡大表示やPiP、戻ったときも動画の位置を保ちます";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  REELS                                   //
@@ -743,7 +747,6 @@
 "Hides the floating overlay showing who reposted or commented on reels" = "リールでリポスト/コメントしたユーザーを示すフローティング表示を非表示にします";
 "Drops the top bar while you watch reels" = "Reels視聴中は上部バーを非表示にします";
 "Hide comment bar" = "コメントバーを非表示";
-"Removes the stuck comment bar under reels opened from a profile" = "プロフィールから開いたReelsの下に残るコメントバーを非表示にします";
 "Stop at end" = "最後で停止";
 "Limits" = "制限";
 "Caps how many reels you can scroll in a row and blocks the refresh" = "連続してスクロールできるReelsの数を制限し、更新をブロックします";
@@ -796,7 +799,6 @@
 "Reels here have no limits and don't count toward All reels." = "ここのリールは制限なしで、すべてのリールにも含まれません。";
 "%lu places" = "%lu か所";
 "Wait to open settings" = "設定を開くまでの待機";
-"Outside the Reels tab" = "リールタブ以外";
 "Always allowed" = "常に許可";
 "New day starts at" = "新しい日の開始時刻";
 "Settings open soon" = "まもなく設定が開きます";
@@ -870,6 +872,11 @@
 "Removes Liked by, Followed by and Reposted by under reels" = "リールの下の「いいね」「フォロー」「リポスト」の表示を取り除きます";
 "Disable hold to speed up" = "長押しで倍速にしない";
 "Holding the edge of a reel won't play it at 2x" = "リールの端を長押ししても2倍速になりません";
+"Removes Add comment from the bottom of opened reels" = "開いたReelsの下にある「コメントを追加」を非表示にします";
+"Adds it to the reels menu. Stays on as you scroll until you exit" = "リールのメニューに追加します。終了するまでスクロールしても続きます";
+"Turn on Full screen in Reels" = "リールで全画面をオンにしてください";
+"Play in reverse" = "逆再生";
+"Outside Reels tab" = "リールタブ以外";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 PROFILE                                  //
@@ -933,7 +940,6 @@
 "Full number instead of 1.2M" = "1.2Mではなく正確な数";
 "Long press" = "長押し";
 "Zoom profile picture" = "プロフィール写真を拡大";
-"Opens it full screen to zoom, share or save" = "全画面で開いて拡大、共有、保存";
 "Adds View cover to the highlight menu" = "ハイライトメニューにカバーを表示を追加";
 "Copy note" = "ノートをコピー";
 "Copies the text of a profile note" = "プロフィールのノートの文字をコピー";
@@ -971,6 +977,9 @@
 "Not interested" = "興味なし";
 "On screen" = "画面に表示中";
 "Everything, up to %lu" = "すべて（最大%lu件）";
+"Hold one to open it full screen, in chats and groups too" = "長押しで全画面表示。チャットやグループでも使えます";
+"Private notes" = "自分だけのメモ";
+"Write notes about people, only you see them" = "相手についてメモできます。見えるのは自分だけ";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            SAVING & DOWNLOADS                            //
@@ -1029,6 +1038,7 @@
 "Goes before every file name. Leave empty for none." = "すべてのファイル名の先頭に付きます。不要なら空欄にしてください。";
 "Replaces the options above" = "上のオプションの代わりに使います";
 "Date only" = "日付のみ";
+"Hidden tags in what you save or share, like Instagram's tracking ID" = "保存・共有するファイルに隠れたタグ(Instagramの追跡IDなど)";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         DOWNLOAD QUEUE & MANAGER                         //
@@ -1115,8 +1125,6 @@
 "Only on stories with mentions or shared posts" = "メンションや共有投稿があるストーリーのみ";
 "Download, share, copy and more" = "ダウンロード、共有、コピーなど";
 "Placement, layout and which buttons show" = "表示場所、レイアウト、表示するボタン";
-"Show buttons" = "ボタンの表示場所";
-"On the story, or in the menu at the top right" = "ストーリー上、または右上のメニュー内";
 "Menu layout" = "メニューのレイアウト";
 "How the buttons look inside the story menu" = "ストーリーメニュー内でのボタンの表示";
 "Quick actions" = "クイックアクション";
@@ -1171,8 +1179,6 @@
 "Audio" = "音声";
 "Blocking mode" = "ブロックモード";
 "Marked-seen indicator" = "既読マークインジケーター";
-"Hide eye button" = "目のボタンを非表示";
-"Fill eye button green" = "目のボタンを緑で塗りつぶす";
 "Disable story seen receipt" = "ストーリーの既読通知を無効化";
 "Enable story user list" = "ストーリーのユーザーリストを有効化";
 "Stops others from seeing that you viewed their story" = "自分が相手のストーリーを見たことを、相手に知られないようにします";
@@ -1258,6 +1264,9 @@
 "Shows Add to story even when the owner turned resharing off" = "投稿者が再シェアをオフにしていても「ストーリーズに追加」を表示";
 "Icon circle" = "アイコンの円";
 "Strike through" = "取り消し線";
+"Only in the story menu" = "ストーリーメニューのみ";
+"Nothing to fold yet, it needs two related rows in this menu" = "まだ折りたためるものがありません。このメニューに関連する行が2つ必要です";
+"Green" = "緑";
 
 //////////////////////////////////////////////////////////////////////////////
 //                       MESSAGES — ACTIVITY NOTIFICATIONS                  //
@@ -1329,7 +1338,6 @@
 "Mark seen locally" = "ローカルで既読にする";
 "Read receipt mode" = "既読モード";
 "Read receipts" = "既読";
-"Show seen button" = "既読ボタンを表示";
 "This will send a read receipt for the latest messages." = "最新のメッセージに既読通知が送信されます。";
 "This will send a view receipt for the current message." = "現在のメッセージに閲覧通知が送信されます。";
 "Uses your defaults" = "デフォルト設定を使用";
@@ -1365,7 +1373,6 @@
 "Left at %@%@ opacity" = "不透明度 %@%@ のまま";
 "Makes the message see-through" = "メッセージを半透明にします";
 "Marks messages someone unsent but you kept" = "相手が送信取り消ししても残したメッセージに印を付けます";
-"No mark" = "印なし";
 "Paints the bubble one color" = "吹き出しを単色で塗ります";
 "Show tag" = "ラベルを表示";
 "Tag" = "ラベル";
@@ -1606,17 +1613,12 @@
 
 "Chat header" = "チャットヘッダー";
 "+ menu" = "+ メニュー";
-"Placement" = "配置";
-"In the chat header, or in the + menu" = "チャットのヘッダー、または + メニュー内";
 "How the actions look inside the + menu" = "+ メニュー内でのアクションの表示";
 "Tap marks messages as seen, hold for every action" = "タップで既読、長押しで全操作";
 "Chat list button" = "チャットリストボタン";
-"Adds or removes the chat from your chat list in one tap" = "ワンタップでチャットをリストに追加・削除";
 "Disappearing media views button" = "消えるメディアの視聴ボタン";
-"Shown when the seen button is hidden" = "既読ボタン非表示時に表示";
 "Chat buttons" = "チャットボタン";
 "Header or + menu, and which buttons show" = "ヘッダーか+ メニュー、表示するボタン";
-"Only used with the chat header placement. The + menu always lists every action that applies to the chat." = "チャットヘッダー配置でのみ使用。+ メニューには常にチャットで使える全操作が表示されます。";
 "Button marks seen once. Toggle sends receipts until you turn it off" = "ボタンは一度だけ既読にします。トグルはオフにするまで既読を送り続けます";
 "Send read receipts" = "既読を送信";
 "Send view receipts" = "視聴通知を送信";
@@ -1826,6 +1828,52 @@
 "Members" = "メンバー";
 "Needs the deleted messages log. Muted chats and Do Not Disturb still miss messages, \"Keep running in background\" covers those." = "削除メッセージのログが必要です。ミュート中のチャットやおやすみモードでは取りこぼすため、「バックグラウンドでも実行を継続」で補えます。";
 "The whole chat. Long chats take a while." = "チャット全体。長いチャットは時間がかかります。";
+"Private nicknames" = "自分だけのニックネーム";
+"Only you see it" = "あなたにだけ表示されます";
+"In the header, only without the seen button" = "ヘッダーでは既読ボタンがない場合のみ";
+"Only in the + menu" = "+ メニューのみ";
+"In the header, only in chats that send read receipts" = "ヘッダーでは開封証明を送るチャットのみ";
+"Hide profile picture" = "プロフィール写真を隠す";
+"Show profile picture" = "プロフィール写真を表示";
+"Picture hidden" = "写真は非表示";
+"Rename people or hide their picture, only you see it" = "相手の名前を変えたり写真を隠したりできます。見えるのは自分だけ";
+"In-app banners" = "アプリ内バナー";
+"Instagram's banners while it's open" = "Instagram を開いている間のバナー";
+"Push notifications" = "プッシュ通知";
+"RyukGram notifications" = "RyukGram の通知";
+"Voice messages keep playing outside Instagram" = "Instagramの外でもボイスメッセージの再生を続けます";
+"On in every chat" = "すべてのチャットでオン";
+"Off in every chat" = "すべてのチャットでオフ";
+"Counts unread mentions in group chats. Tap for the next one, hold for the full list" = "グループチャットの未読メンションを数えます。タップで次へ、長押しで一覧を表示";
+"Helium" = "ヘリウム";
+"Demonic" = "悪魔";
+"Monster" = "モンスター";
+"Cupid" = "キューピッド";
+"Android" = "アンドロイド";
+"Machine" = "マシン";
+"Supernatural" = "超自然";
+"Double up" = "二重の声";
+"Intercom" = "インターホン";
+"Microphone" = "マイク";
+"Toy speaker" = "おもちゃのスピーカー";
+"Vinyl" = "レコード";
+"Pixel" = "ピクセル";
+"Stadium" = "スタジアム";
+"Fishbowl" = "金魚鉢";
+"Dreamy" = "ドリーミー";
+"Swirl" = "渦";
+"Psychedelic" = "サイケデリック";
+"Wobble" = "ゆらぎ";
+"Crunchy" = "クランチ";
+"Fuzz" = "ファズ";
+"Bass boost" = "低音ブースト";
+"Intermission" = "幕間";
+"Autotune" = "オートチューン";
+"Woman" = "女性";
+"Man" = "男性";
+"Child" = "子ども";
+"Whisper" = "ささやき";
+"Choir" = "合唱";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                INSTANTS                                  //
@@ -2075,6 +2123,8 @@
 "Emoji reactions on an Instant" = "Instantへの絵文字リアクション";
 "Confirm highlight like" = "ハイライトのいいねを確認";
 "Liking highlight" = "ハイライトにいいね中";
+"Explore refresh" = "発見の更新";
+"Refresh Explore?" = "発見を更新しますか？";
 
 //////////////////////////////////////////////////////////////////////////////
 //                           SECURITY & PRIVACY                             //
@@ -2914,8 +2964,6 @@
 "Remove the sort button from profile reels" = "プロフィールのリールから並べ替えボタンを削除";
 "Hold a highlight on your profile to move it" = "プロフィールのハイライトを長押しして移動";
 "Move highlights" = "ハイライトを移動";
-"Story super likes" = "ストーリーのスーパーいいね";
-"Hold the heart on a story to send a super like" = "ストーリーのハートを長押ししてスーパーいいねを送信";
 "Friends row" = "友達の列";
 "Notes, stories and Instants from friends in one row above your chats" = "友達のノート、ストーリー、Instantsをチャットの上に1列で表示";
 "Reels save button" = "リールの保存ボタン";
@@ -2934,6 +2982,11 @@
 "Effect stickers in the note bubble editor" = "ノートの吹き出しエディタにエフェクトステッカー";
 "Old tab bar, inbox and profile header" = "以前のタブバー、受信箱、プロフィールヘッダー";
 "Turning one off removes only its own values." = "オフにすると、その項目の値だけが削除されます。";
+"Instagram's new glass bar for typing in chats" = "チャットで入力するInstagramの新しいガラス風バー";
+"For you home" = "おすすめホーム";
+"Full screen posts and reels first, with a button to switch back" = "投稿とリールを全画面で最初に表示、元に戻すボタン付き";
+"No home switch button" = "ホーム切り替えボタンなし";
+"Removes the arrows button from the top and keeps the classic home" = "上部の矢印ボタンを消して従来のホームを維持";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  DEBUG                                   //
@@ -3210,6 +3263,7 @@
 "Typing hidden in this chat" = "このチャットでは入力中を非表示";
 "Not sent" = "送信されませんでした";
 "Drop it next to a message that wasn't unsent" = "取り消されていないメッセージの近くに置いてください";
+"Play in background" = "バックグラウンド再生";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               CHAT THEMES                                //
@@ -3691,7 +3745,6 @@
 "Watchlist is empty" = "ウォッチリストは空です";
 "Watchlist is full" = "ウォッチリストが上限です";
 "What changed on your watchlist" = "ウォッチリストの変更内容";
-"Your watchlist stays." = "ウォッチリストは残ります。";
 "Lost followers" = "減ったフォロワー";
 "Most visited" = "閲覧回数順";
 "Mutual followers" = "相互フォロー";
@@ -3845,6 +3898,7 @@
 "Instagram's count changed, your followers list didn't" = "Instagramの数は変わりましたが、フォロワーリストは変わっていません";
 "Not verified" = "未認証";
 "Group by" = "グループ化";
+"Your watchlist and notes stay." = "ウォッチリストとメモは残ります。";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         SETTINGS VIEWS & DIALOGS                         //
@@ -4188,6 +4242,17 @@
 "Just open Telegram" = "Telegramを開くだけ";
 "Ukrainian translation" = "ウクライナ語翻訳";
 "Thai translation" = "タイ語翻訳";
+"Romanian translation" = "ルーマニア語翻訳";
+"Czech translation" = "チェコ語翻訳";
+"Add source" = "ソースを追加";
+"RyukGram source" = "RyukGramのソース";
+"Sideloaded builds" = "サイドロード版";
+"Tap your app to add RyukGram. New versions then show up there." = "使っているアプリをタップしてRyukGramを追加します。新しいバージョンはそこに表示されます。";
+"Every build and source in one place" = "すべてのビルドとソースをまとめて";
+"Jailbreak" = "脱獄";
+"Copy jailbreak repo" = "脱獄用リポジトリをコピー";
+"Preferred app" = "優先するアプリ";
+"The button next to Add source when an update is out." = "アップデートがあるとき「ソースを追加」の横に出るボタンです。";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             HD DOWNLOADS                                 //
@@ -4272,7 +4337,6 @@
 "Fast, fixed-bitrate, GPU-accelerated." = "高速・固定ビットレート・GPU支援。";
 "Fastest, worst compression." = "最速ですが、圧縮率は最も低くなります。";
 "Faststart" = "Faststart";
-"Faststart moves the MP4 index to the start so playback begins before the file fully buffers. Strip metadata removes source tags (creation date, handler, encoder) from the file." = "Faststartは、MP4のインデックスを先頭に移動し、ファイルが完全にバッファされる前に再生を始められるようにします。「メタデータを除去」は、ファイルから元のタグ(作成日、ハンドラ、エンコーダ)を取り除きます。";
 "FFmpeg documentation" = "FFmpegのドキュメント";
 "FFmpeg mux failed" = "FFmpegの多重化に失敗しました";
 "Frame rate" = "フレームレート";
@@ -4316,6 +4380,7 @@
 "Visually lossless. RyukGram default." = "見た目上ロスレス。RyukGramのデフォルト。";
 "Widest compatibility, no B-frames." = "互換性が最も高く、Bフレームなし。";
 "Worst quality." = "最も低い品質。";
+"Faststart moves the MP4 index to the start so playback begins before the file fully buffers." = "Faststartは、MP4のインデックスを先頭に移動し、ファイルが完全にバッファされる前に再生を始められるようにします。";
 
 //////////////////////////////////////////////////////////////////////////////
 //                          ACTION MENU CONFIG                              //
@@ -4352,7 +4417,6 @@
 "Submenu" = "サブメニュー";
 "Tap" = "タップ";
 "Tap runs an action, so Hold opens the menu. Set Tap to Open menu to free Hold." = "タップでアクションを実行するため、長押しでメニューが開きます。タップを「メニューを開く」にすると長押しが空きます。";
-"Turn on Audio button in Story buttons" = "ストーリーズのボタンでオーディオボタンをオンにしてください";
 "Turn on Block view receipts in Disappearing media" = "消える写真・動画で既読ブロックをオンにしてください";
 "Turn on Enable story user list in Story seen receipts" = "ストーリーズの既読でストーリーズユーザーリストをオンにしてください";
 "Turn on Gallery in Media saving" = "メディアの保存でギャラリーをオンにしてください";
@@ -4385,7 +4449,6 @@
 "Hide empty" = "空の項目を隠す";
 "Paste link" = "リンクを貼り付け";
 "User hub" = "ユーザーハブ";
-"Open it from the + button in a chat" = "チャットの＋ボタンから開けます";
 "Hide story views" = "ストーリーの既読を隠す";
 "They won't see you viewed their stories" = "ストーリーを見たことが相手に伝わりません";
 "Hide instant views" = "インスタントの既読を隠す";
@@ -4649,7 +4712,6 @@
 "The original content may no longer exist." = "元のコンテンツはすでに存在しない可能性があります。";
 "This folder contains %ld file(s). They will be moved to the parent folder." = "このフォルダには %ld 件のファイルがあります。ファイルは親フォルダに移動されます。";
 "This folder is empty." = "このフォルダは空です。";
-"This will permanently remove %ld file%@ from the gallery." = "%ld 件のファイル%@がギャラリーから完全に削除されます。";
 "This will permanently remove %ld file(s)." = "%ld 件のファイルが完全に削除されます。";
 "This will permanently remove this file from the gallery." = "このファイルはギャラリーから完全に削除されます。";
 "Thumb" = "サムネイル";
@@ -5204,6 +5266,14 @@
 "Spam prevention" = "連投の防止";
 "Voice and view-once messages take longer to send, so they always count within a minute." = "ボイスメッセージと1回限りのメッセージは送信に時間がかかるため、常に1分以内で数えます。";
 "Only downloads use the bubble. Other tasks always show as a toast." = "バブルはダウンロード専用です。その他の処理は常にトーストで表示されます。";
+"No sound" = "サウンドなし";
+"Banner without sound" = "サウンドなしのバナー";
+"Missed calls" = "不在着信";
+"Login and security alerts always come through." = "ログインとセキュリティの通知は常に届きます。";
+"Covers every account you're not using right now." = "現在使用していないすべてのアカウントに適用されます。";
+"An account's own choice always applies, even while you're using it." = "アカウント個別の設定は、使用中でも常に適用されます。";
+"Choose what each account can send you" = "各アカウントから届く通知を選択";
+"Silent, cleared by the next one or when you open Instagram" = "無音で届き、次の通知かInstagramを開いたときに消えます";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              READ RECEIPTS                               //
@@ -5426,7 +5496,7 @@
 "App icons" = "アプリアイコン";
 "Hold any story ring to preview it without opening it." = "ストーリーのリングを長押しすると開かずにプレビューできます。";
 "Scroll in preview" = "プレビュー内でスクロール";
-"Also loads older messages" = "古いメッセージも読み込みます";
+"Loads older messages. Tap it to open the chat right there" = "古いメッセージも読み込みます。タップするとその位置でチャットが開きます";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  CALLS                                   //

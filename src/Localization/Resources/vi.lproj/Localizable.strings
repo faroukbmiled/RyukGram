@@ -283,7 +283,6 @@
 "%lu rules on" = "Đang bật %lu quy tắc";
 "Carousels" = "Băng chuyền";
 "Paid partnerships" = "Hợp tác trả phí";
-"Post rules" = "Quy tắc bài viết";
 "Posted" = "Ngày đăng";
 "Posts labeled as a paid partnership" = "Bài viết gắn nhãn hợp tác trả phí";
 "Too long" = "Quá dài";
@@ -415,8 +414,6 @@
 "Leave DMs alone" = "Bỏ qua tin nhắn";
 "Nothing gets filtered in messages, or in reels and stories you open from a chat" = "Không lọc gì trong tin nhắn, hay trong reels và tin mở từ cuộc trò chuyện";
 "Your own posts, comments and story are never filtered." = "Bài viết, bình luận và tin của bạn không bao giờ bị lọc.";
-"Play unavailable audio" = "Phát âm thanh không khả dụng";
-"Plays songs Instagram mutes in your region" = "Phát các bài hát Instagram tắt tiếng ở khu vực của bạn";
 "Video sound" = "Âm thanh video";
 "How videos start until you tap a speaker" = "Cách video bắt đầu cho đến khi bạn chạm vào loa";
 "Sound on" = "Bật âm thanh";
@@ -436,6 +433,11 @@
 "Choose where they're removed" = "Chọn nơi ẩn";
 "Suggestions under your chats and in new chat" = "Gợi ý dưới đoạn chat và trong đoạn chat mới";
 "Suggested for you on profiles and follower lists" = "Gợi ý trên trang cá nhân và danh sách người theo dõi";
+"Post rules" = "Quy tắc bài viết";
+"Songs pause other apps" = "Bài hát tạm dừng ứng dụng khác";
+"Your music stops for songs in notes and the song picker, then continues" = "Nhạc của bạn dừng khi có bài hát trong ghi chú và trình chọn bài hát, rồi phát tiếp";
+"Explore tab" = "Tab Khám phá";
+"What tapping it does" = "Khi chạm vào sẽ làm gì";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               DATE FORMAT                                //
@@ -565,7 +567,6 @@
 "Hide story highlights" = "Ẩn tin nổi bật";
 "Story cards" = "Thẻ tin";
 "Choose which cards Instagram adds between stories" = "Chọn thẻ nào Instagram chèn giữa các tin";
-"Blocks the Trending and Music cards from loading. Restart to apply." = "Chặn thẻ Xu hướng và Âm nhạc tải lên. Khởi động lại để áp dụng.";
 "Hide all promo cards" = "Ẩn tất cả thẻ quảng bá";
 "Hide by type" = "Ẩn theo loại";
 "Restyle" = "Đổi phong cách";
@@ -656,7 +657,6 @@
 "Open reels in" = "Mở reels trong";
 "Recent stories" = "Tin gần đây";
 "Continue where Instagram was" = "Tiếp tục từ vị trí của Instagram";
-"Reels and stories open at the same spot, in Expand and PiP" = "Reels và tin mở đúng chỗ đang xem, trong Mở rộng và PiP";
 "GIF from link" = "GIF từ liên kết";
 "Paste a Giphy link or ID into any GIF search to use that GIF" = "Dán liên kết hoặc ID Giphy vào ô tìm GIF bất kỳ để dùng GIF đó";
 "Muted songs" = "Bài hát đã tắt tiếng";
@@ -666,6 +666,10 @@
 "Watch again in feed" = "Xem lại trong bảng feed";
 "Replays the reel in place instead of opening Reels" = "Phát lại reel tại chỗ thay vì mở Reels";
 "No Instagram prompts" = "Không có lời nhắc Instagram";
+"Scroll between posts" = "Cuộn giữa các bài viết";
+"A tapped post opens with the ones around it" = "Bài viết mở cùng các bài xung quanh";
+"Turns on every type below, including new ones Instagram adds later." = "Bật mọi loại bên dưới, kể cả loại mới Instagram thêm sau này.";
+"Videos keep their spot in Expand and PiP, and when you go back" = "Video giữ đúng chỗ đang xem trong Mở rộng, PiP và khi quay lại";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  REELS                                   //
@@ -743,7 +747,6 @@
 "Hides the floating overlay showing who reposted or commented on reels" = "Ẩn lớp phủ nổi hiển thị ai đã đăng lại hoặc bình luận trên reel";
 "Drops the top bar while you watch reels" = "Ẩn thanh trên cùng khi bạn xem reels";
 "Hide comment bar" = "Ẩn thanh bình luận";
-"Removes the stuck comment bar under reels opened from a profile" = "Xoá thanh bình luận bị kẹt dưới reels mở từ trang cá nhân";
 "Stop at end" = "Dừng ở cuối";
 "Limits" = "Giới hạn";
 "Caps how many reels you can scroll in a row and blocks the refresh" = "Giới hạn số reels bạn lướt liên tiếp và chặn làm mới";
@@ -796,7 +799,6 @@
 "Reels here have no limits and don't count toward All reels." = "Reels ở đây không giới hạn và không tính vào Tất cả reels.";
 "%lu places" = "%lu nơi";
 "Wait to open settings" = "Chờ trước khi mở cài đặt";
-"Outside the Reels tab" = "Ngoài tab Reels";
 "Always allowed" = "Luôn cho phép";
 "New day starts at" = "Ngày mới bắt đầu lúc";
 "Settings open soon" = "Cài đặt sắp mở";
@@ -870,6 +872,11 @@
 "Removes Liked by, Followed by and Reposted by under reels" = "Xóa Được thích bởi, Được theo dõi bởi và Được đăng lại bởi dưới reels";
 "Disable hold to speed up" = "Tắt giữ để tua nhanh";
 "Holding the edge of a reel won't play it at 2x" = "Giữ cạnh reel sẽ không phát ở tốc độ 2x";
+"Removes Add comment from the bottom of opened reels" = "Xoá Thêm bình luận ở cuối reels đang mở";
+"Adds it to the reels menu. Stays on as you scroll until you exit" = "Thêm vào menu reels. Giữ nguyên khi cuộn cho đến khi bạn thoát";
+"Turn on Full screen in Reels" = "Bật Toàn màn hình trong Reels";
+"Play in reverse" = "Phát ngược";
+"Outside Reels tab" = "Ngoài tab Reels";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 PROFILE                                  //
@@ -933,7 +940,6 @@
 "Full number instead of 1.2M" = "Số đầy đủ thay vì 1.2M";
 "Long press" = "Nhấn giữ";
 "Zoom profile picture" = "Phóng to ảnh đại diện";
-"Opens it full screen to zoom, share or save" = "Mở toàn màn hình để phóng to, chia sẻ hoặc lưu";
 "Adds View cover to the highlight menu" = "Thêm Xem ảnh bìa vào menu tin nổi bật";
 "Copy note" = "Sao chép ghi chú";
 "Copies the text of a profile note" = "Sao chép chữ trong ghi chú trang cá nhân";
@@ -971,6 +977,9 @@
 "Not interested" = "Không quan tâm";
 "On screen" = "Trên màn hình";
 "Everything, up to %lu" = "Tất cả, tối đa %lu";
+"Hold one to open it full screen, in chats and groups too" = "Giữ một ảnh để mở toàn màn hình, cả trong chat và nhóm";
+"Private notes" = "Ghi chú riêng tư";
+"Write notes about people, only you see them" = "Viết ghi chú về mọi người, chỉ bạn thấy";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            SAVING & DOWNLOADS                            //
@@ -1029,6 +1038,7 @@
 "Goes before every file name. Leave empty for none." = "Đứng trước mọi tên tệp. Để trống nếu không cần.";
 "Replaces the options above" = "Thay cho các tùy chọn ở trên";
 "Date only" = "Chỉ ngày";
+"Hidden tags in what you save or share, like Instagram's tracking ID" = "Thẻ ẩn trong những gì bạn lưu hoặc chia sẻ, như ID theo dõi của Instagram";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         DOWNLOAD QUEUE & MANAGER                         //
@@ -1115,8 +1125,6 @@
 "Only on stories with mentions or shared posts" = "Chỉ trên tin có lượt nhắc hoặc bài viết được chia sẻ";
 "Download, share, copy and more" = "Tải xuống, chia sẻ, sao chép và hơn thế";
 "Placement, layout and which buttons show" = "Vị trí, bố cục và các nút hiển thị";
-"Show buttons" = "Hiện nút";
-"On the story, or in the menu at the top right" = "Trên tin hoặc trong menu góc trên bên phải";
 "Menu layout" = "Bố cục menu";
 "How the buttons look inside the story menu" = "Cách các nút hiển thị trong menu tin";
 "Quick actions" = "Thao tác nhanh";
@@ -1171,8 +1179,6 @@
 "Audio" = "Âm thanh";
 "Blocking mode" = "Chế độ chặn";
 "Marked-seen indicator" = "Chỉ báo đã đánh dấu xem";
-"Hide eye button" = "Ẩn nút con mắt";
-"Fill eye button green" = "Tô nút con mắt màu xanh lá";
 "Disable story seen receipt" = "Tắt thông báo đã xem tin";
 "Enable story user list" = "Bật danh sách người xem tin";
 "Stops others from seeing that you viewed their story" = "Ngăn người khác thấy rằng bạn đã xem story của họ";
@@ -1258,6 +1264,9 @@
 "Shows Add to story even when the owner turned resharing off" = "Hiện Thêm vào tin kể cả khi chủ sở hữu đã tắt chia sẻ lại";
 "Icon circle" = "Vòng tròn biểu tượng";
 "Strike through" = "Gạch ngang";
+"Only in the story menu" = "Chỉ trong menu tin";
+"Nothing to fold yet, it needs two related rows in this menu" = "Chưa có gì để gộp, menu này cần hai hàng liên quan";
+"Green" = "Xanh lá";
 
 //////////////////////////////////////////////////////////////////////////////
 //                       MESSAGES — ACTIVITY NOTIFICATIONS                  //
@@ -1329,7 +1338,6 @@
 "Mark seen locally" = "Đánh dấu đã xem cục bộ";
 "Read receipt mode" = "Chế độ xác nhận đã đọc";
 "Read receipts" = "Xác nhận đã đọc";
-"Show seen button" = "Hiển thị nút đã xem";
 "This will send a read receipt for the latest messages." = "Thao tác này sẽ gửi xác nhận đã đọc cho các tin nhắn mới nhất.";
 "This will send a view receipt for the current message." = "Thao tác này sẽ gửi xác nhận đã xem cho tin nhắn hiện tại.";
 "Uses your defaults" = "Dùng cài đặt mặc định";
@@ -1365,7 +1373,6 @@
 "Left at %@%@ opacity" = "Giữ ở độ mờ %@%@";
 "Makes the message see-through" = "Làm tin nhắn trong suốt một phần";
 "Marks messages someone unsent but you kept" = "Đánh dấu tin nhắn người khác thu hồi mà bạn đã giữ";
-"No mark" = "Không đánh dấu";
 "Paints the bubble one color" = "Tô bong bóng bằng một màu";
 "Show tag" = "Hiện nhãn";
 "Tag" = "Nhãn";
@@ -1606,17 +1613,12 @@
 
 "Chat header" = "Đầu cuộc trò chuyện";
 "+ menu" = "Menu + ";
-"Placement" = "Vị trí đặt";
-"In the chat header, or in the + menu" = "Ở đầu cuộc trò chuyện hoặc trong menu +";
 "How the actions look inside the + menu" = "Cách các thao tác hiển thị trong menu +";
 "Tap marks messages as seen, hold for every action" = "Chạm để đánh dấu đã xem, giữ để xem mọi thao tác";
 "Chat list button" = "Nút danh sách chat";
-"Adds or removes the chat from your chat list in one tap" = "Thêm hoặc xóa chat khỏi danh sách của bạn chỉ với một chạm";
 "Disappearing media views button" = "Nút lượt xem media biến mất";
-"Shown when the seen button is hidden" = "Hiện khi nút đã xem bị ẩn";
 "Chat buttons" = "Nút trong chat";
 "Header or + menu, and which buttons show" = "Đầu cuộc trò chuyện hoặc menu + , và các nút được hiện";
-"Only used with the chat header placement. The + menu always lists every action that applies to the chat." = "Chỉ dùng khi đặt ở đầu cuộc trò chuyện. Menu +  luôn liệt kê mọi thao tác áp dụng cho chat.";
 "Button marks seen once. Toggle sends receipts until you turn it off" = "Nút đánh dấu đã xem một lần. Công tắc gửi xác nhận cho đến khi bạn tắt";
 "Send read receipts" = "Gửi xác nhận đã đọc";
 "Send view receipts" = "Gửi xác nhận đã xem";
@@ -1826,6 +1828,52 @@
 "Members" = "Thành viên";
 "Needs the deleted messages log. Muted chats and Do Not Disturb still miss messages, \"Keep running in background\" covers those." = "Cần nhật ký tin nhắn đã xóa. Chat bị tắt tiếng và Không làm phiền vẫn bỏ lỡ tin nhắn, \"Tiếp tục chạy nền\" sẽ bù phần đó.";
 "The whole chat. Long chats take a while." = "Toàn bộ đoạn chat. Chat dài sẽ mất một lúc.";
+"Private nicknames" = "Biệt danh riêng tư";
+"Only you see it" = "Chỉ bạn thấy";
+"In the header, only without the seen button" = "Ở đầu chat, chỉ khi không có nút đã xem";
+"Only in the + menu" = "Chỉ trong menu +";
+"In the header, only in chats that send read receipts" = "Ở đầu chat, chỉ trong đoạn chat gửi xác nhận đã đọc";
+"Hide profile picture" = "Ẩn ảnh đại diện";
+"Show profile picture" = "Hiện ảnh đại diện";
+"Picture hidden" = "Đã ẩn ảnh";
+"Rename people or hide their picture, only you see it" = "Đổi tên hoặc ẩn ảnh của mọi người, chỉ bạn thấy";
+"In-app banners" = "Biểu ngữ trong ứng dụng";
+"Instagram's banners while it's open" = "Biểu ngữ của Instagram khi đang mở";
+"Push notifications" = "Thông báo đẩy";
+"RyukGram notifications" = "Thông báo của RyukGram";
+"Voice messages keep playing outside Instagram" = "Tin nhắn thoại vẫn phát khi rời Instagram";
+"On in every chat" = "Bật trong mọi đoạn chat";
+"Off in every chat" = "Tắt trong mọi đoạn chat";
+"Counts unread mentions in group chats. Tap for the next one, hold for the full list" = "Đếm lượt nhắc chưa đọc trong nhóm chat. Chạm để đến lượt tiếp theo, giữ để xem toàn bộ danh sách";
+"Helium" = "Khí heli";
+"Demonic" = "Ác quỷ";
+"Monster" = "Quái vật";
+"Cupid" = "Thần tình yêu";
+"Android" = "Người máy";
+"Machine" = "Cỗ máy";
+"Supernatural" = "Siêu nhiên";
+"Double up" = "Giọng đôi";
+"Intercom" = "Bộ đàm nội bộ";
+"Microphone" = "Micrô";
+"Toy speaker" = "Loa đồ chơi";
+"Vinyl" = "Đĩa than";
+"Pixel" = "Điểm ảnh";
+"Stadium" = "Sân vận động";
+"Fishbowl" = "Bể cá";
+"Dreamy" = "Mơ màng";
+"Swirl" = "Xoáy";
+"Psychedelic" = "Ảo giác";
+"Wobble" = "Rung";
+"Crunchy" = "Giòn";
+"Fuzz" = "Rè";
+"Bass boost" = "Tăng âm trầm";
+"Intermission" = "Giờ giải lao";
+"Autotune" = "Autotune";
+"Woman" = "Phụ nữ";
+"Man" = "Đàn ông";
+"Child" = "Trẻ em";
+"Whisper" = "Thì thầm";
+"Choir" = "Hợp xướng";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                INSTANTS                                  //
@@ -2075,6 +2123,8 @@
 "Emoji reactions on an Instant" = "Bày tỏ cảm xúc bằng emoji với Instant";
 "Confirm highlight like" = "Xác nhận thích tin nổi bật";
 "Liking highlight" = "Đang thích tin nổi bật";
+"Explore refresh" = "Làm mới Khám phá";
+"Refresh Explore?" = "Làm mới Khám phá?";
 
 //////////////////////////////////////////////////////////////////////////////
 //                           SECURITY & PRIVACY                             //
@@ -2914,8 +2964,6 @@
 "Remove the sort button from profile reels" = "Bỏ nút sắp xếp khỏi reels trang cá nhân";
 "Hold a highlight on your profile to move it" = "Giữ một tin nổi bật trên trang cá nhân để di chuyển";
 "Move highlights" = "Di chuyển tin nổi bật";
-"Story super likes" = "Siêu thích tin";
-"Hold the heart on a story to send a super like" = "Giữ trái tim trên tin để gửi siêu thích";
 "Friends row" = "Hàng bạn bè";
 "Notes, stories and Instants from friends in one row above your chats" = "Ghi chú, tin và Instants của bạn bè trong một hàng phía trên đoạn chat";
 "Reels save button" = "Nút lưu trên reels";
@@ -2934,6 +2982,11 @@
 "Effect stickers in the note bubble editor" = "Nhãn dán hiệu ứng trong trình chỉnh bong bóng ghi chú";
 "Old tab bar, inbox and profile header" = "Thanh tab, hộp thư và đầu trang cá nhân kiểu cũ";
 "Turning one off removes only its own values." = "Tắt một mục chỉ xóa giá trị của riêng mục đó.";
+"Instagram's new glass bar for typing in chats" = "Thanh kính mới của Instagram để nhập tin nhắn trong đoạn chat";
+"For you home" = "Trang chủ Dành cho bạn";
+"Full screen posts and reels first, with a button to switch back" = "Bài viết và reels toàn màn hình trước, có nút để chuyển lại";
+"No home switch button" = "Không có nút chuyển trang chủ";
+"Removes the arrows button from the top and keeps the classic home" = "Xóa nút mũi tên ở trên cùng và giữ trang chủ cổ điển";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  DEBUG                                   //
@@ -3210,6 +3263,7 @@
 "Typing hidden in this chat" = "Đang nhập bị ẩn trong chat này";
 "Not sent" = "Chưa gửi";
 "Drop it next to a message that wasn't unsent" = "Thả cạnh một tin nhắn chưa bị thu hồi";
+"Play in background" = "Phát trong nền";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               CHAT THEMES                                //
@@ -3691,7 +3745,6 @@
 "Watchlist is empty" = "Danh sách theo dõi trống";
 "Watchlist is full" = "Danh sách theo dõi đã đầy";
 "What changed on your watchlist" = "Thay đổi trong danh sách theo dõi";
-"Your watchlist stays." = "Danh sách theo dõi được giữ lại.";
 "Lost followers" = "Người theo dõi đã mất";
 "Most visited" = "Ghé nhiều nhất";
 "Mutual followers" = "Người theo dõi chung";
@@ -3845,6 +3898,7 @@
 "Instagram's count changed, your followers list didn't" = "Số lượng trên Instagram đã thay đổi, danh sách người theo dõi thì không";
 "Not verified" = "Chưa xác minh";
 "Group by" = "Nhóm theo";
+"Your watchlist and notes stay." = "Danh sách theo dõi và ghi chú được giữ lại.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         SETTINGS VIEWS & DIALOGS                         //
@@ -4188,6 +4242,17 @@
 "Just open Telegram" = "Chỉ mở Telegram";
 "Ukrainian translation" = "Bản dịch tiếng Ukraina";
 "Thai translation" = "Bản dịch tiếng Thái";
+"Romanian translation" = "Bản dịch tiếng Romania";
+"Czech translation" = "Bản dịch tiếng Séc";
+"Add source" = "Thêm nguồn";
+"RyukGram source" = "Nguồn RyukGram";
+"Sideloaded builds" = "Bản sideload";
+"Tap your app to add RyukGram. New versions then show up there." = "Chạm vào ứng dụng của bạn để thêm RyukGram. Phiên bản mới sẽ hiện ở đó.";
+"Every build and source in one place" = "Mọi bản dựng và nguồn ở một nơi";
+"Jailbreak" = "Jailbreak";
+"Copy jailbreak repo" = "Sao chép repo jailbreak";
+"Preferred app" = "Ứng dụng ưu tiên";
+"The button next to Add source when an update is out." = "Nút bên cạnh Thêm nguồn khi có bản cập nhật.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             HD DOWNLOADS                                 //
@@ -4272,7 +4337,6 @@
 "Fast, fixed-bitrate, GPU-accelerated." = "Nhanh, bitrate cố định, tăng tốc GPU.";
 "Fastest, worst compression." = "Nhanh nhất, nén kém nhất.";
 "Faststart" = "Faststart";
-"Faststart moves the MP4 index to the start so playback begins before the file fully buffers. Strip metadata removes source tags (creation date, handler, encoder) from the file." = "Faststart chuyển chỉ mục MP4 lên đầu để phát lại bắt đầu trước khi tệp được nạp đệm đầy đủ. Xóa siêu dữ liệu loại bỏ các thẻ nguồn (ngày tạo, trình xử lý, bộ mã hóa) khỏi tệp.";
 "FFmpeg documentation" = "Tài liệu FFmpeg";
 "FFmpeg mux failed" = "FFmpeg ghép luồng thất bại";
 "Frame rate" = "Tốc độ khung hình";
@@ -4316,6 +4380,7 @@
 "Visually lossless. RyukGram default." = "Không mất dữ liệu về thị giác. Mặc định RyukGram.";
 "Widest compatibility, no B-frames." = "Tương thích rộng nhất, không có B-frame.";
 "Worst quality." = "Chất lượng kém nhất.";
+"Faststart moves the MP4 index to the start so playback begins before the file fully buffers." = "Faststart chuyển chỉ mục MP4 lên đầu để phát lại bắt đầu trước khi tệp được nạp đệm đầy đủ.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                          ACTION MENU CONFIG                              //
@@ -4352,7 +4417,6 @@
 "Submenu" = "Menu con";
 "Tap" = "Chạm";
 "Tap runs an action, so Hold opens the menu. Set Tap to Open menu to free Hold." = "Chạm chạy một thao tác, nên Giữ sẽ mở menu. Đặt Chạm thành Mở menu để giải phóng Giữ.";
-"Turn on Audio button in Story buttons" = "Bật Nút âm thanh trong Nút tin";
 "Turn on Block view receipts in Disappearing media" = "Bật Chặn thông báo đã xem trong Phương tiện tạm thời";
 "Turn on Enable story user list in Story seen receipts" = "Bật danh sách người dùng tin trong Thông báo đã xem tin";
 "Turn on Gallery in Media saving" = "Bật Thư viện trong Lưu phương tiện";
@@ -4385,7 +4449,6 @@
 "Hide empty" = "Ẩn mục trống";
 "Paste link" = "Dán liên kết";
 "User hub" = "Trung tâm người dùng";
-"Open it from the + button in a chat" = "Mở từ nút + trong chat";
 "Hide story views" = "Ẩn lượt xem tin";
 "They won't see you viewed their stories" = "Họ sẽ không biết bạn đã xem tin";
 "Hide instant views" = "Ẩn lượt xem khoảnh khắc";
@@ -4649,7 +4712,6 @@
 "The original content may no longer exist." = "Nội dung gốc có thể không còn tồn tại.";
 "This folder contains %ld file(s). They will be moved to the parent folder." = "Thư mục này chứa %ld tệp. Chúng sẽ được di chuyển sang thư mục cha.";
 "This folder is empty." = "Thư mục này trống.";
-"This will permanently remove %ld file%@ from the gallery." = "Thao tác này sẽ xóa vĩnh viễn %ld tệp%@ khỏi thư viện.";
 "This will permanently remove %ld file(s)." = "Thao tác này sẽ xóa vĩnh viễn %ld tệp.";
 "This will permanently remove this file from the gallery." = "Thao tác này sẽ xóa vĩnh viễn tệp này khỏi thư viện.";
 "Thumb" = "Thu nhỏ";
@@ -5204,6 +5266,14 @@
 "Spam prevention" = "Ngăn chặn spam";
 "Voice and view-once messages take longer to send, so they always count within a minute." = "Tin nhắn thoại và xem một lần mất nhiều thời gian gửi hơn nên luôn được tính trong một phút.";
 "Only downloads use the bubble. Other tasks always show as a toast." = "Chỉ tải xuống dùng bong bóng. Các tác vụ khác luôn hiện dưới dạng thông báo.";
+"No sound" = "Không có âm thanh";
+"Banner without sound" = "Biểu ngữ không có âm thanh";
+"Missed calls" = "Cuộc gọi nhỡ";
+"Login and security alerts always come through." = "Cảnh báo đăng nhập và bảo mật luôn được hiển thị.";
+"Covers every account you're not using right now." = "Áp dụng cho mọi tài khoản bạn hiện không dùng.";
+"An account's own choice always applies, even while you're using it." = "Lựa chọn riêng của tài khoản luôn được áp dụng, kể cả khi bạn đang dùng.";
+"Choose what each account can send you" = "Chọn những gì mỗi tài khoản có thể gửi cho bạn";
+"Silent, cleared by the next one or when you open Instagram" = "Im lặng, bị xóa khi có thông báo tiếp theo hoặc khi mở Instagram";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              READ RECEIPTS                               //
@@ -5426,7 +5496,7 @@
 "App icons" = "Biểu tượng ứng dụng";
 "Hold any story ring to preview it without opening it." = "Giữ vòng tin bất kỳ để xem trước mà không mở.";
 "Scroll in preview" = "Cuộn trong bản xem trước";
-"Also loads older messages" = "Cũng tải tin nhắn cũ hơn";
+"Loads older messages. Tap it to open the chat right there" = "Tải tin nhắn cũ hơn. Chạm để mở đoạn chat ngay tại đó";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  CALLS                                   //

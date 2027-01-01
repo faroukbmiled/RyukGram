@@ -283,7 +283,6 @@
 "%lu rules on" = "%lu kural açık";
 "Carousels" = "Karuseller";
 "Paid partnerships" = "Ücretli ortaklıklar";
-"Post rules" = "Gönderi kuralları";
 "Posted" = "Paylaşılma";
 "Posts labeled as a paid partnership" = "Ücretli ortaklık etiketli gönderiler";
 "Too long" = "Çok uzun";
@@ -415,8 +414,6 @@
 "Leave DMs alone" = "DM'lere dokunma";
 "Nothing gets filtered in messages, or in reels and stories you open from a chat" = "Mesajlarda ve sohbetten açtığın reels ve hikayelerde hiçbir şey filtrelenmez";
 "Your own posts, comments and story are never filtered." = "Kendi gönderilerin, yorumların ve hikayen asla filtrelenmez.";
-"Play unavailable audio" = "Kullanılamayan sesi oynat";
-"Plays songs Instagram mutes in your region" = "Instagram'ın bölgende sessize aldığı şarkıları çalar";
 "Video sound" = "Video sesi";
 "How videos start until you tap a speaker" = "Bir hoparlöre dokunana kadar videoların nasıl başladığı";
 "Sound on" = "Ses açık";
@@ -436,6 +433,11 @@
 "Choose where they're removed" = "Nerede kaldırılacaklarını seçin";
 "Suggestions under your chats and in new chat" = "Sohbetlerin altındaki ve yeni sohbetteki öneriler";
 "Suggested for you on profiles and follower lists" = "Profillerdeki ve takipçi listelerindeki öneriler";
+"Post rules" = "Gönderi kuralları";
+"Songs pause other apps" = "Şarkılar diğer uygulamaları duraklatır";
+"Your music stops for songs in notes and the song picker, then continues" = "Notlardaki ve şarkı seçicideki şarkılarda müziğin durur, sonra devam eder";
+"Explore tab" = "Keşfet sekmesi";
+"What tapping it does" = "Dokununca ne olacağı";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               DATE FORMAT                                //
@@ -565,7 +567,6 @@
 "Hide story highlights" = "Öne çıkan hikayeleri gizle";
 "Story cards" = "Hikaye kartları";
 "Choose which cards Instagram adds between stories" = "Instagram'ın hikayeler arasına eklediği kartları seç";
-"Blocks the Trending and Music cards from loading. Restart to apply." = "Trendler ve Müzik kartlarının yüklenmesini engeller. Uygulamak için yeniden başlat.";
 "Hide all promo cards" = "Tüm tanıtım kartlarını gizle";
 "Hide by type" = "Türe göre gizle";
 "Restyle" = "Yeniden stil ver";
@@ -656,7 +657,6 @@
 "Open reels in" = "Reels'i şurada aç";
 "Recent stories" = "Son hikâyeler";
 "Continue where Instagram was" = "Instagram'ın kaldığı yerden devam et";
-"Reels and stories open at the same spot, in Expand and PiP" = "Reels ve hikayeler Genişlet ve PiP'de aynı yerden açılır";
 "GIF from link" = "Bağlantıdan GIF";
 "Paste a Giphy link or ID into any GIF search to use that GIF" = "O GIF'i kullanmak için herhangi bir GIF aramasına Giphy bağlantısı veya kimliği yapıştır";
 "Muted songs" = "Sessize alınan şarkılar";
@@ -666,6 +666,10 @@
 "Watch again in feed" = "Akışta tekrar izle";
 "Replays the reel in place instead of opening Reels" = "Reels'i açmak yerine reel'i yerinde yeniden oynatır";
 "No Instagram prompts" = "Instagram uyarıları yok";
+"Scroll between posts" = "Gönderiler arasında kaydır";
+"A tapped post opens with the ones around it" = "Dokunulan gönderi çevresindekilerle açılır";
+"Turns on every type below, including new ones Instagram adds later." = "Instagram'ın sonradan ekleyecekleri dahil aşağıdaki tüm türleri açar.";
+"Videos keep their spot in Expand and PiP, and when you go back" = "Videolar Genişlet ve PiP'de, geri dönünce de kaldığı yerden sürer";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  REELS                                   //
@@ -743,7 +747,6 @@
 "Hides the floating overlay showing who reposted or commented on reels" = "Reels'ta kimin yeniden paylaştığını veya yorum yaptığını gösteren yüzen katmanı gizler";
 "Drops the top bar while you watch reels" = "Reels izlerken üst çubuğu gizler";
 "Hide comment bar" = "Yorum çubuğunu gizle";
-"Removes the stuck comment bar under reels opened from a profile" = "Bir profilden açılan reels altında takılı kalan yorum çubuğunu kaldırır";
 "Stop at end" = "Sonda dur";
 "Limits" = "Limitler";
 "Caps how many reels you can scroll in a row and blocks the refresh" = "Peş peşe kaydırabileceğin reel sayısını sınırlar ve yenilemeyi engeller";
@@ -796,7 +799,6 @@
 "Reels here have no limits and don't count toward All reels." = "Buradaki reels'lerin sınırı yok ve Tüm reels'e sayılmaz.";
 "%lu places" = "%lu yer";
 "Wait to open settings" = "Ayarları açmadan önce bekle";
-"Outside the Reels tab" = "Reels sekmesi dışında";
 "Always allowed" = "Her zaman izinli";
 "New day starts at" = "Yeni gün şu saatte başlar";
 "Settings open soon" = "Ayarlar birazdan açılacak";
@@ -870,6 +872,11 @@
 "Removes Liked by, Followed by and Reposted by under reels" = "Reels altındaki Beğenen, Takip eden ve Yeniden paylaşan bilgisini kaldırır";
 "Disable hold to speed up" = "Basılı tutarak hızlandırmayı kapat";
 "Holding the edge of a reel won't play it at 2x" = "Reels'in kenarına basılı tutmak 2x oynatmaz";
+"Removes Add comment from the bottom of opened reels" = "Açılan reels videolarının altındaki Yorum ekle alanını kaldırır";
+"Adds it to the reels menu. Stays on as you scroll until you exit" = "Reels menüsüne ekler. Çıkana kadar kaydırırken açık kalır";
+"Turn on Full screen in Reels" = "Reels'te Tam ekran'ı aç";
+"Play in reverse" = "Tersten oynat";
+"Outside Reels tab" = "Reels sekmesi dışında";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 PROFILE                                  //
@@ -933,7 +940,6 @@
 "Full number instead of 1.2M" = "1.2M yerine tam sayı";
 "Long press" = "Uzun basma";
 "Zoom profile picture" = "Profil fotoğrafını yakınlaştır";
-"Opens it full screen to zoom, share or save" = "Yakınlaştırmak, paylaşmak veya kaydetmek için tam ekran açar";
 "Adds View cover to the highlight menu" = "Öne çıkanlar menüsüne Kapağı gör ekler";
 "Copy note" = "Notu kopyala";
 "Copies the text of a profile note" = "Profil notunun metnini kopyalar";
@@ -971,6 +977,9 @@
 "Not interested" = "İlgilenmiyorum";
 "On screen" = "Ekrandakiler";
 "Everything, up to %lu" = "Tümü, en fazla %lu";
+"Hold one to open it full screen, in chats and groups too" = "Tam ekran açmak için basılı tutun, sohbetlerde ve gruplarda da çalışır";
+"Private notes" = "Özel notlar";
+"Write notes about people, only you see them" = "Kişiler hakkında not yaz, yalnızca sen görürsün";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            SAVING & DOWNLOADS                            //
@@ -1029,6 +1038,7 @@
 "Goes before every file name. Leave empty for none." = "Her dosya adının başına gelir. İstemiyorsan boş bırak.";
 "Replaces the options above" = "Yukarıdaki seçeneklerin yerine geçer";
 "Date only" = "Yalnızca tarih";
+"Hidden tags in what you save or share, like Instagram's tracking ID" = "Kaydettiğiniz veya paylaştığınız dosyalardaki gizli etiketler, örneğin Instagram'ın izleme kimliği";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         DOWNLOAD QUEUE & MANAGER                         //
@@ -1115,8 +1125,6 @@
 "Only on stories with mentions or shared posts" = "Yalnızca bahsetme veya paylaşılan gönderi içeren hikayelerde";
 "Download, share, copy and more" = "İndir, paylaş, kopyala ve fazlası";
 "Placement, layout and which buttons show" = "Konum, düzen ve hangi düğmelerin görüneceği";
-"Show buttons" = "Düğmeleri göster";
-"On the story, or in the menu at the top right" = "Hikayede veya sağ üstteki menüde";
 "Menu layout" = "Menü düzeni";
 "How the buttons look inside the story menu" = "Düğmelerin hikaye menüsündeki görünümü";
 "Quick actions" = "Hızlı işlemler";
@@ -1171,8 +1179,6 @@
 "Audio" = "Ses";
 "Blocking mode" = "Engelleme modu";
 "Marked-seen indicator" = "Görüldü işareti göstergesi";
-"Hide eye button" = "Göz butonunu gizle";
-"Fill eye button green" = "Göz butonunu yeşil doldur";
 "Disable story seen receipt" = "Hikaye görüldü bilgisini kapat";
 "Enable story user list" = "Hikaye kullanıcı listesini etkinleştir";
 "Stops others from seeing that you viewed their story" = "Başkalarının hikâyelerini gördüğünü fark etmesini engeller";
@@ -1258,6 +1264,9 @@
 "Shows Add to story even when the owner turned resharing off" = "Sahibi yeniden paylaşımı kapatsa bile Hikayene ekle seçeneğini gösterir";
 "Icon circle" = "Simge dairesi";
 "Strike through" = "Üstü çizili";
+"Only in the story menu" = "Yalnızca hikâye menüsünde";
+"Nothing to fold yet, it needs two related rows in this menu" = "Henüz katlanacak bir şey yok, bu menüde ilişkili iki satır gerekir";
+"Green" = "Yeşil";
 
 //////////////////////////////////////////////////////////////////////////////
 //                       MESSAGES — ACTIVITY NOTIFICATIONS                  //
@@ -1329,7 +1338,6 @@
 "Mark seen locally" = "Yerel olarak görüldü işaretle";
 "Read receipt mode" = "Okundu bilgisi modu";
 "Read receipts" = "Okundu bilgileri";
-"Show seen button" = "Görüldü butonunu göster";
 "This will send a read receipt for the latest messages." = "En son mesajlar için okundu bilgisi gönderilecek.";
 "This will send a view receipt for the current message." = "Bu mesaj için görüntülendi bilgisi gönderilecek.";
 "Uses your defaults" = "Varsayılanlarını kullanır";
@@ -1365,7 +1373,6 @@
 "Left at %@%@ opacity" = "%@%@ saydamlıkta kalır";
 "Makes the message see-through" = "Mesajı yarı saydam yapar";
 "Marks messages someone unsent but you kept" = "Birinin geri aldığı ama senin sakladığın mesajları işaretler";
-"No mark" = "İşaret yok";
 "Paints the bubble one color" = "Balonu tek renge boyar";
 "Show tag" = "Etiketi göster";
 "Tag" = "Etiket";
@@ -1606,17 +1613,12 @@
 
 "Chat header" = "Sohbet başlığı";
 "+ menu" = "+ menüsü";
-"Placement" = "Yerleşim";
-"In the chat header, or in the + menu" = "Sohbet başlığında veya + menüsünde";
 "How the actions look inside the + menu" = "İşlemlerin + menüsündeki görünümü";
 "Tap marks messages as seen, hold for every action" = "Dokununca görüldü işaretler, basılı tutunca tüm işlemler";
 "Chat list button" = "Sohbet listesi düğmesi";
-"Adds or removes the chat from your chat list in one tap" = "Sohbeti tek dokunuşla listene ekler veya çıkarır";
 "Disappearing media views button" = "Kaybolan medya görüntülenme düğmesi";
-"Shown when the seen button is hidden" = "Görüldü düğmesi gizliyken görünür";
 "Chat buttons" = "Sohbet düğmeleri";
 "Header or + menu, and which buttons show" = "Başlık veya + menüsü ve hangi düğmelerin görüneceği";
-"Only used with the chat header placement. The + menu always lists every action that applies to the chat." = "Yalnızca sohbet başlığı yerleşiminde kullanılır. + menüsü sohbete uygun tüm işlemleri her zaman listeler.";
 "Button marks seen once. Toggle sends receipts until you turn it off" = "Düğme bir kez görüldü işaretler. Anahtar, kapatana kadar okundu bilgisi gönderir";
 "Send read receipts" = "Okundu bilgisi gönder";
 "Send view receipts" = "Görüntülenme bilgisi gönder";
@@ -1826,6 +1828,52 @@
 "Members" = "Üyeler";
 "Needs the deleted messages log. Muted chats and Do Not Disturb still miss messages, \"Keep running in background\" covers those." = "Silinen mesaj kaydı gerekir. Sessize alınan sohbetler ve Rahatsız Etme mesaj kaçırır, \"Arka planda çalışmaya devam et\" bunları kapsar.";
 "The whole chat. Long chats take a while." = "Sohbetin tamamı. Uzun sohbetler biraz sürer.";
+"Private nicknames" = "Özel takma adlar";
+"Only you see it" = "Yalnızca siz görürsünüz";
+"In the header, only without the seen button" = "Başlıkta, yalnızca görüldü düğmesi yokken";
+"Only in the + menu" = "Yalnızca + menüsünde";
+"In the header, only in chats that send read receipts" = "Başlıkta, yalnızca okundu bilgisi gönderen sohbetlerde";
+"Hide profile picture" = "Profil fotoğrafını gizle";
+"Show profile picture" = "Profil fotoğrafını göster";
+"Picture hidden" = "Fotoğraf gizli";
+"Rename people or hide their picture, only you see it" = "Kişileri yeniden adlandır veya fotoğraflarını gizle, yalnızca sen görürsün";
+"In-app banners" = "Uygulama içi bannerlar";
+"Instagram's banners while it's open" = "Instagram açıkken gösterdiği bannerlar";
+"Push notifications" = "Anlık bildirimler";
+"RyukGram notifications" = "RyukGram bildirimleri";
+"Voice messages keep playing outside Instagram" = "Sesli mesajlar Instagram dışında da çalmaya devam eder";
+"On in every chat" = "Tüm sohbetlerde açık";
+"Off in every chat" = "Tüm sohbetlerde kapalı";
+"Counts unread mentions in group chats. Tap for the next one, hold for the full list" = "Grup sohbetlerindeki okunmamış bahsetmeleri sayar. Sonraki için dokun, tam liste için basılı tut";
+"Helium" = "Helyum";
+"Demonic" = "Şeytani";
+"Monster" = "Canavar";
+"Cupid" = "Aşk tanrısı";
+"Android" = "Android";
+"Machine" = "Makine";
+"Supernatural" = "Doğaüstü";
+"Double up" = "Çift ses";
+"Intercom" = "İnterkom";
+"Microphone" = "Mikrofon";
+"Toy speaker" = "Oyuncak hoparlör";
+"Vinyl" = "Plak";
+"Pixel" = "Piksel";
+"Stadium" = "Stadyum";
+"Fishbowl" = "Akvaryum";
+"Dreamy" = "Rüya gibi";
+"Swirl" = "Girdap";
+"Psychedelic" = "Psikedelik";
+"Wobble" = "Titrek";
+"Crunchy" = "Çıtırtılı";
+"Fuzz" = "Cızırtı";
+"Bass boost" = "Bas güçlendirme";
+"Intermission" = "Perde arası";
+"Autotune" = "Autotune";
+"Woman" = "Kadın";
+"Man" = "Erkek";
+"Child" = "Çocuk";
+"Whisper" = "Fısıltı";
+"Choir" = "Koro";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                INSTANTS                                  //
@@ -2075,6 +2123,8 @@
 "Emoji reactions on an Instant" = "Instant'a emoji tepkileri";
 "Confirm highlight like" = "Öne çıkan beğenisini onayla";
 "Liking highlight" = "Öne çıkan beğeniliyor";
+"Explore refresh" = "Keşfet yenileme";
+"Refresh Explore?" = "Keşfet yenilensin mi?";
 
 //////////////////////////////////////////////////////////////////////////////
 //                           SECURITY & PRIVACY                             //
@@ -2914,8 +2964,6 @@
 "Remove the sort button from profile reels" = "Profil Reels'ten sıralama düğmesini kaldırır";
 "Hold a highlight on your profile to move it" = "Taşımak için profilindeki bir öne çıkana basılı tut";
 "Move highlights" = "Öne çıkanları taşı";
-"Story super likes" = "Hikaye süper beğenileri";
-"Hold the heart on a story to send a super like" = "Süper beğeni göndermek için hikayedeki kalbe basılı tut";
 "Friends row" = "Arkadaş sırası";
 "Notes, stories and Instants from friends in one row above your chats" = "Arkadaşların notları, hikayeleri ve Instants'ları sohbetlerin üstünde tek sırada";
 "Reels save button" = "Reels kaydet düğmesi";
@@ -2934,6 +2982,11 @@
 "Effect stickers in the note bubble editor" = "Not balonu düzenleyicisinde efekt çıkartmaları";
 "Old tab bar, inbox and profile header" = "Eski sekme çubuğu, gelen kutusu ve profil başlığı";
 "Turning one off removes only its own values." = "Birini kapatmak yalnızca kendi değerlerini kaldırır.";
+"Instagram's new glass bar for typing in chats" = "Instagram'ın sohbetlerde yazmak için yeni cam çubuğu";
+"For you home" = "Senin için ana sayfası";
+"Full screen posts and reels first, with a button to switch back" = "Önce tam ekran gönderiler ve reels, geri dönmek için bir düğmeyle";
+"No home switch button" = "Ana sayfa değiştirme düğmesi yok";
+"Removes the arrows button from the top and keeps the classic home" = "Üstteki oklu düğmeyi kaldırır ve klasik ana sayfayı korur";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  DEBUG                                   //
@@ -3210,6 +3263,7 @@
 "Typing hidden in this chat" = "Bu sohbette yazıyor gizli";
 "Not sent" = "Gönderilmedi";
 "Drop it next to a message that wasn't unsent" = "Geri alınmamış bir mesajın yanına bırak";
+"Play in background" = "Arka planda oynat";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               CHAT THEMES                                //
@@ -3691,7 +3745,6 @@
 "Watchlist is empty" = "İzleme listesi boş";
 "Watchlist is full" = "İzleme listesi dolu";
 "What changed on your watchlist" = "İzleme listende neler değişti";
-"Your watchlist stays." = "İzleme listen kalır.";
 "Lost followers" = "Kaybedilen takipçiler";
 "Most visited" = "En çok ziyaret edilen";
 "Mutual followers" = "Karşılıklı takipçiler";
@@ -3845,6 +3898,7 @@
 "Instagram's count changed, your followers list didn't" = "Instagram'ın sayısı değişti, takipçi listen değişmedi";
 "Not verified" = "Doğrulanmamış";
 "Group by" = "Grupla";
+"Your watchlist and notes stay." = "İzleme listen ve notların kalır.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         SETTINGS VIEWS & DIALOGS                         //
@@ -4188,6 +4242,17 @@
 "Just open Telegram" = "Sadece Telegram’ı aç";
 "Ukrainian translation" = "Ukraynaca çeviri";
 "Thai translation" = "Tayca çeviri";
+"Romanian translation" = "Rumence çeviri";
+"Czech translation" = "Çekçe çeviri";
+"Add source" = "Kaynağı ekle";
+"RyukGram source" = "RyukGram kaynağı";
+"Sideloaded builds" = "Sideload sürümleri";
+"Tap your app to add RyukGram. New versions then show up there." = "RyukGram'ı eklemek için uygulamana dokun. Yeni sürümler orada görünür.";
+"Every build and source in one place" = "Tüm sürümler ve kaynaklar tek yerde";
+"Jailbreak" = "Jailbreak";
+"Copy jailbreak repo" = "Jailbreak deposunu kopyala";
+"Preferred app" = "Tercih edilen uygulama";
+"The button next to Add source when an update is out." = "Güncelleme çıktığında Kaynağı ekle'nin yanındaki düğme.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             HD DOWNLOADS                                 //
@@ -4272,7 +4337,6 @@
 "Fast, fixed-bitrate, GPU-accelerated." = "Hızlı, sabit bit hızı, GPU hızlandırmalı.";
 "Fastest, worst compression." = "En hızlı, en kötü sıkıştırma.";
 "Faststart" = "Faststart";
-"Faststart moves the MP4 index to the start so playback begins before the file fully buffers. Strip metadata removes source tags (creation date, handler, encoder) from the file." = "Faststart, MP4 dizinini başa taşır, böylece oynatma dosya tamamen arabelleğe alınmadan başlar. Meta verileri çıkar, kaynak etiketlerini (oluşturma tarihi, işleyici, kodlayıcı) dosyadan kaldırır.";
 "FFmpeg documentation" = "FFmpeg belgeleri";
 "FFmpeg mux failed" = "FFmpeg birleştirme başarısız";
 "Frame rate" = "Kare hızı";
@@ -4316,6 +4380,7 @@
 "Visually lossless. RyukGram default." = "Görsel olarak kayıpsız. RyukGram varsayılanı.";
 "Widest compatibility, no B-frames." = "En geniş uyumluluk, B-kare yok.";
 "Worst quality." = "En kötü kalite.";
+"Faststart moves the MP4 index to the start so playback begins before the file fully buffers." = "Faststart, MP4 dizinini başa taşır, böylece oynatma dosya tamamen arabelleğe alınmadan başlar.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                          ACTION MENU CONFIG                              //
@@ -4352,7 +4417,6 @@
 "Submenu" = "Alt menü";
 "Tap" = "Dokun";
 "Tap runs an action, so Hold opens the menu. Set Tap to Open menu to free Hold." = "Dokunma bir eylem çalıştırır, bu yüzden basılı tutma menüyü açar. Basılı tutmayı boşaltmak için Dokunma'yı Menüyü aç yap.";
-"Turn on Audio button in Story buttons" = "Hikaye düğmelerinde Ses düğmesini aç";
 "Turn on Block view receipts in Disappearing media" = "Geçici medyada Görüldü bilgisini engellemeyi aç";
 "Turn on Enable story user list in Story seen receipts" = "Hikaye görüldü bilgisinde hikaye kullanıcı listesini aç";
 "Turn on Gallery in Media saving" = "Medya kaydetmede Galeriyi aç";
@@ -4385,7 +4449,6 @@
 "Hide empty" = "Boşları gizle";
 "Paste link" = "Bağlantı yapıştır";
 "User hub" = "Kullanıcı merkezi";
-"Open it from the + button in a chat" = "Bir sohbette + düğmesinden aç";
 "Hide story views" = "Hikaye görüntülemesini gizle";
 "They won't see you viewed their stories" = "Hikayelerini izlediğini bilmez";
 "Hide instant views" = "An görüntülemesini gizle";
@@ -4649,7 +4712,6 @@
 "The original content may no longer exist." = "Orijinal içerik artık mevcut olmayabilir.";
 "This folder contains %ld file(s). They will be moved to the parent folder." = "Bu klasör %ld dosya içeriyor. Üst klasöre taşınacak.";
 "This folder is empty." = "Bu klasör boş.";
-"This will permanently remove %ld file%@ from the gallery." = "Bu işlem galeriden %ld dosya%@ kalıcı olarak kaldıracak.";
 "This will permanently remove %ld file(s)." = "Bu işlem, %ld dosyayı kalıcı olarak kaldırır.";
 "This will permanently remove this file from the gallery." = "Bu işlem, bu dosyayı galeriden kalıcı olarak kaldırır.";
 "Thumb" = "Küçük resim";
@@ -5204,6 +5266,14 @@
 "Spam prevention" = "Spam önleme";
 "Voice and view-once messages take longer to send, so they always count within a minute." = "Sesli ve tek seferlik mesajların gönderilmesi daha uzun sürer, bu yüzden hep bir dakika içinde sayılır.";
 "Only downloads use the bubble. Other tasks always show as a toast." = "Baloncuğu yalnızca indirmeler kullanır. Diğer işler her zaman bildirim olarak görünür.";
+"No sound" = "Ses yok";
+"Banner without sound" = "Sessiz afiş";
+"Missed calls" = "Cevapsız aramalar";
+"Login and security alerts always come through." = "Giriş ve güvenlik uyarıları her zaman gelir.";
+"Covers every account you're not using right now." = "Şu anda kullanmadığın tüm hesaplar için geçerlidir.";
+"An account's own choice always applies, even while you're using it." = "Hesabın kendi seçimi, onu kullanırken bile her zaman geçerlidir.";
+"Choose what each account can send you" = "Her hesabın sana ne gönderebileceğini seç";
+"Silent, cleared by the next one or when you open Instagram" = "Sessiz, sonraki bildirimle veya Instagram açılınca silinir";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              READ RECEIPTS                               //
@@ -5426,7 +5496,7 @@
 "App icons" = "Uygulama simgeleri";
 "Hold any story ring to preview it without opening it." = "Açmadan önizlemek için herhangi bir hikaye halkasını basılı tut.";
 "Scroll in preview" = "Önizlemede kaydırma";
-"Also loads older messages" = "Eski mesajları da yükler";
+"Loads older messages. Tap it to open the chat right there" = "Eski mesajları yükler. Dokununca sohbet tam oradan açılır";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  CALLS                                   //

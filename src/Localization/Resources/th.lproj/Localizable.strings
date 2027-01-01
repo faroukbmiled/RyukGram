@@ -283,7 +283,6 @@
 "%lu rules on" = "เปิดใช้ %lu กฎ";
 "Carousels" = "Carousel";
 "Paid partnerships" = "ความร่วมมือที่ได้รับค่าตอบแทน";
-"Post rules" = "กฎของโพสต์";
 "Posted" = "โพสต์เมื่อ";
 "Posts labeled as a paid partnership" = "โพสต์ที่ติดป้ายความร่วมมือที่ได้รับค่าตอบแทน";
 "Too long" = "ยาวเกินไป";
@@ -415,8 +414,6 @@
 "Leave DMs alone" = "ไม่กรองใน DMs";
 "Nothing gets filtered in messages, or in reels and stories you open from a chat" = "ไม่มีการกรองใดๆ ในข้อความ รวมถึง Reels และ Story ที่เปิดจากแชท";
 "Your own posts, comments and story are never filtered." = "โพสต์ ความคิดเห็น และ Story ของคุณเองจะไม่ถูกกรอง";
-"Play unavailable audio" = "เล่นเสียงที่ไม่พร้อมใช้งาน";
-"Plays songs Instagram mutes in your region" = "เล่นเพลงที่ Instagram ปิดเสียงในภูมิภาคของคุณ";
 "Video sound" = "เสียงวิดีโอ";
 "How videos start until you tap a speaker" = "ลักษณะเสียงเริ่มต้นของวิดีโอก่อนที่คุณจะแตะปุ่มลำโพง";
 "Sound on" = "เปิดเสียง";
@@ -436,6 +433,11 @@
 "Choose where they're removed" = "เลือกตำแหน่งที่จะนำออก";
 "Suggestions under your chats and in new chat" = "คำแนะนำใต้แชทของคุณและในแชทใหม่";
 "Suggested for you on profiles and follower lists" = "แนะนำสำหรับคุณในโปรไฟล์และรายชื่อผู้ติดตาม";
+"Post rules" = "กฎของโพสต์";
+"Songs pause other apps" = "เพลงหยุดแอปอื่นชั่วคราว";
+"Your music stops for songs in notes and the song picker, then continues" = "เพลงของคุณจะหยุดเมื่อมีเพลงใน Notes และหน้าเลือกเพลง แล้วเล่นต่อ";
+"Explore tab" = "แท็บ Explore";
+"What tapping it does" = "เมื่อแตะแล้วจะทำอะไร";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               DATE FORMAT                                //
@@ -565,7 +567,6 @@
 "Hide story highlights" = "ซ่อน Story Highlights";
 "Story cards" = "การ์ด Story";
 "Choose which cards Instagram adds between stories" = "เลือกการ์ดที่ Instagram แทรกระหว่าง Stories";
-"Blocks the Trending and Music cards from loading. Restart to apply." = "บล็อกไม่ให้โหลดการ์ดกำลังมาแรงและเพลง รีสตาร์ทเพื่อใช้งาน";
 "Hide all promo cards" = "ซ่อนการ์ดโปรโมททั้งหมด";
 "Hide by type" = "ซ่อนตามประเภท";
 "Restyle" = "ปรับสไตล์";
@@ -656,7 +657,6 @@
 "Open reels in" = "เปิด Reels ใน";
 "Recent stories" = "Stories ล่าสุด";
 "Continue where Instagram was" = "เล่นต่อจากจุดเดิมใน Instagram";
-"Reels and stories open at the same spot, in Expand and PiP" = "Reels และ Stories จะเปิดในตำแหน่งเดิม ทั้งในโหมดขยายและ PiP";
 "GIF from link" = "GIF จากลิงก์";
 "Paste a Giphy link or ID into any GIF search to use that GIF" = "วางลิงก์หรือ ID ของ Giphy ในช่องค้นหา GIF เพื่อใช้งาน GIF นั้น";
 "Muted songs" = "เพลงที่ปิดเสียง";
@@ -666,6 +666,10 @@
 "Watch again in feed" = "ดูอีกครั้งใน Feed";
 "Replays the reel in place instead of opening Reels" = "เล่น Reel ซ้ำในหน้าเดิมแทนการเปิดหน้า Reels";
 "No Instagram prompts" = "ไม่มีคำแนะนำจาก Instagram";
+"Scroll between posts" = "เลื่อนดูระหว่างโพสต์";
+"A tapped post opens with the ones around it" = "เปิดโพสต์ที่แตะพร้อมโพสต์รอบข้าง";
+"Turns on every type below, including new ones Instagram adds later." = "เปิดทุกประเภทด้านล่าง รวมถึงประเภทใหม่ที่ Instagram เพิ่มในภายหลัง";
+"Videos keep their spot in Expand and PiP, and when you go back" = "วิดีโอจะเล่นต่อจากจุดเดิม ทั้งในโหมดขยาย PiP และเมื่อย้อนกลับ";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  REELS                                   //
@@ -743,7 +747,6 @@
 "Hides the floating overlay showing who reposted or commented on reels" = "ซ่อนแถบลอยที่แสดงว่าใครรีโพสต์หรือแสดงความคิดเห็นบน Reels";
 "Drops the top bar while you watch reels" = "ซ่อนแถบด้านบนขณะดู Reels";
 "Hide comment bar" = "ซ่อนแถบความคิดเห็น";
-"Removes the stuck comment bar under reels opened from a profile" = "นำแถบความคิดเห็นที่ค้างอยู่ใต้ Reels ที่เปิดจากโปรไฟล์ออก";
 "Stop at end" = "หยุดเมื่อจบ";
 "Limits" = "ขีดจำกัด";
 "Caps how many reels you can scroll in a row and blocks the refresh" = "จำกัดจำนวน Reels ที่เลื่อนดูต่อเนื่องได้และบล็อกการรีเฟรช";
@@ -796,7 +799,6 @@
 "Reels here have no limits and don't count toward All reels." = "Reels ในส่วนนี้ไม่จำกัดการดูและไม่นับรวมใน All reels";
 "%lu places" = "%lu ส่วน";
 "Wait to open settings" = "รอสักครู่ก่อนเปิดการตั้งค่า";
-"Outside the Reels tab" = "นอกแท็บ Reels";
 "Always allowed" = "อนุญาตเสมอ";
 "New day starts at" = "วันใหม่เริ่มเวลา";
 "Settings open soon" = "การตั้งค่าจะเปิดในอีกสักครู่";
@@ -870,6 +872,11 @@
 "Removes Liked by, Followed by and Reposted by under reels" = "ลบข้อความถูกใจโดย ติดตามโดย และรีโพสต์โดยใต้ Reels";
 "Disable hold to speed up" = "ปิดการกดค้างเพื่อเร่งความเร็ว";
 "Holding the edge of a reel won't play it at 2x" = "การกดค้างที่ขอบ Reel จะไม่เล่นที่ความเร็ว 2x";
+"Removes Add comment from the bottom of opened reels" = "นำ \"เพิ่มความคิดเห็น\" ออกจากด้านล่างของ Reels ที่เปิดอยู่";
+"Adds it to the reels menu. Stays on as you scroll until you exit" = "เพิ่มลงในเมนู Reels และเปิดค้างไว้ขณะเลื่อนจนกว่าจะออก";
+"Turn on Full screen in Reels" = "เปิดเต็มหน้าจอใน Reels";
+"Play in reverse" = "เล่นย้อนกลับ";
+"Outside Reels tab" = "นอกแท็บ Reels";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 PROFILE                                  //
@@ -933,7 +940,6 @@
 "Full number instead of 1.2M" = "แสดงตัวเลขเต็มแทน 1.2M";
 "Long press" = "กดค้าง";
 "Zoom profile picture" = "ซูมรูปโปรไฟล์";
-"Opens it full screen to zoom, share or save" = "เปิดเต็มหน้าจอเพื่อซูม แชร์ หรือบันทึก";
 "Adds View cover to the highlight menu" = "เพิ่มตัวเลือกดูรูปปกในเมนู Highlight";
 "Copy note" = "คัดลอก Note";
 "Copies the text of a profile note" = "คัดลอกข้อความของ Note บนโปรไฟล์";
@@ -971,6 +977,9 @@
 "Not interested" = "ไม่สนใจ";
 "On screen" = "บนหน้าจอ";
 "Everything, up to %lu" = "ทั้งหมด สูงสุด %lu รายการ";
+"Hold one to open it full screen, in chats and groups too" = "กดค้างเพื่อเปิดเต็มหน้าจอ ใช้ได้ในแชทและกลุ่มด้วย";
+"Private notes" = "โน้ตส่วนตัว";
+"Write notes about people, only you see them" = "เขียนโน้ตเกี่ยวกับคนอื่น เห็นเฉพาะคุณ";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            SAVING & DOWNLOADS                            //
@@ -1029,6 +1038,7 @@
 "Goes before every file name. Leave empty for none." = "ใส่ไว้หน้าชื่อไฟล์ทุกไฟล์ เว้นว่างไว้หากไม่ต้องการ";
 "Replaces the options above" = "ใช้แทนตัวเลือกด้านบน";
 "Date only" = "วันที่เท่านั้น";
+"Hidden tags in what you save or share, like Instagram's tracking ID" = "แท็กที่ซ่อนอยู่ในไฟล์ที่คุณบันทึกหรือแชร์ เช่น ID ติดตามของ Instagram";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         DOWNLOAD QUEUE & MANAGER                         //
@@ -1115,8 +1125,6 @@
 "Only on stories with mentions or shared posts" = "แสดงเฉพาะบน Story ที่มีการกล่าวถึงหรือแชร์โพสต์";
 "Download, share, copy and more" = "ดาวน์โหลด แชร์ คัดลอก และอื่นๆ";
 "Placement, layout and which buttons show" = "ตำแหน่ง การจัดวาง และปุ่มที่จะแสดง";
-"Show buttons" = "แสดงปุ่ม";
-"On the story, or in the menu at the top right" = "บน Story หรือในเมนูที่มุมขวาบน";
 "Menu layout" = "Layout เมนู";
 "How the buttons look inside the story menu" = "รูปแบบการแสดงปุ่มภายในเมนู Story";
 "Quick actions" = "คำสั่งด่วน";
@@ -1171,8 +1179,6 @@
 "Audio" = "เสียง";
 "Blocking mode" = "โหมดการบล็อก";
 "Marked-seen indicator" = "ตัวแสดงสถานะดูแล้ว";
-"Hide eye button" = "ซ่อนปุ่มรูปตา";
-"Fill eye button green" = "เติมสีเขียวที่ปุ่มรูปตา";
 "Disable story seen receipt" = "ปิดการส่งสถานะ Seen ของ Story";
 "Enable story user list" = "เปิดใช้งานรายชื่อผู้ใช้สำหรับ Story";
 "Stops others from seeing that you viewed their story" = "ไม่ให้ผู้อื่นเห็นว่าคุณดู Story ของพวกเขาแล้ว";
@@ -1258,6 +1264,9 @@
 "Shows Add to story even when the owner turned resharing off" = "แสดงเพิ่มลงใน Story แม้เจ้าของจะปิดการแชร์ต่อ";
 "Icon circle" = "วงกลมไอคอน";
 "Strike through" = "ขีดฆ่า";
+"Only in the story menu" = "เฉพาะในเมนูสตอรี่";
+"Nothing to fold yet, it needs two related rows in this menu" = "ยังไม่มีอะไรให้พับ ต้องมีสองแถวที่เกี่ยวข้องกันในเมนูนี้";
+"Green" = "สีเขียว";
 
 //////////////////////////////////////////////////////////////////////////////
 //                       MESSAGES — ACTIVITY NOTIFICATIONS                  //
@@ -1329,7 +1338,6 @@
 "Mark seen locally" = "ทำเครื่องหมายว่าอ่านแล้วเฉพาะในเครื่อง";
 "Read receipt mode" = "โหมดการแจ้งเตือนการอ่าน";
 "Read receipts" = "การแจ้งเตือนการอ่าน";
-"Show seen button" = "แสดงปุ่ม Seen";
 "This will send a read receipt for the latest messages." = "การดำเนินการนี้จะส่งสถานะการอ่านสำหรับข้อความล่าสุด";
 "This will send a view receipt for the current message." = "การดำเนินการนี้จะส่งสถานะการดูสำหรับข้อความปัจจุบัน";
 "Uses your defaults" = "ใช้ค่าเริ่มต้นของคุณ";
@@ -1365,7 +1373,6 @@
 "Left at %@%@ opacity" = "คงความทึบไว้ที่ %@%@";
 "Makes the message see-through" = "ทำให้ข้อความโปร่งแสง";
 "Marks messages someone unsent but you kept" = "ทำเครื่องหมายข้อความที่อีกฝ่าย Unsent แต่คุณเก็บไว้";
-"No mark" = "ไม่มีเครื่องหมาย";
 "Paints the bubble one color" = "ลงสี Bubble เป็นสีเดียว";
 "Show tag" = "แสดงแท็ก";
 "Tag" = "แท็ก";
@@ -1606,17 +1613,12 @@
 
 "Chat header" = "ส่วนหัวแชท";
 "+ menu" = "เมนู +";
-"Placement" = "ตำแหน่งการแสดง";
-"In the chat header, or in the + menu" = "ในส่วนหัวแชท หรือในเมนู +";
 "How the actions look inside the + menu" = "รูปแบบการทำงานภายในเมนู +";
 "Tap marks messages as seen, hold for every action" = "แตะเพื่อทำเครื่องหมายว่า Seen กดค้างเพื่อดูการทำงานทั้งหมด";
 "Chat list button" = "ปุ่มรายการแชท";
-"Adds or removes the chat from your chat list in one tap" = "เพิ่มหรือนำแชทออกจากรายการแชทของคุณได้ด้วยการแตะครั้งเดียว";
 "Disappearing media views button" = "ปุ่มสถานะการดูสื่อที่หายไป";
-"Shown when the seen button is hidden" = "แสดงเมื่อซ่อนปุ่ม Seen";
 "Chat buttons" = "ปุ่มในแชท";
 "Header or + menu, and which buttons show" = "ส่วนหัวแชทหรือเมนู + และปุ่มที่จะแสดง";
-"Only used with the chat header placement. The + menu always lists every action that applies to the chat." = "ใช้เฉพาะเมื่อวางตำแหน่งไว้ที่ส่วนหัวแชทเท่านั้น เมนู + จะแสดงการทำงานทั้งหมดที่ใช้ได้กับแชทนี้เสมอ";
 "Button marks seen once. Toggle sends receipts until you turn it off" = "ปุ่มจะทำเครื่องหมาย Seen หนึ่งครั้ง สวิตช์จะส่งการตอบรับการอ่านต่อเนื่องจนกว่าคุณจะปิด";
 "Send read receipts" = "ส่งการตอบรับการอ่าน";
 "Send view receipts" = "ส่งการตอบรับการดู";
@@ -1826,6 +1828,52 @@
 "Members" = "สมาชิก";
 "Needs the deleted messages log. Muted chats and Do Not Disturb still miss messages, \"Keep running in background\" covers those." = "ต้องใช้บันทึกข้อความที่ถูกลบ แชทที่ปิดเสียงและโหมดห้ามรบกวนยังอาจพลาดข้อความ \"ทำงานเบื้องหลังต่อไป\" ช่วยครอบคลุมส่วนนี้";
 "The whole chat. Long chats take a while." = "ทั้งแชท แชทที่ยาวจะใช้เวลาสักครู่";
+"Private nicknames" = "ชื่อเล่นส่วนตัว";
+"Only you see it" = "มีแค่คุณที่เห็น";
+"In the header, only without the seen button" = "ในส่วนหัว เฉพาะเมื่อไม่มีปุ่มเห็นแล้ว";
+"Only in the + menu" = "เฉพาะในเมนู +";
+"In the header, only in chats that send read receipts" = "ในส่วนหัว เฉพาะแชทที่ส่งการแจ้งว่าอ่านแล้ว";
+"Hide profile picture" = "ซ่อนรูปโปรไฟล์";
+"Show profile picture" = "แสดงรูปโปรไฟล์";
+"Picture hidden" = "ซ่อนรูปแล้ว";
+"Rename people or hide their picture, only you see it" = "เปลี่ยนชื่อหรือซ่อนรูปของคนอื่น เห็นเฉพาะคุณ";
+"In-app banners" = "แบนเนอร์ในแอป";
+"Instagram's banners while it's open" = "แบนเนอร์ของ Instagram ขณะเปิดอยู่";
+"Push notifications" = "การแจ้งเตือนแบบพุช";
+"RyukGram notifications" = "การแจ้งเตือนของ RyukGram";
+"Voice messages keep playing outside Instagram" = "ข้อความเสียงเล่นต่อนอก Instagram";
+"On in every chat" = "เปิดในทุกแชท";
+"Off in every chat" = "ปิดในทุกแชท";
+"Counts unread mentions in group chats. Tap for the next one, hold for the full list" = "นับการกล่าวถึงที่ยังไม่ได้อ่านในแชทกลุ่ม แตะเพื่อไปยังรายการถัดไป กดค้างเพื่อดูทั้งหมด";
+"Helium" = "ฮีเลียม";
+"Demonic" = "ปีศาจ";
+"Monster" = "สัตว์ประหลาด";
+"Cupid" = "คิวปิด";
+"Android" = "แอนดรอยด์";
+"Machine" = "เครื่องจักร";
+"Supernatural" = "เหนือธรรมชาติ";
+"Double up" = "เสียงซ้อน";
+"Intercom" = "อินเตอร์คอม";
+"Microphone" = "ไมโครโฟน";
+"Toy speaker" = "ลำโพงของเล่น";
+"Vinyl" = "แผ่นเสียง";
+"Pixel" = "พิกเซล";
+"Stadium" = "สนามกีฬา";
+"Fishbowl" = "โหลปลา";
+"Dreamy" = "ชวนฝัน";
+"Swirl" = "หมุนวน";
+"Psychedelic" = "ไซเคเดลิก";
+"Wobble" = "สั่นไหว";
+"Crunchy" = "กรอบแตก";
+"Fuzz" = "เสียงแตก";
+"Bass boost" = "เพิ่มเบส";
+"Intermission" = "พักครึ่ง";
+"Autotune" = "ออโต้จูน";
+"Woman" = "ผู้หญิง";
+"Man" = "ผู้ชาย";
+"Child" = "เด็ก";
+"Whisper" = "กระซิบ";
+"Choir" = "ประสานเสียง";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                INSTANTS                                  //
@@ -2075,6 +2123,8 @@
 "Emoji reactions on an Instant" = "รีแอ็กชันอีโมจิบน Instant";
 "Confirm highlight like" = "ยืนยันการถูกใจ Highlight";
 "Liking highlight" = "การถูกใจ Highlight";
+"Explore refresh" = "รีเฟรช Explore";
+"Refresh Explore?" = "รีเฟรช Explore หรือไม่?";
 
 //////////////////////////////////////////////////////////////////////////////
 //                           SECURITY & PRIVACY                             //
@@ -2914,8 +2964,6 @@
 "Remove the sort button from profile reels" = "นำปุ่มเรียงลำดับออกจาก Reels บนโปรไฟล์";
 "Hold a highlight on your profile to move it" = "กดค้างที่ Highlight บนโปรไฟล์ของคุณเพื่อย้ายตำแหน่ง";
 "Move highlights" = "ย้าย Highlights";
-"Story super likes" = "Super Like ใน Story";
-"Hold the heart on a story to send a super like" = "กดค้างที่รูปหัวใจบน Story เพื่อส่ง Super Like";
 "Friends row" = "แถวเพื่อน";
 "Notes, stories and Instants from friends in one row above your chats" = "Notes, Stories และ Instants จากเพื่อนในแถวเดียวเหนือแชทของคุณ";
 "Reels save button" = "ปุ่มบันทึกใน Reels";
@@ -2934,6 +2982,11 @@
 "Effect stickers in the note bubble editor" = "สติกเกอร์เอฟเฟกต์ในตัวแก้ไขบับเบิลโน้ต";
 "Old tab bar, inbox and profile header" = "แถบแท็บ กล่องข้อความ และส่วนหัวโปรไฟล์แบบเก่า";
 "Turning one off removes only its own values." = "การปิดรายการใดจะลบเฉพาะค่าของรายการนั้น";
+"Instagram's new glass bar for typing in chats" = "แถบกระจกแบบใหม่ของ Instagram สำหรับพิมพ์ในแชท";
+"For you home" = "หน้าหลัก For You";
+"Full screen posts and reels first, with a button to switch back" = "โพสต์และ Reels แบบเต็มจอมาก่อน พร้อมปุ่มสลับกลับ";
+"No home switch button" = "ไม่มีปุ่มสลับหน้าหลัก";
+"Removes the arrows button from the top and keeps the classic home" = "ลบปุ่มลูกศรด้านบนและคงหน้าหลักแบบคลาสสิกไว้";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  DEBUG                                   //
@@ -3210,6 +3263,7 @@
 "Typing hidden in this chat" = "ซ่อนสถานะ Typing ในแชทนี้";
 "Not sent" = "ไม่ได้ส่ง";
 "Drop it next to a message that wasn't unsent" = "วางไว้ข้างข้อความที่ไม่ได้ถูกยกเลิกการส่ง";
+"Play in background" = "เล่นในเบื้องหลัง";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               CHAT THEMES                                //
@@ -3691,7 +3745,6 @@
 "Watchlist is empty" = "Watchlist ว่างเปล่า";
 "Watchlist is full" = "Watchlist เต็มแล้ว";
 "What changed on your watchlist" = "สิ่งที่เปลี่ยนแปลงใน Watchlist ของคุณ";
-"Your watchlist stays." = "Watchlist ของคุณจะยังคงอยู่";
 "Lost followers" = "ผู้ติดตามที่หายไป";
 "Most visited" = "เข้าชมมากสุด";
 "Mutual followers" = "ผู้ติดตามซึ่งกันและกัน";
@@ -3845,6 +3898,7 @@
 "Instagram's count changed, your followers list didn't" = "จำนวนของ Instagram เปลี่ยนไป แต่รายชื่อผู้ติดตามของคุณไม่เปลี่ยน";
 "Not verified" = "ยังไม่ Verified";
 "Group by" = "จัดกลุ่มตาม";
+"Your watchlist and notes stay." = "Watchlist และโน้ตของคุณจะยังคงอยู่";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         SETTINGS VIEWS & DIALOGS                         //
@@ -4188,6 +4242,17 @@
 "Just open Telegram" = "เปิด Telegram เลย";
 "Ukrainian translation" = "คำแปลภาษายูเครน";
 "Thai translation" = "คำแปลภาษาไทย";
+"Romanian translation" = "คำแปลภาษาโรมาเนีย";
+"Czech translation" = "คำแปลภาษาเช็ก";
+"Add source" = "เพิ่มซอร์ส";
+"RyukGram source" = "ซอร์สของ RyukGram";
+"Sideloaded builds" = "เวอร์ชันไซด์โหลด";
+"Tap your app to add RyukGram. New versions then show up there." = "แตะแอปของคุณเพื่อเพิ่ม RyukGram แล้วเวอร์ชันใหม่จะแสดงที่นั่น";
+"Every build and source in one place" = "ทุกเวอร์ชันและซอร์สในที่เดียว";
+"Jailbreak" = "เจลเบรก";
+"Copy jailbreak repo" = "คัดลอก repo เจลเบรก";
+"Preferred app" = "แอปที่ต้องการ";
+"The button next to Add source when an update is out." = "ปุ่มข้างเพิ่มซอร์สเมื่อมีอัปเดต";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             HD DOWNLOADS                                 //
@@ -4272,7 +4337,6 @@
 "Fast, fixed-bitrate, GPU-accelerated." = "เร็ว บิตเรตคงที่ เร่งความเร็วด้วย GPU";
 "Fastest, worst compression." = "เร็วที่สุด บีบอัดน้อยที่สุด";
 "Faststart" = "Faststart";
-"Faststart moves the MP4 index to the start so playback begins before the file fully buffers. Strip metadata removes source tags (creation date, handler, encoder) from the file." = "Faststart จะย้ายดัชนี MP4 ไปไว้ต้นไฟล์เพื่อให้เริ่มเล่นได้ก่อนบัฟเฟอร์ทั้งไฟล์ ส่วนการลบ metadata จะลบแท็กต้นทาง (วันที่สร้าง, handler, encoder) ออกจากไฟล์";
 "FFmpeg documentation" = "เอกสารประกอบ FFmpeg";
 "FFmpeg mux failed" = "การรวมไฟล์ FFmpeg ล้มเหลว";
 "Frame rate" = "เฟรมเรต";
@@ -4316,6 +4380,7 @@
 "Visually lossless. RyukGram default." = "ภาพคมชัดเหมือนต้นฉบับ ค่าเริ่มต้นของ RyukGram";
 "Widest compatibility, no B-frames." = "รองรับกว้างขวางที่สุด ไม่มี B-frame";
 "Worst quality." = "คุณภาพต่ำสุด";
+"Faststart moves the MP4 index to the start so playback begins before the file fully buffers." = "Faststart จะย้ายดัชนี MP4 ไปไว้ต้นไฟล์เพื่อให้เริ่มเล่นได้ก่อนบัฟเฟอร์ทั้งไฟล์";
 
 //////////////////////////////////////////////////////////////////////////////
 //                          ACTION MENU CONFIG                              //
@@ -4352,7 +4417,6 @@
 "Submenu" = "เมนูย่อย";
 "Tap" = "แตะ";
 "Tap runs an action, so Hold opens the menu. Set Tap to Open menu to free Hold." = "การแตะจะเรียกใช้การทำงาน ดังนั้นการกดค้างจะเปิดเมนู ตั้งค่าการแตะเป็น 'เปิดเมนู' เพื่อให้กดค้างใช้งานอื่นได้";
-"Turn on Audio button in Story buttons" = "เปิดใช้งานปุ่มเสียงในปุ่ม Story";
 "Turn on Block view receipts in Disappearing media" = "เปิดใช้งานการบล็อกสถานะการดูในสื่อที่หายไป";
 "Turn on Enable story user list in Story seen receipts" = "เปิดใช้งานรายชื่อผู้ใช้ Story ในสถานะการดู Story";
 "Turn on Gallery in Media saving" = "เปิดใช้งานแกลเลอรีในการบันทึกสื่อ";
@@ -4385,7 +4449,6 @@
 "Hide empty" = "ซ่อนรายการว่าง";
 "Paste link" = "วางลิงก์";
 "User hub" = "ศูนย์รวมผู้ใช้";
-"Open it from the + button in a chat" = "เปิดได้จากปุ่ม + ในแชท";
 "Hide story views" = "ซ่อนการดู Story";
 "They won't see you viewed their stories" = "อีกฝ่ายจะไม่เห็นว่าคุณดู Story ของเขา";
 "Hide instant views" = "ซ่อนการดู Instant";
@@ -4649,7 +4712,6 @@
 "The original content may no longer exist." = "เนื้อหาต้นฉบับอาจไม่มีอยู่แล้ว";
 "This folder contains %ld file(s). They will be moved to the parent folder." = "โฟลเดอร์นี้มี %ld ไฟล์ ไฟล์ทั้งหมดจะถูกย้ายไปยังโฟลเดอร์ระดับบน";
 "This folder is empty." = "โฟลเดอร์นี้ว่างเปล่า";
-"This will permanently remove %ld file%@ from the gallery." = "การดำเนินการนี้จะลบ %ld ไฟล์%@ออกจากแกลเลอรีอย่างถาวร";
 "This will permanently remove %ld file(s)." = "การดำเนินการนี้จะลบ %ld ไฟล์อย่างถาวร";
 "This will permanently remove this file from the gallery." = "การดำเนินการนี้จะลบไฟล์นี้ออกจากแกลเลอรีอย่างถาวร";
 "Thumb" = "ภาพขนาดย่อ";
@@ -5204,6 +5266,14 @@
 "Spam prevention" = "การป้องกันสแปม";
 "Voice and view-once messages take longer to send, so they always count within a minute." = "ข้อความเสียงและข้อความดูครั้งเดียวใช้เวลาส่งนานกว่า จึงนับรวมภายในหนึ่งนาทีเสมอ";
 "Only downloads use the bubble. Other tasks always show as a toast." = "เฉพาะการดาวน์โหลดเท่านั้นที่ใช้บับเบิล งานอื่นจะแสดงเป็นข้อความแจ้งสั้นเสมอ";
+"No sound" = "ไม่มีเสียง";
+"Banner without sound" = "แบนเนอร์ไม่มีเสียง";
+"Missed calls" = "สายที่ไม่ได้รับ";
+"Login and security alerts always come through." = "การแจ้งเตือนการเข้าสู่ระบบและความปลอดภัยจะแสดงเสมอ";
+"Covers every account you're not using right now." = "ใช้กับทุกบัญชีที่คุณไม่ได้ใช้อยู่ตอนนี้";
+"An account's own choice always applies, even while you're using it." = "ตัวเลือกของแต่ละบัญชีมีผลเสมอ แม้ขณะที่คุณใช้บัญชีนั้นอยู่";
+"Choose what each account can send you" = "เลือกสิ่งที่แต่ละบัญชีส่งถึงคุณได้";
+"Silent, cleared by the next one or when you open Instagram" = "เงียบ และจะหายไปเมื่อมีการแจ้งเตือนถัดไปหรือเมื่อเปิด Instagram";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              READ RECEIPTS                               //
@@ -5426,7 +5496,7 @@
 "App icons" = "ไอคอนแอป";
 "Hold any story ring to preview it without opening it." = "กดค้างที่วงแหวน Story เพื่อดูตัวอย่างโดยไม่ต้องเปิด";
 "Scroll in preview" = "เลื่อนในหน้าตัวอย่าง";
-"Also loads older messages" = "โหลดข้อความเก่าด้วย";
+"Loads older messages. Tap it to open the chat right there" = "โหลดข้อความเก่า แตะเพื่อเปิดแชทตรงจุดนั้น";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  CALLS                                   //

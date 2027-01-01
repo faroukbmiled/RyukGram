@@ -283,7 +283,6 @@
 "%lu rules on" = "%lu aturan aktif";
 "Carousels" = "Carousel";
 "Paid partnerships" = "Kemitraan berbayar";
-"Post rules" = "Aturan postingan";
 "Posted" = "Diposting";
 "Posts labeled as a paid partnership" = "Postingan berlabel kemitraan berbayar";
 "Too long" = "Terlalu panjang";
@@ -415,8 +414,6 @@
 "Leave DMs alone" = "Biarkan DM";
 "Nothing gets filtered in messages, or in reels and stories you open from a chat" = "Tidak ada yang difilter di pesan, atau di reels dan story yang dibuka dari chat";
 "Your own posts, comments and story are never filtered." = "Postingan, komentar, dan story milikmu tidak pernah difilter.";
-"Play unavailable audio" = "Putar audio yang tidak tersedia";
-"Plays songs Instagram mutes in your region" = "Memutar lagu yang dibisukan Instagram di wilayahmu";
 "Video sound" = "Suara video";
 "How videos start until you tap a speaker" = "Cara video dimulai sampai kamu mengetuk speaker";
 "Sound on" = "Suara aktif";
@@ -436,6 +433,11 @@
 "Choose where they're removed" = "Pilih tempat untuk menghapusnya";
 "Suggestions under your chats and in new chat" = "Saran di bawah chat dan di chat baru";
 "Suggested for you on profiles and follower lists" = "Disarankan untukmu di profil dan daftar pengikut";
+"Post rules" = "Aturan postingan";
+"Songs pause other apps" = "Lagu menjeda aplikasi lain";
+"Your music stops for songs in notes and the song picker, then continues" = "Musikmu berhenti saat lagu di notes dan pemilih lagu diputar, lalu lanjut lagi";
+"Explore tab" = "Tab Explore";
+"What tapping it does" = "Apa yang terjadi saat diketuk";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               DATE FORMAT                                //
@@ -565,7 +567,6 @@
 "Hide story highlights" = "Sembunyikan highlight story";
 "Story cards" = "Kartu story";
 "Choose which cards Instagram adds between stories" = "Pilih kartu yang ditambahkan Instagram di antara story";
-"Blocks the Trending and Music cards from loading. Restart to apply." = "Memblokir kartu Trending dan Musik agar tidak dimuat. Mulai ulang untuk menerapkan.";
 "Hide all promo cards" = "Sembunyikan semua kartu promo";
 "Hide by type" = "Sembunyikan menurut jenis";
 "Restyle" = "Ubah gaya";
@@ -656,7 +657,6 @@
 "Open reels in" = "Buka reels di";
 "Recent stories" = "Cerita terbaru";
 "Continue where Instagram was" = "Lanjutkan dari posisi Instagram";
-"Reels and stories open at the same spot, in Expand and PiP" = "Reels dan cerita terbuka di titik yang sama, di Perluas dan PiP";
 "GIF from link" = "GIF dari tautan";
 "Paste a Giphy link or ID into any GIF search to use that GIF" = "Tempel tautan atau ID Giphy di pencarian GIF mana pun untuk memakai GIF itu";
 "Muted songs" = "Lagu yang dibisukan";
@@ -666,6 +666,10 @@
 "Watch again in feed" = "Tonton lagi di feed";
 "Replays the reel in place instead of opening Reels" = "Memutar ulang reel di tempat, tanpa membuka Reels";
 "No Instagram prompts" = "Tanpa prompt Instagram";
+"Scroll between posts" = "Gulir antarpostingan";
+"A tapped post opens with the ones around it" = "Postingan terbuka bersama yang ada di sekitarnya";
+"Turns on every type below, including new ones Instagram adds later." = "Mengaktifkan semua jenis di bawah, termasuk jenis baru yang ditambahkan Instagram nanti.";
+"Videos keep their spot in Expand and PiP, and when you go back" = "Video tetap di titik yang sama di Perluas dan PiP, juga saat kembali";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  REELS                                   //
@@ -743,7 +747,6 @@
 "Hides the floating overlay showing who reposted or commented on reels" = "Menyembunyikan overlay mengambang yang menampilkan siapa yang merepost atau berkomentar di reel";
 "Drops the top bar while you watch reels" = "Menghilangkan bar atas saat menonton reel";
 "Hide comment bar" = "Sembunyikan bar komentar";
-"Removes the stuck comment bar under reels opened from a profile" = "Menghilangkan bar komentar yang macet di bawah reel yang dibuka dari profil";
 "Stop at end" = "Berhenti di akhir";
 "Limits" = "Batas";
 "Caps how many reels you can scroll in a row and blocks the refresh" = "Membatasi berapa banyak reel yang bisa kamu scroll berturut-turut dan memblokir refresh";
@@ -796,7 +799,6 @@
 "Reels here have no limits and don't count toward All reels." = "Reels di sini tanpa batas dan tidak dihitung ke Semua reels.";
 "%lu places" = "%lu tempat";
 "Wait to open settings" = "Tunggu sebelum membuka pengaturan";
-"Outside the Reels tab" = "Di luar tab Reels";
 "Always allowed" = "Selalu diizinkan";
 "New day starts at" = "Hari baru dimulai pukul";
 "Settings open soon" = "Pengaturan segera terbuka";
@@ -870,6 +872,11 @@
 "Removes Liked by, Followed by and Reposted by under reels" = "Menghapus Disukai oleh, Diikuti oleh, dan Diposting ulang oleh di bawah reel";
 "Disable hold to speed up" = "Nonaktifkan tahan untuk mempercepat";
 "Holding the edge of a reel won't play it at 2x" = "Menahan tepi reel tidak akan memutarnya 2x";
+"Removes Add comment from the bottom of opened reels" = "Menghapus Tambahkan komentar dari bawah reel yang dibuka";
+"Adds it to the reels menu. Stays on as you scroll until you exit" = "Menambahkannya ke menu reels. Tetap aktif saat menggulir sampai Anda keluar";
+"Turn on Full screen in Reels" = "Aktifkan Layar penuh di Reels";
+"Play in reverse" = "Putar terbalik";
+"Outside Reels tab" = "Di luar tab Reels";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                 PROFILE                                  //
@@ -933,7 +940,6 @@
 "Full number instead of 1.2M" = "Angka lengkap, bukan 1.2M";
 "Long press" = "Tekan lama";
 "Zoom profile picture" = "Perbesar foto profil";
-"Opens it full screen to zoom, share or save" = "Membukanya layar penuh untuk perbesar, bagikan, atau simpan";
 "Adds View cover to the highlight menu" = "Menambahkan Lihat sampul ke menu sorotan";
 "Copy note" = "Salin catatan";
 "Copies the text of a profile note" = "Menyalin teks catatan profil";
@@ -971,6 +977,9 @@
 "Not interested" = "Tidak tertarik";
 "On screen" = "Di layar";
 "Everything, up to %lu" = "Semua, hingga %lu";
+"Hold one to open it full screen, in chats and groups too" = "Tahan foto untuk membukanya layar penuh, juga di chat dan grup";
+"Private notes" = "Catatan pribadi";
+"Write notes about people, only you see them" = "Tulis catatan tentang orang, hanya Anda yang melihatnya";
 
 //////////////////////////////////////////////////////////////////////////////
 //                            SAVING & DOWNLOADS                            //
@@ -1029,6 +1038,7 @@
 "Goes before every file name. Leave empty for none." = "Ditaruh sebelum setiap nama file. Kosongkan jika tidak perlu.";
 "Replaces the options above" = "Menggantikan opsi di atas";
 "Date only" = "Hanya tanggal";
+"Hidden tags in what you save or share, like Instagram's tracking ID" = "Tag tersembunyi di file yang Anda simpan atau bagikan, seperti ID pelacakan Instagram";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         DOWNLOAD QUEUE & MANAGER                         //
@@ -1115,8 +1125,6 @@
 "Only on stories with mentions or shared posts" = "Hanya di story dengan sebutan atau postingan yang dibagikan";
 "Download, share, copy and more" = "Unduh, bagikan, salin, dan lainnya";
 "Placement, layout and which buttons show" = "Penempatan, tata letak, dan tombol yang tampil";
-"Show buttons" = "Tampilkan tombol";
-"On the story, or in the menu at the top right" = "Di story, atau di menu kanan atas";
 "Menu layout" = "Tata letak menu";
 "How the buttons look inside the story menu" = "Tampilan tombol di menu story";
 "Quick actions" = "Aksi cepat";
@@ -1171,8 +1179,6 @@
 "Audio" = "Audio";
 "Blocking mode" = "Mode pemblokiran";
 "Marked-seen indicator" = "Indikator sudah dilihat";
-"Hide eye button" = "Sembunyikan tombol mata";
-"Fill eye button green" = "Isi tombol mata hijau";
 "Disable story seen receipt" = "Matikan tanda baca story";
 "Enable story user list" = "Aktifkan daftar pengguna story";
 "Stops others from seeing that you viewed their story" = "Mencegah orang lain melihat bahwa kamu sudah menonton story mereka";
@@ -1258,6 +1264,9 @@
 "Shows Add to story even when the owner turned resharing off" = "Menampilkan Tambahkan ke cerita meski pemilik mematikan berbagi ulang";
 "Icon circle" = "Lingkaran ikon";
 "Strike through" = "Coret";
+"Only in the story menu" = "Hanya di menu story";
+"Nothing to fold yet, it needs two related rows in this menu" = "Belum ada yang dilipat, perlu dua baris terkait di menu ini";
+"Green" = "Hijau";
 
 //////////////////////////////////////////////////////////////////////////////
 //                       MESSAGES — ACTIVITY NOTIFICATIONS                  //
@@ -1329,7 +1338,6 @@
 "Mark seen locally" = "Tandai dilihat secara lokal";
 "Read receipt mode" = "Mode tanda baca";
 "Read receipts" = "Tanda baca";
-"Show seen button" = "Tampilkan tombol dilihat";
 "This will send a read receipt for the latest messages." = "Ini akan mengirim tanda baca untuk pesan terbaru.";
 "This will send a view receipt for the current message." = "Ini akan mengirim tanda tonton untuk pesan saat ini.";
 "Uses your defaults" = "Memakai pengaturan bawaanmu";
@@ -1365,7 +1373,6 @@
 "Left at %@%@ opacity" = "Dibiarkan pada opasitas %@%@";
 "Makes the message see-through" = "Membuat pesan jadi tembus pandang";
 "Marks messages someone unsent but you kept" = "Menandai pesan yang dibatalkan orang lain tapi kamu simpan";
-"No mark" = "Tanpa tanda";
 "Paints the bubble one color" = "Mewarnai balon dengan satu warna";
 "Show tag" = "Tampilkan tag";
 "Tag" = "Tag";
@@ -1606,17 +1613,12 @@
 
 "Chat header" = "Header chat";
 "+ menu" = "Menu + ";
-"Placement" = "Penempatan";
-"In the chat header, or in the + menu" = "Di header chat, atau di menu +";
 "How the actions look inside the + menu" = "Tampilan aksi di menu +";
 "Tap marks messages as seen, hold for every action" = "Ketuk untuk tandai dilihat, tahan untuk semua aksi";
 "Chat list button" = "Tombol daftar chat";
-"Adds or removes the chat from your chat list in one tap" = "Menambah atau menghapus chat dari daftarmu dengan sekali ketuk";
 "Disappearing media views button" = "Tombol tampilan media menghilang";
-"Shown when the seen button is hidden" = "Muncul saat tombol dilihat disembunyikan";
 "Chat buttons" = "Tombol chat";
 "Header or + menu, and which buttons show" = "Header atau menu + , dan tombol yang muncul";
-"Only used with the chat header placement. The + menu always lists every action that applies to the chat." = "Hanya dipakai dengan penempatan header chat. Menu +  selalu menampilkan semua aksi yang berlaku untuk chat.";
 "Button marks seen once. Toggle sends receipts until you turn it off" = "Tombol menandai dilihat sekali. Sakelar mengirim tanda baca sampai kamu matikan";
 "Send read receipts" = "Kirim tanda baca";
 "Send view receipts" = "Kirim tanda dilihat";
@@ -1826,6 +1828,52 @@
 "Members" = "Anggota";
 "Needs the deleted messages log. Muted chats and Do Not Disturb still miss messages, \"Keep running in background\" covers those." = "Perlu log pesan terhapus. Chat yang disenyapkan dan Jangan Ganggu tetap melewatkan pesan, \"Tetap berjalan di latar\" menutupinya.";
 "The whole chat. Long chats take a while." = "Seluruh obrolan. Obrolan panjang butuh waktu.";
+"Private nicknames" = "Nama panggilan pribadi";
+"Only you see it" = "Hanya Anda yang melihatnya";
+"In the header, only without the seen button" = "Di header, hanya tanpa tombol dilihat";
+"Only in the + menu" = "Hanya di menu +";
+"In the header, only in chats that send read receipts" = "Di header, hanya di chat yang mengirim tanda dibaca";
+"Hide profile picture" = "Sembunyikan foto profil";
+"Show profile picture" = "Tampilkan foto profil";
+"Picture hidden" = "Foto disembunyikan";
+"Rename people or hide their picture, only you see it" = "Ganti nama orang atau sembunyikan fotonya, hanya Anda yang melihat";
+"In-app banners" = "Banner dalam aplikasi";
+"Instagram's banners while it's open" = "Banner Instagram saat sedang dibuka";
+"Push notifications" = "Notifikasi push";
+"RyukGram notifications" = "Notifikasi RyukGram";
+"Voice messages keep playing outside Instagram" = "Pesan suara tetap diputar di luar Instagram";
+"On in every chat" = "Aktif di semua obrolan";
+"Off in every chat" = "Nonaktif di semua obrolan";
+"Counts unread mentions in group chats. Tap for the next one, hold for the full list" = "Menghitung sebutan yang belum dibaca di chat grup. Ketuk untuk yang berikutnya, tahan untuk daftar lengkap";
+"Helium" = "Helium";
+"Demonic" = "Iblis";
+"Monster" = "Monster";
+"Cupid" = "Cupid";
+"Android" = "Android";
+"Machine" = "Mesin";
+"Supernatural" = "Supernatural";
+"Double up" = "Suara ganda";
+"Intercom" = "Interkom";
+"Microphone" = "Mikrofon";
+"Toy speaker" = "Speaker mainan";
+"Vinyl" = "Piringan hitam";
+"Pixel" = "Piksel";
+"Stadium" = "Stadion";
+"Fishbowl" = "Akuarium";
+"Dreamy" = "Seperti mimpi";
+"Swirl" = "Pusaran";
+"Psychedelic" = "Psikedelik";
+"Wobble" = "Bergetar";
+"Crunchy" = "Renyah";
+"Fuzz" = "Distorsi";
+"Bass boost" = "Bass lebih kuat";
+"Intermission" = "Jeda";
+"Autotune" = "Autotune";
+"Woman" = "Wanita";
+"Man" = "Pria";
+"Child" = "Anak";
+"Whisper" = "Bisikan";
+"Choir" = "Paduan suara";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                INSTANTS                                  //
@@ -2075,6 +2123,8 @@
 "Emoji reactions on an Instant" = "Reaksi emoji di Instant";
 "Confirm highlight like" = "Konfirmasi suka sorotan";
 "Liking highlight" = "Menyukai sorotan";
+"Explore refresh" = "Muat ulang Explore";
+"Refresh Explore?" = "Muat ulang Explore?";
 
 //////////////////////////////////////////////////////////////////////////////
 //                           SECURITY & PRIVACY                             //
@@ -2914,8 +2964,6 @@
 "Remove the sort button from profile reels" = "Hapus tombol urutkan dari reels profil";
 "Hold a highlight on your profile to move it" = "Tahan sorotan di profilmu untuk memindahkannya";
 "Move highlights" = "Pindahkan sorotan";
-"Story super likes" = "Super suka di cerita";
-"Hold the heart on a story to send a super like" = "Tahan hati di cerita untuk mengirim super suka";
 "Friends row" = "Baris teman";
 "Notes, stories and Instants from friends in one row above your chats" = "Catatan, cerita, dan Instants teman dalam satu baris di atas chat";
 "Reels save button" = "Tombol simpan di reels";
@@ -2934,6 +2982,11 @@
 "Effect stickers in the note bubble editor" = "Stiker efek di editor gelembung catatan";
 "Old tab bar, inbox and profile header" = "Bilah tab, kotak masuk, dan header profil lama";
 "Turning one off removes only its own values." = "Mematikan salah satunya hanya menghapus nilainya sendiri.";
+"Instagram's new glass bar for typing in chats" = "Bar kaca baru Instagram untuk mengetik di chat";
+"For you home" = "Beranda Untuk Anda";
+"Full screen posts and reels first, with a button to switch back" = "Postingan dan reel layar penuh lebih dulu, dengan tombol untuk kembali";
+"No home switch button" = "Tanpa tombol ganti beranda";
+"Removes the arrows button from the top and keeps the classic home" = "Menghapus tombol panah di atas dan mempertahankan beranda klasik";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  DEBUG                                   //
@@ -3210,6 +3263,7 @@
 "Typing hidden in this chat" = "Mengetik disembunyikan di chat ini";
 "Not sent" = "Tidak terkirim";
 "Drop it next to a message that wasn't unsent" = "Letakkan di samping pesan yang tidak ditarik";
+"Play in background" = "Putar di latar belakang";
 
 //////////////////////////////////////////////////////////////////////////////
 //                               CHAT THEMES                                //
@@ -3691,7 +3745,6 @@
 "Watchlist is empty" = "Daftar pantau kosong";
 "Watchlist is full" = "Daftar pantau penuh";
 "What changed on your watchlist" = "Yang berubah di daftar pantau";
-"Your watchlist stays." = "Daftar pantau tetap ada.";
 "Lost followers" = "Pengikut yang berkurang";
 "Most visited" = "Paling sering dikunjungi";
 "Mutual followers" = "Pengikut bersama";
@@ -3845,6 +3898,7 @@
 "Instagram's count changed, your followers list didn't" = "Jumlah di Instagram berubah, daftar pengikutmu tidak";
 "Not verified" = "Tidak terverifikasi";
 "Group by" = "Kelompokkan menurut";
+"Your watchlist and notes stay." = "Daftar pantau dan catatan tetap ada.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                         SETTINGS VIEWS & DIALOGS                         //
@@ -4188,6 +4242,17 @@
 "Just open Telegram" = "Buka Telegram saja";
 "Ukrainian translation" = "Terjemahan bahasa Ukraina";
 "Thai translation" = "Terjemahan bahasa Thai";
+"Romanian translation" = "Terjemahan bahasa Rumania";
+"Czech translation" = "Terjemahan bahasa Ceko";
+"Add source" = "Tambah sumber";
+"RyukGram source" = "Sumber RyukGram";
+"Sideloaded builds" = "Versi sideload";
+"Tap your app to add RyukGram. New versions then show up there." = "Ketuk aplikasimu untuk menambahkan RyukGram. Versi baru akan muncul di sana.";
+"Every build and source in one place" = "Semua versi dan sumber di satu tempat";
+"Jailbreak" = "Jailbreak";
+"Copy jailbreak repo" = "Salin repo jailbreak";
+"Preferred app" = "Aplikasi pilihan";
+"The button next to Add source when an update is out." = "Tombol di samping Tambah sumber saat ada pembaruan.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                             HD DOWNLOADS                                 //
@@ -4272,7 +4337,6 @@
 "Fast, fixed-bitrate, GPU-accelerated." = "Cepat, bitrate tetap, dipercepat GPU.";
 "Fastest, worst compression." = "Tercepat, kompresi terburuk.";
 "Faststart" = "Faststart";
-"Faststart moves the MP4 index to the start so playback begins before the file fully buffers. Strip metadata removes source tags (creation date, handler, encoder) from the file." = "Faststart memindahkan indeks MP4 ke awal agar pemutaran dimulai sebelum file sepenuhnya di-buffer. Strip metadata menghapus tag sumber (tanggal pembuatan, handler, encoder) dari file.";
 "FFmpeg documentation" = "Dokumentasi FFmpeg";
 "FFmpeg mux failed" = "Mux FFmpeg gagal";
 "Frame rate" = "Frame rate";
@@ -4316,6 +4380,7 @@
 "Visually lossless. RyukGram default." = "Lossless secara visual. Bawaan RyukGram.";
 "Widest compatibility, no B-frames." = "Kompatibilitas terluas, tanpa B-frame.";
 "Worst quality." = "Kualitas terburuk.";
+"Faststart moves the MP4 index to the start so playback begins before the file fully buffers." = "Faststart memindahkan indeks MP4 ke awal agar pemutaran dimulai sebelum file sepenuhnya di-buffer.";
 
 //////////////////////////////////////////////////////////////////////////////
 //                          ACTION MENU CONFIG                              //
@@ -4352,7 +4417,6 @@
 "Submenu" = "Submenu";
 "Tap" = "Ketuk";
 "Tap runs an action, so Hold opens the menu. Set Tap to Open menu to free Hold." = "Ketuk menjalankan aksi, jadi Tahan membuka menu. Atur Ketuk ke Buka menu untuk membebaskan Tahan.";
-"Turn on Audio button in Story buttons" = "Aktifkan Tombol audio di Tombol cerita";
 "Turn on Block view receipts in Disappearing media" = "Aktifkan Blokir tanda dilihat di Media sementara";
 "Turn on Enable story user list in Story seen receipts" = "Aktifkan daftar pengguna cerita di Tanda dilihat cerita";
 "Turn on Gallery in Media saving" = "Aktifkan Galeri di Penyimpanan media";
@@ -4385,7 +4449,6 @@
 "Hide empty" = "Sembunyikan kosong";
 "Paste link" = "Tempel tautan";
 "User hub" = "Pusat pengguna";
-"Open it from the + button in a chat" = "Buka dari tombol + di obrolan";
 "Hide story views" = "Sembunyikan lihat cerita";
 "They won't see you viewed their stories" = "Dia tidak tahu kamu melihat ceritanya";
 "Hide instant views" = "Sembunyikan lihat instan";
@@ -4649,7 +4712,6 @@
 "The original content may no longer exist." = "Konten asli mungkin sudah tidak ada.";
 "This folder contains %ld file(s). They will be moved to the parent folder." = "Folder ini berisi %ld file. Semuanya akan dipindahkan ke folder induk.";
 "This folder is empty." = "Folder ini kosong.";
-"This will permanently remove %ld file%@ from the gallery." = "Ini akan menghapus permanen %ld file%@ dari galeri.";
 "This will permanently remove %ld file(s)." = "Ini akan menghapus permanen %ld file secara permanen.";
 "This will permanently remove this file from the gallery." = "Ini akan menghapus permanen file ini dari galeri.";
 "Thumb" = "Thumbnail";
@@ -5204,6 +5266,14 @@
 "Spam prevention" = "Pencegahan spam";
 "Voice and view-once messages take longer to send, so they always count within a minute." = "Pesan suara dan sekali lihat butuh waktu lebih lama, jadi selalu dihitung dalam satu menit.";
 "Only downloads use the bubble. Other tasks always show as a toast." = "Hanya unduhan yang memakai gelembung. Tugas lain selalu tampil sebagai toast.";
+"No sound" = "Tanpa suara";
+"Banner without sound" = "Banner tanpa suara";
+"Missed calls" = "Panggilan tak terjawab";
+"Login and security alerts always come through." = "Peringatan login dan keamanan selalu masuk.";
+"Covers every account you're not using right now." = "Berlaku untuk semua akun yang sedang tidak kamu gunakan.";
+"An account's own choice always applies, even while you're using it." = "Pilihan milik akun selalu berlaku, bahkan saat sedang kamu gunakan.";
+"Choose what each account can send you" = "Pilih apa yang boleh dikirim setiap akun";
+"Silent, cleared by the next one or when you open Instagram" = "Senyap, dihapus oleh notifikasi berikutnya atau saat Instagram dibuka";
 
 //////////////////////////////////////////////////////////////////////////////
 //                              READ RECEIPTS                               //
@@ -5426,7 +5496,7 @@
 "App icons" = "Ikon aplikasi";
 "Hold any story ring to preview it without opening it." = "Tahan lingkaran cerita mana pun untuk melihat pratinjau tanpa membukanya.";
 "Scroll in preview" = "Gulir di pratinjau";
-"Also loads older messages" = "Juga memuat pesan lama";
+"Loads older messages. Tap it to open the chat right there" = "Memuat pesan lama. Ketuk untuk membuka chat tepat di sana";
 
 //////////////////////////////////////////////////////////////////////////////
 //                                  CALLS                                   //

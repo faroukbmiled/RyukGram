@@ -36,6 +36,11 @@ on:
                 default: ""
                 required: false
                 type: string
+            leave_links:
+                description: "Leave Instagram links and shares to the official app"
+                default: false
+                required: false
+                type: boolean
             release_tag:
                 description: "Release tag (blank = latest)"
                 default: ""
@@ -163,6 +168,12 @@ jobs:
                 [ -n "$BUNDLE_SRC" ] || { echo "::error::RyukGram.bundle not found in deb."; exit 1; }
 
                 cp "$DYLIB_SRC" packages/RyukGram.dylib
+
+                # Older releases can't open their own links once the schemes are gone.
+                if [ "${{ inputs.leave_links }}" = "true" ] && ! grep -aq RYGURLTypes packages/RyukGram.dylib; then
+                  echo "::error::Release $TAG can't leave links to the official app. Use 2.3.0 or newer."
+                  exit 1
+                fi
                 rm -rf packages/RyukGram.bundle
                 cp -R "$BUNDLE_SRC" packages/RyukGram.bundle
 
@@ -281,6 +292,29 @@ jobs:
                 OUT="RyukGram_noplugins_v${VERSION}_IG${IG_VER}.ipa"
                 [ -n "$DUP_ID" ] && OUT="RyukGram_noplugins_v${VERSION}_IG${IG_VER}-dup.ipa"
                 mv packages/RyukGram-noplugins.ipa "packages/${OUT}"
+                ls -la packages
+
+            - name: Leave links and shares to the official app
+              if: ${{ inputs.leave_links }}
+              run: |
+                set -euo pipefail
+                PB=/usr/libexec/PlistBuddy
+                for IPA in packages/RyukGram_*.ipa; do
+                  WORK="$(mktemp -d)"
+                  unzip -q "$IPA" -d "$WORK"
+                  APP_DIR="$(find "$WORK/Payload" -maxdepth 1 -type d -name '*.app' | head -1)"
+                  "$PB" -c "Copy :CFBundleURLTypes :RYGURLTypes" -c "Delete :CFBundleURLTypes" "$APP_DIR/Info.plist" || true
+                  "$PB" -c "Delete :CFBundleDocumentTypes" "$APP_DIR/Info.plist" || true
+                  for APPEX in "$APP_DIR"/PlugIns/*.appex; do
+                    [ -f "$APPEX/Info.plist" ] || continue
+                    case "$("$PB" -c "Print :NSExtension:NSExtensionPointIdentifier" "$APPEX/Info.plist" 2>/dev/null || true)" in
+                      com.apple.share-services|com.apple.Safari.web-extension) rm -rf "$APPEX" ;;
+                    esac
+                  done
+                  OUT="$PWD/${IPA%.ipa}-nolinks.ipa"
+                  ( cd "$WORK" && zip -qr -9 "$OUT" Payload )
+                  rm -rf "$IPA" "$WORK"
+                done
                 ls -la packages
 
             - name: Upload sideload IPA artifact
